@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-11-30T13:00:08.593Z",
+  "generated_at": "2026-12-01T11:00:08.440Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 8561,
-    "edges": 14529,
+    "nodes": 8580,
+    "edges": 14592,
     "unresolved": 0,
     "by_kind": {
-      "case": 1945,
-      "entity": 6616
+      "case": 1951,
+      "entity": 6629
     },
     "by_entity_group": {
-      "ภาคส่วน": 522,
-      "แท็ก": 4299,
-      "หมวด": 1178,
+      "ภาคส่วน": 525,
+      "แท็ก": 4308,
+      "หมวด": 1179,
       "หน่วย": 617
     },
     "by_label": {
-      "เผยแพร่โดย": 1918,
-      "อยู่ในหมวด": 1932,
-      "แท็ก": 9310,
-      "เกี่ยวข้องกับภาคส่วน": 1369
+      "เผยแพร่โดย": 1924,
+      "อยู่ในหมวด": 1938,
+      "แท็ก": 9343,
+      "เกี่ยวข้องกับภาคส่วน": 1387
     }
   },
   "unresolved_samples": [],
@@ -4784,6 +4784,28 @@
       "degree": 11
     },
     {
+      "id": "20_Posts/BB-aggregator-2026-12-01-bb-budget-2571-strategy-6-areas-cabinet-dec1",
+      "title": "ครม. พิจารณายุทธศาสตร์จัดสรรงบ 2571 กรอบ 6 ด้าน หน่วยรับงบเริ่มทำคำของบ 1 ธ.ค. ถึง 12 ก.พ. 70",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-01",
+      "case_id": "BB-aggregator-2026-12-01-bb-budget-2571-strategy-6-areas-cabinet-dec1",
+      "crime_type": "เศรษฐกิจและการคลัง",
+      "bureau": "สำนักงบประมาณ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "งบประมาณ 2571",
+        "ยุทธศาสตร์การจัดสรรงบประมาณ",
+        "สำนักงบประมาณ",
+        "ครม."
+      ],
+      "excerpt": "สื่อสยามรัฐรายงานประเด็นข่าวสำคัญวันที่ 1 ธันวาคม 2569 ว่า คณะรัฐมนตรีมีกำหนดพิจารณาให้ความเห็นชอบยุทธศาสตร์การจัดสรรงบประมาณรายจ่ายประจำปีงบประมาณ พ.ศ. 2571 ตามข้อเสนอของสำนักงบประมาณ ซึ่งกำหนดยุทธศาสตร์ไว้ 6 ด้าน เพื่อ",
+      "path": "20_Posts/BB-aggregator-2026-12-01-bb-budget-2571-strategy-6-areas-cabinet-dec1",
+      "degree": 9
+    },
+    {
       "id": "20_Posts/bb759033442c34820b60aad7f900ecbd5bb990f1",
       "title": "ดีอี ร่วมบันทึกเทปถวายพระพรชัยมงคล พระบาทสมเด็จพระวชิรเกล้าเจ้าอยู่หัว ณ NBT",
       "kind": "case",
@@ -7031,6 +7053,28 @@
       "excerpt": "นางแพตริเซีย มงคลวนิช อธิบดีกรมบัญชีกลาง เปิดเผยว่า กรมบัญชีกลางต้อนรับผู้แทนองค์การเพื่อความร่วมมือทางเศรษฐกิจและการพัฒนา (OECD) ระหว่างวันที่ 18–20 พฤศจิกายน 2569 เพื่อประชุมแลกเปลี่ยนข้อมูลแบบ Fact Finding และรับฟังข้",
       "path": "20_Posts/CGD-aggregator-2026-11-18-cgd-oecd-fact-finding-public-procurement-nov18-20",
       "degree": 8
+    },
+    {
+      "id": "20_Posts/CGD-aggregator-2026-12-01-cgd-welfare-card-dec-transfer-birth-registration-online-dec1",
+      "title": "กรมบัญชีกลางโอนสิทธิบัตรสวัสดิการแห่งรัฐเดือน ธ.ค. 69 เริ่ม 1 ธ.ค. ขณะรัฐบาลเดินหน้าระบบแจ้งเกิดออนไลน์",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-01",
+      "case_id": "CGD-aggregator-2026-12-01-cgd-welfare-card-dec-transfer-birth-registration-online-dec1",
+      "crime_type": "สังคมและสวัสดิการ",
+      "bureau": "กรมบัญชีกลาง",
+      "area": "",
+      "status": "",
+      "tags": [
+        "บัตรสวัสดิการแห่งรัฐ",
+        "กรมบัญชีกลาง",
+        "แจ้งเกิดออนไลน์",
+        "สวมสิทธิ"
+      ],
+      "excerpt": "เมื่อวันที่ 1 ธันวาคม 2569 กรมบัญชีกลางเริ่มโอนวงเงินสิทธิสวัสดิการแห่งรัฐประจำเดือนธันวาคม 2569 ให้แก่ผู้มีสิทธิ ตามรายงานของสยามรัฐ ประกอบด้วยวงเงินซื้อสินค้าอุปโภคบริโภค 300 บาทต่อคนต่อเดือน และวงเงินค่าเดินทางผ่านระบ",
+      "path": "20_Posts/CGD-aggregator-2026-12-01-cgd-welfare-card-dec-transfer-birth-registration-online-dec1",
+      "degree": 9
     },
     {
       "id": "20_Posts/cimb-data-centre-1-6t-forecast",
@@ -11774,6 +11818,29 @@
       "excerpt": "กระทรวงพลังงานเสนอยกเลิกการจำหน่ายน้ำมันแก๊สโซฮอล์ 91 ภายในสิ้นปี 2570 และกำหนดให้แก๊สโซฮอล์ E20 ออกเทน 95 เป็นน้ำมันเบนซินมาตรฐานของประเทศ โดยผู้ใช้รถยังเลือกเติม E10 ออกเทน 95 และ E85 ได้ ตามร่างแผนบริหารจัดการน้ำมันเช",
       "path": "20_Posts/ENERGY-aggregator-2026-11-20-energy-ministry-draft-oil-plan-2026-end-gasohol-91-2027-e20-standard-nov20",
       "degree": 9
+    },
+    {
+      "id": "20_Posts/ENERGY-aggregator-2026-12-01-energy-diesel-refinery-price-cut-dec1-26-truck-protest",
+      "title": "ลดราคาดีเซลหน้าโรงกลั่น 1–26 ธ.ค. 69 วันแรก ลง 1.73–2.14 บาท/ลิตร ขณะที่ผู้ประกอบการขนส่งเรียกร้อง 35 บาท",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-01",
+      "case_id": "ENERGY-aggregator-2026-12-01-energy-diesel-refinery-price-cut-dec1-26-truck-protest",
+      "crime_type": "พลังงาน",
+      "bureau": "กระทรวงพลังงาน",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ดีเซล",
+        "ราคาน้ำมัน",
+        "กบน.",
+        "สหพันธ์การขนส่งทางบก",
+        "TRUCK POWER"
+      ],
+      "excerpt": "เมื่อวันที่ 1 ธันวาคม 2569 มาตรการปรับลดราคาน้ำมันดีเซล ณ โรงกลั่น เริ่มมีผลเป็นวันแรก โดยมีผลตั้งแต่วันที่ 1 ธันวาคม ถึงวันที่ 26 ธันวาคม 2569 ตามประกาศคณะกรรมการบริหารนโยบายพลังงาน รายงานของสื่อสยามรัฐระบุอัตราการลดราค",
+      "path": "20_Posts/ENERGY-aggregator-2026-12-01-energy-diesel-refinery-price-cut-dec1-26-truck-protest",
+      "degree": 10
     },
     {
       "id": "20_Posts/ENERGY-bangkokbiznews.com-2026-09-16-diesel-price-cut-4baht",
@@ -22813,6 +22880,30 @@
       "degree": 12
     },
     {
+      "id": "20_Posts/MOC-aggregator-2026-12-01-moc-section301-rebuttal-jan5-exempt-16-categories-dec1",
+      "title": "พาณิชย์เตรียมยื่นโต้ มาตรา 301 สหรัฐฯ 5 ม.ค. 70 ขอเพิ่มรายการยกเว้นภาษี 16 หมวด รวมข้าวหอมมะลิ",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-01",
+      "case_id": "MOC-aggregator-2026-12-01-moc-section301-rebuttal-jan5-exempt-16-categories-dec1",
+      "crime_type": "การค้าและการลงทุน",
+      "bureau": "กระทรวงพาณิชย์",
+      "area": "",
+      "status": "",
+      "tags": [
+        "มาตรา 301",
+        "สหรัฐฯ",
+        "ภาษีนำเข้า",
+        "ข้าวหอมมะลิ",
+        "ART",
+        "ศุภจี สุธรรมพันธุ์"
+      ],
+      "excerpt": "เมื่อวันที่ 1 ธันวาคม 2569 ที่ทำเนียบรัฐบาล นางศุภจี สุธรรมพันธุ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงพาณิชย์ เปิดเผยแนวทางรับมือการไต่สวนของสหรัฐอเมริกาตามมาตรา 301 กรณีกำลังการผลิตส่วนเกินเชิงโครงสร้าง โดยไทยจะยื่นเ",
+      "path": "20_Posts/MOC-aggregator-2026-12-01-moc-section301-rebuttal-jan5-exempt-16-categories-dec1",
+      "degree": 13
+    },
+    {
       "id": "20_Posts/moc-dft-nation-40067892-20260626",
       "title": "Three pillars reshape global trade as Commerce boosts FTA push and competitiveness",
       "kind": "case",
@@ -26929,6 +27020,31 @@
       "excerpt": "วันที่ 30 พฤศจิกายน 2569 กรมทางหลวงรายงานบนเว็บไซต์อย่างเป็นทางการว่าอธิบดีร่วมรับมอบนโยบายและแนวทางจัดทำงบประมาณปี 2571 พร้อมรายงานสภาพการจราจรว่าทางหลวงทั่วประเทศถูกน้ำท่วม 3 แห่งแต่ยังผ่านได้ทุกเส้นทาง ก่อนหน้านี้เมื่",
       "path": "20_Posts/MOT-aggregator-2026-11-30-doh-joins-budget-2571-policy",
       "degree": 11
+    },
+    {
+      "id": "20_Posts/MOT-aggregator-2026-12-01-mot-free-motorway-m7-m9-m81-dec16-newyear-dec1",
+      "title": "ครม. ไฟเขียวมอเตอร์เวย์ฟรี M7 M9 M81 วันที่ 16 ธ.ค. และปีใหม่ 6 วัน คาดเงินหมุนเวียนกว่า 299 ล้านบาท",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-01",
+      "case_id": "MOT-aggregator-2026-12-01-mot-free-motorway-m7-m9-m81-dec16-newyear-dec1",
+      "crime_type": "โครงสร้างพื้นฐานและคมนาคม",
+      "bureau": "กระทรวงคมนาคม",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ครม.",
+        "มอเตอร์เวย์",
+        "M7",
+        "M9",
+        "M81",
+        "ปีใหม่ 2570",
+        "พระราชพิธีถวายพระเพลิงพระบรมศพ"
+      ],
+      "excerpt": "เมื่อวันที่ 1 ธันวาคม 2569 ที่ประชุมคณะรัฐมนตรีมีมติเห็นชอบร่างกฎกระทรวงยกเว้นค่าธรรมเนียมการใช้ยานยนต์บนทางหลวงพิเศษหมายเลข 7 หมายเลข 9 และหมายเลข 81 รวม 2 ฉบับ ตามที่กระทรวงคมนาคมเสนอ ตามที่รองโฆษกประจำสำนักนายกรัฐมนตร",
+      "path": "20_Posts/MOT-aggregator-2026-12-01-mot-free-motorway-m7-m9-m81-dec16-newyear-dec1",
+      "degree": 13
     },
     {
       "id": "20_Posts/MOT-dlt.go.th-2026-08-18-dlt-traffic-ticket-tax-renewal-policy-august-2026",
@@ -34970,6 +35086,31 @@
       "excerpt": "วันนี้ 30 พฤศจิกายน 2569 ที่ศูนย์การประชุมแห่งชาติสิริกิติ์ นายอนุทิน ชาญวีรกูล นายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงมหาดไทย เป็นประธานพิธีเปิดสัมมนามอบนโยบายจัดทำงบประมาณรายจ่ายประจำปี 2571 โดยเสนอให้หน่วยงานใช้หลัก Zero",
       "path": "20_Posts/SPOKESMAN-aggregator-2026-11-30-pm-zbb-budget-2571-cap-10pct",
       "degree": 11
+    },
+    {
+      "id": "20_Posts/SPOKESMAN-aggregator-2026-12-01-cabinet-dec1-appointments-pkr-ocsc-moph-energy-boards",
+      "title": "มติ ครม. 1 ธ.ค. 69 แต่งตั้งโยกย้ายข้าราชการระดับสูงทุกกระทรวง รับทราบรายชื่อ ปคร. 10 ราย",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-01",
+      "case_id": "SPOKESMAN-aggregator-2026-12-01-cabinet-dec1-appointments-pkr-ocsc-moph-energy-boards",
+      "crime_type": "การเมืองและการบริหารราชการ",
+      "bureau": "สำนักโฆษกประจำสำนักนายกรัฐมนตรี",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ครม.",
+        "แต่งตั้งโยกย้าย",
+        "ปคร.",
+        "กฤษฎีกา",
+        "ดีอี",
+        "ขสมก.",
+        "กปน."
+      ],
+      "excerpt": "วันที่ 1 ธันวาคม 2569 รองโฆษกประจำสำนักนายกรัฐมนตรีเปิดเผยว่า ที่ประชุมคณะรัฐมนตรีซึ่งมีนายอนุทิน ชาญวีรกูล นายกรัฐมนตรี เป็นประธาน มีมติแต่งตั้งประจำวันอังคารที่ 1 ธันวาคม 2569 หลายรายการ เริ่มจากการรับทราบรายชื่อผู้ประ",
+      "path": "20_Posts/SPOKESMAN-aggregator-2026-12-01-cabinet-dec1-appointments-pkr-ocsc-moph-energy-boards",
+      "degree": 9
     },
     {
       "id": "20_Posts/SRT-aggregator-2026-11-16-srt-floating-train-pasak-jolasid-dam-350-baht-nov-jan2027",
@@ -46962,7 +47103,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตร",
-      "degree": 36
+      "degree": 37
     },
     {
       "id": "30_Entities/Sectors/เกษตร-ปศุสัตว์",
@@ -47115,7 +47256,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตรแปรรูป",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/เกษตรเพื่อภูมิอากาศ",
@@ -47235,6 +47376,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตรอัจฉริยะ",
       "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
+      "title": "ขนส่งและโลจิสติกส์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/ข้อมูลเกษตร",
@@ -47710,7 +47868,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ค้าปลีก",
-      "degree": 4
+      "degree": 6
     },
     {
       "id": "30_Entities/Sectors/ค้าปลีกบริการ",
@@ -47880,7 +48038,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โครงสร้างพื้นฐาน",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/โครงสร้างพื้นฐานดิจิทัล",
@@ -48577,7 +48735,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ท่องเที่ยว",
-      "degree": 17
+      "degree": 18
     },
     {
       "id": "30_Entities/Sectors/ท่องเที่ยวชุมชน",
@@ -48730,6 +48888,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ที่ดินเกษตร",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ที่ปรึกษา",
+      "title": "ที่ปรึกษา",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ที่ปรึกษา",
       "degree": 1
     },
     {
@@ -49835,7 +50010,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงาน",
-      "degree": 33
+      "degree": 34
     },
     {
       "id": "30_Entities/Sectors/พลังงานชีวภาพ",
@@ -50141,7 +50316,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ภาครัฐ",
-      "degree": 2
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/ภาษี",
@@ -50294,7 +50469,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ภาษีนำเข้า",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/ภาษีนำเข้า-30%",
@@ -50685,7 +50860,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ยางพารา",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/ยานยนต์",
@@ -51739,7 +51914,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ส่งออก",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Sectors/ส่งออกไลฟ์สไตล์",
@@ -52725,7 +52900,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อิเล็กทรอนิกส์",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Sectors/อีคอมเมิร์ซ",
@@ -53066,6 +53241,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/อุปโภคบริโภค",
       "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ไอทีและดิจิทัล",
+      "title": "ไอทีและดิจิทัล",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ไอทีและดิจิทัล",
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/1-อำเภอ-1-ศูนย์บำบัด",
@@ -55717,7 +55909,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/art",
-      "degree": 21
+      "degree": 22
     },
     {
       "id": "30_Entities/Tags/art-ไทย-สหรัฐ",
@@ -67841,6 +68033,40 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/m7",
+      "title": "M7",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/m7",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/m81",
+      "title": "M81",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/m81",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/m82",
       "title": "M82",
       "kind": "entity",
@@ -67856,6 +68082,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/m82",
       "degree": 3
+    },
+    {
+      "id": "30_Entities/Tags/m9",
+      "title": "M9",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/m9",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/macroeconomics",
@@ -76800,6 +77043,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/truck-power",
+      "title": "TRUCK POWER",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/truck-power",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/true",
       "title": "TRUE",
       "kind": "entity",
@@ -79228,7 +79488,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กบน.",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/กบินทร์บุรี",
@@ -79245,6 +79505,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กบินทร์บุรี",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/กปน.",
+      "title": "กปน.",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/กปน.",
       "degree": 1
     },
     {
@@ -80214,7 +80491,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมบัญชีกลาง",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/กรมประชาสัมพันธ์",
@@ -81761,7 +82038,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กฤษฎีกา",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/กลไกทางการเงิน",
@@ -85331,7 +85608,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ขสมก.",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ของขวัญปีใหม่",
@@ -86011,7 +86288,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ข้าวหอมมะลิ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ข้าวหอมมะลิทุ่งกุลาร้องไห้",
@@ -87184,7 +87461,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ครม.",
-      "degree": 72
+      "degree": 75
     },
     {
       "id": "30_Entities/Tags/ครม.สัญจร",
@@ -90312,7 +90589,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/งบประมาณ-2571",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/งบประมาณ2569",
@@ -91384,6 +91661,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/เจ้าภาพ",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/แจ้งเกิดออนไลน์",
+      "title": "แจ้งเกิดออนไลน์",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/แจ้งเกิดออนไลน์",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/แจ้งเตือน",
@@ -93627,7 +93921,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ดีเซล",
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "30_Entities/Tags/ดีเซล-b7",
@@ -93712,7 +94006,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ดีอี",
-      "degree": 37
+      "degree": 38
     },
     {
       "id": "30_Entities/Tags/ดีเอสไอ",
@@ -94902,7 +95196,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แต่งตั้งโยกย้าย",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/โตโยต้า",
@@ -100410,7 +100704,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/บัตรสวัสดิการแห่งรัฐ",
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "30_Entities/Tags/บางขุนเทียน-บ้านแพ้ว",
@@ -101295,6 +101589,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/ปกรณ์-นิลประพันธ์",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/ปคร.",
+      "title": "ปคร.",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ปคร.",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/ปฏิรูป",
@@ -103198,7 +103509,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ปีใหม่-2570",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ปุ๋ย",
@@ -105493,7 +105804,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/พระราชพิธีถวายพระเพลิงพระบรมศพ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/พระราชินี",
@@ -107720,7 +108031,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ภาษีนำเข้า",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/ภาษีนำเข้า-30%",
@@ -108604,7 +108915,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/มอเตอร์เวย์",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/มอเตอร์เวย์-m6",
@@ -109148,7 +109459,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/มาตรา-301",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/มาตรา-33",
@@ -110389,6 +110700,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ยุทธศาสตร์-ai",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ยุทธศาสตร์การจัดสรรงบประมาณ",
+      "title": "ยุทธศาสตร์การจัดสรรงบประมาณ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ยุทธศาสตร์การจัดสรรงบประมาณ",
       "degree": 1
     },
     {
@@ -111987,7 +112315,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ราคาน้ำมัน",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "30_Entities/Tags/ราคาน้ำมันอากาศยาน",
@@ -116135,7 +116463,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ศุภจี-สุธรรมพันธุ์",
-      "degree": 15
+      "degree": 16
     },
     {
       "id": "30_Entities/Tags/ศุภมาส",
@@ -118923,7 +119251,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สวมสิทธิ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/สวมสิทธิ-made-in-thailand",
@@ -119249,6 +119577,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/สหพันธ์การขนส่งทางบก",
+      "title": "สหพันธ์การขนส่งทางบก",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/สหพันธ์การขนส่งทางบก",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/สหภาพยุโรป",
       "title": "สหภาพยุโรป",
       "kind": "entity",
@@ -119365,7 +119710,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สหรัฐฯ",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/สหราชอาณาจักร",
@@ -120538,7 +120883,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สำนักงบประมาณ",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/สำนักงาน-ก.พ.",
@@ -128443,7 +128788,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การค้าและการลงทุน",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Topics/การค้าและการส่งออก",
@@ -131078,7 +131423,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การเมืองและการบริหารราชการ",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Topics/การเมืองและการเลือกตั้ง",
@@ -135379,7 +135724,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/โครงสร้างพื้นฐานและคมนาคม",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Topics/โครงสร้างพื้นฐานและพาณิชย์",
@@ -139731,7 +140076,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/พลังงาน",
-      "degree": 24
+      "degree": 25
     },
     {
       "id": "30_Entities/Topics/พลังงาน-กฎหมาย",
@@ -143743,7 +144088,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการคลัง",
-      "degree": 14
+      "degree": 15
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการค้า",
@@ -144730,6 +145075,23 @@
       "excerpt": "",
       "path": "30_Entities/Topics/สังคมและวัฒนธรรม",
       "degree": 3
+    },
+    {
+      "id": "30_Entities/Topics/สังคมและสวัสดิการ",
+      "title": "สังคมและสวัสดิการ",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/สังคมและสวัสดิการ",
+      "degree": 1
     },
     {
       "id": "30_Entities/Topics/สาธารณภัย-น้ำท่วม",
@@ -148656,7 +149018,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมบัญชีกลาง",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Units/กรมประชาสัมพันธ์",
@@ -149982,7 +150344,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงคมนาคม",
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "30_Entities/Units/กระทรวงคมนาคม-กรมทางหลวงชนบท",
@@ -150186,7 +150548,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงพลังงาน",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "30_Entities/Units/กระทรวงพลังงาน-(moe)",
@@ -150305,7 +150667,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงพาณิชย์",
-      "degree": 60
+      "degree": 61
     },
     {
       "id": "30_Entities/Units/กระทรวงพาณิชย์-(กรมการค้าต่างประเทศ)",
@@ -154521,7 +154883,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สำนักโฆษกประจำสำนักนายกรัฐมนตรี",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Units/สำนักโฆษกรัฐบาล",
@@ -154572,7 +154934,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สำนักงบประมาณ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Units/สำนักงาน-ก.พ.",
@@ -229311,6 +229673,321 @@
       "source": "20_Posts/IEAT-official-2026-11-30-procurement-calendar-egp",
       "target": "30_Entities/Sectors/ก่อสร้าง",
       "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/CGD-aggregator-2026-12-01-cgd-welfare-card-dec-transfer-birth-registration-online-dec1",
+      "target": "30_Entities/Units/กรมบัญชีกลาง",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/CGD-aggregator-2026-12-01-cgd-welfare-card-dec-transfer-birth-registration-online-dec1",
+      "target": "30_Entities/Topics/สังคมและสวัสดิการ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/CGD-aggregator-2026-12-01-cgd-welfare-card-dec-transfer-birth-registration-online-dec1",
+      "target": "30_Entities/Tags/บัตรสวัสดิการแห่งรัฐ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/CGD-aggregator-2026-12-01-cgd-welfare-card-dec-transfer-birth-registration-online-dec1",
+      "target": "30_Entities/Tags/กรมบัญชีกลาง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/CGD-aggregator-2026-12-01-cgd-welfare-card-dec-transfer-birth-registration-online-dec1",
+      "target": "30_Entities/Tags/แจ้งเกิดออนไลน์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/CGD-aggregator-2026-12-01-cgd-welfare-card-dec-transfer-birth-registration-online-dec1",
+      "target": "30_Entities/Tags/สวมสิทธิ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/CGD-aggregator-2026-12-01-cgd-welfare-card-dec-transfer-birth-registration-online-dec1",
+      "target": "30_Entities/Sectors/ค้าปลีก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/CGD-aggregator-2026-12-01-cgd-welfare-card-dec-transfer-birth-registration-online-dec1",
+      "target": "30_Entities/Sectors/ภาครัฐ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/CGD-aggregator-2026-12-01-cgd-welfare-card-dec-transfer-birth-registration-online-dec1",
+      "target": "30_Entities/Sectors/ไอทีและดิจิทัล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-01-mot-free-motorway-m7-m9-m81-dec16-newyear-dec1",
+      "target": "30_Entities/Units/กระทรวงคมนาคม",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-01-mot-free-motorway-m7-m9-m81-dec16-newyear-dec1",
+      "target": "30_Entities/Topics/โครงสร้างพื้นฐานและคมนาคม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-01-mot-free-motorway-m7-m9-m81-dec16-newyear-dec1",
+      "target": "30_Entities/Tags/ครม.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-01-mot-free-motorway-m7-m9-m81-dec16-newyear-dec1",
+      "target": "30_Entities/Tags/มอเตอร์เวย์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-01-mot-free-motorway-m7-m9-m81-dec16-newyear-dec1",
+      "target": "30_Entities/Tags/m7",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-01-mot-free-motorway-m7-m9-m81-dec16-newyear-dec1",
+      "target": "30_Entities/Tags/m9",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-01-mot-free-motorway-m7-m9-m81-dec16-newyear-dec1",
+      "target": "30_Entities/Tags/m81",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-01-mot-free-motorway-m7-m9-m81-dec16-newyear-dec1",
+      "target": "30_Entities/Tags/ปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-01-mot-free-motorway-m7-m9-m81-dec16-newyear-dec1",
+      "target": "30_Entities/Tags/พระราชพิธีถวายพระเพลิงพระบรมศพ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-01-mot-free-motorway-m7-m9-m81-dec16-newyear-dec1",
+      "target": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-01-mot-free-motorway-m7-m9-m81-dec16-newyear-dec1",
+      "target": "30_Entities/Sectors/ท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-01-mot-free-motorway-m7-m9-m81-dec16-newyear-dec1",
+      "target": "30_Entities/Sectors/ค้าปลีก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-01-mot-free-motorway-m7-m9-m81-dec16-newyear-dec1",
+      "target": "30_Entities/Sectors/โครงสร้างพื้นฐาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-01-energy-diesel-refinery-price-cut-dec1-26-truck-protest",
+      "target": "30_Entities/Units/กระทรวงพลังงาน",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-01-energy-diesel-refinery-price-cut-dec1-26-truck-protest",
+      "target": "30_Entities/Topics/พลังงาน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-01-energy-diesel-refinery-price-cut-dec1-26-truck-protest",
+      "target": "30_Entities/Tags/ดีเซล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-01-energy-diesel-refinery-price-cut-dec1-26-truck-protest",
+      "target": "30_Entities/Tags/ราคาน้ำมัน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-01-energy-diesel-refinery-price-cut-dec1-26-truck-protest",
+      "target": "30_Entities/Tags/กบน.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-01-energy-diesel-refinery-price-cut-dec1-26-truck-protest",
+      "target": "30_Entities/Tags/สหพันธ์การขนส่งทางบก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-01-energy-diesel-refinery-price-cut-dec1-26-truck-protest",
+      "target": "30_Entities/Tags/truck-power",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-01-energy-diesel-refinery-price-cut-dec1-26-truck-protest",
+      "target": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-01-energy-diesel-refinery-price-cut-dec1-26-truck-protest",
+      "target": "30_Entities/Sectors/พลังงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-01-energy-diesel-refinery-price-cut-dec1-26-truck-protest",
+      "target": "30_Entities/Sectors/เกษตร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-01-moc-section301-rebuttal-jan5-exempt-16-categories-dec1",
+      "target": "30_Entities/Units/กระทรวงพาณิชย์",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-01-moc-section301-rebuttal-jan5-exempt-16-categories-dec1",
+      "target": "30_Entities/Topics/การค้าและการลงทุน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-01-moc-section301-rebuttal-jan5-exempt-16-categories-dec1",
+      "target": "30_Entities/Tags/มาตรา-301",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-01-moc-section301-rebuttal-jan5-exempt-16-categories-dec1",
+      "target": "30_Entities/Tags/สหรัฐฯ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-01-moc-section301-rebuttal-jan5-exempt-16-categories-dec1",
+      "target": "30_Entities/Tags/ภาษีนำเข้า",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-01-moc-section301-rebuttal-jan5-exempt-16-categories-dec1",
+      "target": "30_Entities/Tags/ข้าวหอมมะลิ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-01-moc-section301-rebuttal-jan5-exempt-16-categories-dec1",
+      "target": "30_Entities/Tags/art",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-01-moc-section301-rebuttal-jan5-exempt-16-categories-dec1",
+      "target": "30_Entities/Tags/ศุภจี-สุธรรมพันธุ์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-01-moc-section301-rebuttal-jan5-exempt-16-categories-dec1",
+      "target": "30_Entities/Sectors/ส่งออก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-01-moc-section301-rebuttal-jan5-exempt-16-categories-dec1",
+      "target": "30_Entities/Sectors/เกษตรแปรรูป",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-01-moc-section301-rebuttal-jan5-exempt-16-categories-dec1",
+      "target": "30_Entities/Sectors/อิเล็กทรอนิกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-01-moc-section301-rebuttal-jan5-exempt-16-categories-dec1",
+      "target": "30_Entities/Sectors/ยางพารา",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-01-moc-section301-rebuttal-jan5-exempt-16-categories-dec1",
+      "target": "30_Entities/Sectors/ภาษีนำเข้า",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BB-aggregator-2026-12-01-bb-budget-2571-strategy-6-areas-cabinet-dec1",
+      "target": "30_Entities/Units/สำนักงบประมาณ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/BB-aggregator-2026-12-01-bb-budget-2571-strategy-6-areas-cabinet-dec1",
+      "target": "30_Entities/Topics/เศรษฐกิจและการคลัง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/BB-aggregator-2026-12-01-bb-budget-2571-strategy-6-areas-cabinet-dec1",
+      "target": "30_Entities/Tags/งบประมาณ-2571",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BB-aggregator-2026-12-01-bb-budget-2571-strategy-6-areas-cabinet-dec1",
+      "target": "30_Entities/Tags/ยุทธศาสตร์การจัดสรรงบประมาณ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BB-aggregator-2026-12-01-bb-budget-2571-strategy-6-areas-cabinet-dec1",
+      "target": "30_Entities/Tags/สำนักงบประมาณ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BB-aggregator-2026-12-01-bb-budget-2571-strategy-6-areas-cabinet-dec1",
+      "target": "30_Entities/Tags/ครม.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BB-aggregator-2026-12-01-bb-budget-2571-strategy-6-areas-cabinet-dec1",
+      "target": "30_Entities/Sectors/ภาครัฐ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BB-aggregator-2026-12-01-bb-budget-2571-strategy-6-areas-cabinet-dec1",
+      "target": "30_Entities/Sectors/ไอทีและดิจิทัล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BB-aggregator-2026-12-01-bb-budget-2571-strategy-6-areas-cabinet-dec1",
+      "target": "30_Entities/Sectors/ที่ปรึกษา",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPOKESMAN-aggregator-2026-12-01-cabinet-dec1-appointments-pkr-ocsc-moph-energy-boards",
+      "target": "30_Entities/Units/สำนักโฆษกประจำสำนักนายกรัฐมนตรี",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/SPOKESMAN-aggregator-2026-12-01-cabinet-dec1-appointments-pkr-ocsc-moph-energy-boards",
+      "target": "30_Entities/Topics/การเมืองและการบริหารราชการ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/SPOKESMAN-aggregator-2026-12-01-cabinet-dec1-appointments-pkr-ocsc-moph-energy-boards",
+      "target": "30_Entities/Tags/ครม.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPOKESMAN-aggregator-2026-12-01-cabinet-dec1-appointments-pkr-ocsc-moph-energy-boards",
+      "target": "30_Entities/Tags/แต่งตั้งโยกย้าย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPOKESMAN-aggregator-2026-12-01-cabinet-dec1-appointments-pkr-ocsc-moph-energy-boards",
+      "target": "30_Entities/Tags/ปคร.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPOKESMAN-aggregator-2026-12-01-cabinet-dec1-appointments-pkr-ocsc-moph-energy-boards",
+      "target": "30_Entities/Tags/กฤษฎีกา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPOKESMAN-aggregator-2026-12-01-cabinet-dec1-appointments-pkr-ocsc-moph-energy-boards",
+      "target": "30_Entities/Tags/ดีอี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPOKESMAN-aggregator-2026-12-01-cabinet-dec1-appointments-pkr-ocsc-moph-energy-boards",
+      "target": "30_Entities/Tags/ขสมก.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPOKESMAN-aggregator-2026-12-01-cabinet-dec1-appointments-pkr-ocsc-moph-energy-boards",
+      "target": "30_Entities/Tags/กปน.",
+      "label": "แท็ก"
     }
   ]
 }
