@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-01T13:00:08.490Z",
+  "generated_at": "2026-12-02T11:00:38.636Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 8580,
-    "edges": 14592,
+    "nodes": 8600,
+    "edges": 14648,
     "unresolved": 0,
     "by_kind": {
-      "case": 1951,
-      "entity": 6629
+      "case": 1956,
+      "entity": 6644
     },
     "by_entity_group": {
-      "ภาคส่วน": 525,
-      "แท็ก": 4308,
-      "หมวด": 1179,
-      "หน่วย": 617
+      "ภาคส่วน": 526,
+      "แท็ก": 4318,
+      "หมวด": 1182,
+      "หน่วย": 618
     },
     "by_label": {
-      "เผยแพร่โดย": 1924,
-      "อยู่ในหมวด": 1938,
-      "แท็ก": 9343,
-      "เกี่ยวข้องกับภาคส่วน": 1387
+      "เผยแพร่โดย": 1929,
+      "อยู่ในหมวด": 1943,
+      "แท็ก": 9372,
+      "เกี่ยวข้องกับภาคส่วน": 1404
     }
   },
   "unresolved_samples": [],
@@ -10662,6 +10662,30 @@
       "excerpt": "เมื่อวันที่ 28 พฤศจิกายน 2569 คณะพนักงานสืบสวนกรมสอบสวนคดีพิเศษ (DSI) เปิดเผยความคืบหน้าการตรวจสอบบัญชีธนาคารของบุคคลหนึ่ง ซึ่งถูกนายกัณฐัศว์ พงศ์ไพบูลย์เวชย์ หรือกันจอมพลัง ใช้เป็นช่องทางเรี่ยไรรับเงินบริจาคในปี 2567 ผ่",
       "path": "20_Posts/DSI-aggregator-2026-11-28-dsi-traces-mule-account-foundation-donations-gold-shop-nov28",
       "degree": 13
+    },
+    {
+      "id": "20_Posts/DSI-aggregator-2026-12-02-dsi-search-red-tiger-lottery-nonthaburi-foundation-donation-dec2",
+      "title": "ดีเอสไอค้นโกดังและบริษัทใน จ.นนทบุรี ตรวจเส้นทางเงินบริจาคมูลนิธิ เชื่อมลอตเตอรี่ออนไลน์และบัญชีม้า",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-02",
+      "case_id": "DSI-aggregator-2026-12-02-dsi-search-red-tiger-lottery-nonthaburi-foundation-donation-dec2",
+      "crime_type": "กฎหมายและความยุติธรรม",
+      "bureau": "กรมสอบสวนคดีพิเศษ (DSI)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "DSI",
+        "ลอตเตอรี่ออนไลน์",
+        "บัญชีม้า",
+        "เงินบริจาค",
+        "นอมินี",
+        "นนทบุรี"
+      ],
+      "excerpt": "เวลา 11.30 น. ของวันที่ 2 ธันวาคม 2569 เจ้าหน้าที่กรมสอบสวนคดีพิเศษ (DSI) ร่วมกับสถาบันนิติวิทยาศาสตร์ และตำรวจ สภ.รัตนาธิเบศร์ นำโดยผู้ตรวจราชการสำนักงานปลัดกระทรวงยุติธรรม และผู้อำนวยการกองกิจการอำนวยความยุติธรรม เข้าต",
+      "path": "20_Posts/DSI-aggregator-2026-12-02-dsi-search-red-tiger-lottery-nonthaburi-foundation-donation-dec2",
+      "degree": 12
     },
     {
       "id": "20_Posts/dsi-disciplinary-complaint-senate-case-20260914",
@@ -24270,6 +24294,31 @@
       "degree": 11
     },
     {
+      "id": "20_Posts/MOF-aggregator-2026-12-02-mof-ari-care-sfis-share-200k-accounts-3800m-debt-dec2",
+      "title": "คลังผนึก ARI-AMC เปิด ARI CARE ช่วย 2 แสนบัญชี มูลหนี้ 3.8 พันล้านบาท แก้หนี้ครัวเรือน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-02",
+      "case_id": "MOF-aggregator-2026-12-02-mof-ari-care-sfis-share-200k-accounts-3800m-debt-dec2",
+      "crime_type": "เศรษฐกิจและการคลัง",
+      "bureau": "กระทรวงการคลัง",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ARI CARE",
+        "ARI-AMC",
+        "SFIs Share",
+        "หนี้ครัวเรือน",
+        "NPL",
+        "ออมสิน",
+        "เครดิตบูโร"
+      ],
+      "excerpt": "เมื่อวันที่ 2 ธันวาคม 2569 นายเอกนิติ นิติทัณฑ์ประภาศ รัฐมนตรีว่าการกระทรวงการคลัง เปิดตัวโครงการ ARI CARE, SFIs SHARE ร่วมกับสมาคมสถาบันการเงินของรัฐ และบริษัท บริหารสินทรัพย์ อารีย์ จำกัด (ARI-AMC) เพื่อช่วยครัวเรือนที",
+      "path": "20_Posts/MOF-aggregator-2026-12-02-mof-ari-care-sfis-share-200k-accounts-3800m-debt-dec2",
+      "degree": 13
+    },
+    {
       "id": "20_Posts/MOF-customs.go.th-2026-08-19-bangkok-customs-office-inspection-policy",
       "title": "รักษาการที่ปรึกษาด้านพัฒนาการจัดเก็บภาษี กรมศุลกากร ตรวจเยี่ยมมอบนโยบายสำนักงานศุลกากรกรุงเทพ",
       "kind": "case",
@@ -27045,6 +27094,31 @@
       "excerpt": "เมื่อวันที่ 1 ธันวาคม 2569 ที่ประชุมคณะรัฐมนตรีมีมติเห็นชอบร่างกฎกระทรวงยกเว้นค่าธรรมเนียมการใช้ยานยนต์บนทางหลวงพิเศษหมายเลข 7 หมายเลข 9 และหมายเลข 81 รวม 2 ฉบับ ตามที่กระทรวงคมนาคมเสนอ ตามที่รองโฆษกประจำสำนักนายกรัฐมนตร",
       "path": "20_Posts/MOT-aggregator-2026-12-01-mot-free-motorway-m7-m9-m81-dec16-newyear-dec1",
       "degree": 13
+    },
+    {
+      "id": "20_Posts/MOT-aggregator-2026-12-02-mot-10-newyear-2570-gifts-free-expressway-airfare-cap-dec2",
+      "title": "คมนาคมอัด 10 ของขวัญปีใหม่ 2570 ฟรีมอเตอร์เวย์-ทางด่วน หั่นเพดานราคาตั๋วเครื่องบิน 20%",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-02",
+      "case_id": "MOT-aggregator-2026-12-02-mot-10-newyear-2570-gifts-free-expressway-airfare-cap-dec2",
+      "crime_type": "โครงสร้างพื้นฐานและคมนาคม",
+      "bureau": "กระทรวงคมนาคม",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ปีใหม่ 2570",
+        "มอเตอร์เวย์ฟรี",
+        "ทางด่วนฟรี",
+        "เพดานราคาตั๋วเครื่องบิน",
+        "EMV",
+        "เป๋าตัง",
+        "Smart Travel"
+      ],
+      "excerpt": "เมื่อวันที่ 2 ธันวาคม 2569 นายพิพัฒน์ รัชกิจประการ รัฐมนตรีว่าการกระทรวงคมนาคม เป็นประธานการประชุมเตรียมมาตรการการเดินทางช่วงเทศกาลปีใหม่ 2570 ซึ่งมีวันหยุดยาว 4 วัน ตั้งแต่ 31 ธันวาคม 2569 ถึง 3 มกราคม 2570 และคาดว่าประ",
+      "path": "20_Posts/MOT-aggregator-2026-12-02-mot-10-newyear-2570-gifts-free-expressway-airfare-cap-dec2",
+      "degree": 14
     },
     {
       "id": "20_Posts/MOT-dlt.go.th-2026-08-18-dlt-traffic-ticket-tax-renewal-policy-august-2026",
@@ -31408,6 +31482,28 @@
       "excerpt": "รายงานวิเคราะห์เผยว่าวิกฤตน้ำมันโลกจากความขัดแย้งสหรัฐ-อิหร่านได้เปิดเผยจุดอ่อนเชิงยุทธศาสตร์ของไทยอย่างชัดเจน โดยไทยมีอัตราการพึ่งพาพลังงานนำเข้าสุทธิสูงที่สุดในภูมิภาคอาเซียน ความสามารถในการผลิตน้ำมันดิบภายในประเทศ (Se",
       "path": "20_Posts/oil-dependence-2026-06-18-b1c2d3e4",
       "degree": 10
+    },
+    {
+      "id": "20_Posts/OMBUDSMAN-aggregator-2026-12-02-ombudsman-thai-dress-unesco-heritage-xiamen-dec2",
+      "title": "ผู้ตรวจการแผ่นดินนำบุคลากรสวมชุดไทย ร่วมติดตามการประกาศขึ้นทะเบียนชุดไทยเป็นมรดกวัฒนธรรมของยูเนสโก",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-02",
+      "case_id": "OMBUDSMAN-aggregator-2026-12-02-ombudsman-thai-dress-unesco-heritage-xiamen-dec2",
+      "crime_type": "วัฒนธรรมและสังคม",
+      "bureau": "ผู้ตรวจการแผ่นดิน",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ชุดไทย",
+        "ยูเนสโก",
+        "มรดกวัฒนธรรมที่จับต้องไม่ได้",
+        "ผู้ตรวจการแผ่นดิน"
+      ],
+      "excerpt": "เมื่อวันที่ 2 ธันวาคม 2569 นายทรงศักดิ์ สายเชื้อ ประธานผู้ตรวจการแผ่นดิน พร้อมผู้ตรวจการแผ่นดินอีก 2 ท่าน นำคณะผู้บริหาร ข้าราชการ และเจ้าหน้าที่สวมชุดไทยร่วมติดตามการถ่ายทอดสดการประกาศขึ้นทะเบียน ชุดไทย เป็นรายการตัวแทน",
+      "path": "20_Posts/OMBUDSMAN-aggregator-2026-12-02-ombudsman-thai-dress-unesco-heritage-xiamen-dec2",
+      "degree": 6
     },
     {
       "id": "20_Posts/oncb-drug-australia-taiwan-20260703",
@@ -37361,6 +37457,29 @@
       "excerpt": "ศูนย์ประชาสัมพันธ์กรมอุตุนิยมวิทยาออกประกาศฉบับที่ 13 (337/2569) วันที่ 30 พฤศจิกายน 2569 เตือนฝนตกหนักถึงหนักมากบางแห่งในภาคใต้ต่อเนื่องจากหย่อมความกดอากาศต่ำในอันดามันตอนล่างและมวลอากาศเย็นจากจีน ทำให้มรสุมตะวันออกเฉีย",
       "path": "20_Posts/TMD-aggregator-2026-11-30-heavy-rain-warning-13-south",
       "degree": 7
+    },
+    {
+      "id": "20_Posts/TMD-aggregator-2026-12-02-tmd-forecast-dec2-7-south-heavy-rain-north-cold",
+      "title": "กรมอุตุฯ พยากรณ์ 2-7 ธ.ค. 69 ภาคใต้ฝนหนักโดยเฉพาะ 3-4 ธ.ค. เตือนน้ำท่วมฉับพลัน ภาคเหนือเย็น ยอดดอย 6 องศา",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-02",
+      "case_id": "TMD-aggregator-2026-12-02-tmd-forecast-dec2-7-south-heavy-rain-north-cold",
+      "crime_type": "ภัยพิบัติและสิ่งแวดล้อม",
+      "bureau": "กรมอุตุนิยมวิทยา",
+      "area": "",
+      "status": "",
+      "tags": [
+        "พยากรณ์อากาศ",
+        "ฝนตกหนักภาคใต้",
+        "น้ำท่วมฉับพลัน",
+        "อากาศเย็น",
+        "กรมอุตุนิยมวิทยา"
+      ],
+      "excerpt": "กรมอุตุนิยมวิทยาพยากรณ์อากาศรายภาคช่วงวันที่ 2-7 ธันวาคม 2569 โดยภาคใต้ยังมีฝนตกหนักบางพื้นที่ โดยเฉพาะวันที่ 3-4 ธันวาคม ให้ระวังน้ำท่วมฉับพลันและน้ำป่าไหลหลากในพื้นที่ลาดเชิงเขา ใกล้ทางน้ำ และที่ลุ่ม ภาคใต้ฝั่งตะวันออก",
+      "path": "20_Posts/TMD-aggregator-2026-12-02-tmd-forecast-dec2-7-south-heavy-rain-north-cold",
+      "degree": 11
     },
     {
       "id": "20_Posts/tmd-bavi-typhoon-20260705-001",
@@ -44638,7 +44757,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/dsi",
-      "degree": 23
+      "degree": 24
     },
     {
       "id": "30_Entities/Sectors/dsi-connect-2026",
@@ -46681,6 +46800,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/การเงินและสถาบันการเงิน",
+      "title": "การเงินและสถาบันการเงิน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/การเงินและสถาบันการเงิน",
+      "degree": 2
+    },
+    {
       "id": "30_Entities/Sectors/การจัดการของเสีย",
       "title": "การจัดการของเสีย",
       "kind": "entity",
@@ -46814,7 +46950,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การบิน",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Sectors/การแบ่งปันข้อมูลดิจิทัล",
@@ -47103,7 +47239,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตร",
-      "degree": 37
+      "degree": 38
     },
     {
       "id": "30_Entities/Sectors/เกษตร-ปศุสัตว์",
@@ -47392,7 +47528,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
-      "degree": 2
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/ข้อมูลเกษตร",
@@ -47868,7 +48004,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ค้าปลีก",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Sectors/ค้าปลีกบริการ",
@@ -48735,7 +48871,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ท่องเที่ยว",
-      "degree": 18
+      "degree": 20
     },
     {
       "id": "30_Entities/Sectors/ท่องเที่ยวชุมชน",
@@ -49551,7 +49687,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ประกันภัย",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/ประกันสังคม",
@@ -50180,7 +50316,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ฟินเทค",
-      "degree": 6
+      "degree": 8
     },
     {
       "id": "30_Entities/Sectors/ฟินเทคเพื่อสังคม",
@@ -50316,7 +50452,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ภาครัฐ",
-      "degree": 4
+      "degree": 6
     },
     {
       "id": "30_Entities/Sectors/ภาษี",
@@ -53257,7 +53393,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ไอทีและดิจิทัล",
-      "degree": 2
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/1-อำเภอ-1-ศูนย์บำบัด",
@@ -55875,6 +56011,40 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/aquatech-asia-2026",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ari-amc",
+      "title": "ARI-AMC",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ari-amc",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ari-care",
+      "title": "ARI CARE",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ari-care",
       "degree": 1
     },
     {
@@ -61145,7 +61315,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/dsi",
-      "degree": 23
+      "degree": 24
     },
     {
       "id": "30_Entities/Tags/dsi-connect-2026",
@@ -62233,6 +62403,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ems-run-2026",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/emv",
+      "title": "EMV",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/emv",
       "degree": 1
     },
     {
@@ -70138,7 +70325,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/npl",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/nqf",
@@ -73575,6 +73762,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/sfis-share",
+      "title": "SFIs Share",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/sfis-share",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/sgc",
       "title": "SGC",
       "kind": "entity",
@@ -73997,6 +74201,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/smart-transport",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/smart-travel",
+      "title": "Smart Travel",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/smart-travel",
       "degree": 1
     },
     {
@@ -81069,7 +81290,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมอุตุนิยมวิทยา",
-      "degree": 41
+      "degree": 42
     },
     {
       "id": "30_Entities/Tags/กรมอุตุฯ",
@@ -89892,7 +90113,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เครดิตบูโร",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/เครดิตเรตติ้ง",
@@ -90963,7 +91184,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เงินบริจาค",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/เงินบำนาญ",
@@ -92578,7 +92799,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ชุดไทย",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ชุมชน",
@@ -96131,7 +96352,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ทางด่วนฟรี",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ทางด่วนภูเก็ต",
@@ -98239,7 +98460,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/นนทบุรี",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/นบข.",
@@ -98749,7 +98970,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/นอมินี",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Tags/นอมินีต่างชาติ",
@@ -99344,7 +99565,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/น้ำท่วมฉับพลัน",
-      "degree": 28
+      "degree": 29
     },
     {
       "id": "30_Entities/Tags/น้ำท่วมซ้ำซาก",
@@ -100585,7 +100806,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/บัญชีม้า",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Tags/บัตรคนจน",
@@ -103509,7 +103730,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ปีใหม่-2570",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ปุ๋ย",
@@ -103628,7 +103849,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เป๋าตัง",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/เปิดตลาดสินค้าเกษตร",
@@ -104003,6 +104224,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/ผู้โดยสาร",
       "degree": 3
+    },
+    {
+      "id": "30_Entities/Tags/ผู้ตรวจการแผ่นดิน",
+      "title": "ผู้ตรวจการแผ่นดิน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ผู้ตรวจการแผ่นดิน",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/ผู้ต้องขัง",
@@ -104597,7 +104835,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ฝนตกหนักภาคใต้",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ฝนตกหนักมาก",
@@ -105447,7 +105685,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/พยากรณ์อากาศ",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/พยาธิใบไม้ตับ",
@@ -106858,6 +107096,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เพดานราคา",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/เพดานราคาตั๋วเครื่องบิน",
+      "title": "เพดานราคาตั๋วเครื่องบิน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เพดานราคาตั๋วเครื่องบิน",
       "degree": 1
     },
     {
@@ -108578,6 +108833,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/มรดกวัฒนธรรมที่จับต้องไม่ได้",
+      "title": "มรดกวัฒนธรรมที่จับต้องไม่ได้",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/มรดกวัฒนธรรมที่จับต้องไม่ได้",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/มรสุม",
       "title": "มรสุม",
       "kind": "entity",
@@ -108949,6 +109221,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/มอเตอร์เวย์-m82",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/มอเตอร์เวย์ฟรี",
+      "title": "มอเตอร์เวย์ฟรี",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/มอเตอร์เวย์ฟรี",
       "degree": 1
     },
     {
@@ -110819,7 +111108,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ยูเนสโก",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/เยาวชน",
@@ -114151,6 +114440,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ลพบุรี",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ลอตเตอรี่ออนไลน์",
+      "title": "ลอตเตอรี่ออนไลน์",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ลอตเตอรี่ออนไลน์",
       "degree": 1
     },
     {
@@ -122617,7 +122923,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/หนี้ครัวเรือน",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/หนี้สาธารณะ",
@@ -124300,7 +124606,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ออมสิน",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/อ้อย",
@@ -124538,7 +124844,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อากาศเย็น",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/อากาศหนาว",
@@ -127089,6 +127395,23 @@
       "excerpt": "",
       "path": "30_Entities/Topics/กฎหมายและความมั่นคงดิจิทัล",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Topics/กฎหมายและความยุติธรรม",
+      "title": "กฎหมายและความยุติธรรม",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/กฎหมายและความยุติธรรม",
+      "degree": 1
     },
     {
       "id": "30_Entities/Topics/กฎหมายและนโยบาย",
@@ -135724,7 +136047,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/โครงสร้างพื้นฐานและคมนาคม",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Topics/โครงสร้างพื้นฐานและพาณิชย์",
@@ -141235,6 +141558,23 @@
       "degree": 5
     },
     {
+      "id": "30_Entities/Topics/ภัยพิบัติและสิ่งแวดล้อม",
+      "title": "ภัยพิบัติและสิ่งแวดล้อม",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/ภัยพิบัติและสิ่งแวดล้อม",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Topics/ภัยพิบัติและสิ่งแวดล้อม-สารปนเปื้อนในแหล่งน้ำ",
       "title": "ภัยพิบัติและสิ่งแวดล้อม: สารปนเปื้อนในแหล่งน้ำ",
       "kind": "entity",
@@ -143190,6 +143530,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Topics/วัฒนธรรมและสังคม",
+      "title": "วัฒนธรรมและสังคม",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/วัฒนธรรมและสังคม",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Topics/วันหยุดราชการกรณีพิเศษจากอุทกภัย",
       "title": "วันหยุดราชการกรณีพิเศษจากอุทกภัย",
       "kind": "entity",
@@ -144088,7 +144445,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการคลัง",
-      "degree": 15
+      "degree": 16
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการค้า",
@@ -149664,7 +150021,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมสอบสวนคดีพิเศษ-(dsi)",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Units/กรมสารนิเทศ",
@@ -149732,7 +150089,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมอุตุนิยมวิทยา",
-      "degree": 36
+      "degree": 37
     },
     {
       "id": "30_Entities/Units/กรมอุตุนิยมวิทยา-(tmd)",
@@ -149919,7 +150276,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงการคลัง",
-      "degree": 38
+      "degree": 39
     },
     {
       "id": "30_Entities/Units/กระทรวงการคลัง-(การพิจารณาร่าง-พ.ร.บ.-งบประมาณ-2570)",
@@ -150344,7 +150701,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงคมนาคม",
-      "degree": 14
+      "degree": 15
     },
     {
       "id": "30_Entities/Units/กระทรวงคมนาคม-กรมทางหลวงชนบท",
@@ -153625,6 +153982,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/ผู้จัดการ-สุดสัปดาห์",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Units/ผู้ตรวจการแผ่นดิน",
+      "title": "ผู้ตรวจการแผ่นดิน",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/ผู้ตรวจการแผ่นดิน",
       "degree": 1
     },
     {
@@ -229987,6 +230361,286 @@
     {
       "source": "20_Posts/SPOKESMAN-aggregator-2026-12-01-cabinet-dec1-appointments-pkr-ocsc-moph-energy-boards",
       "target": "30_Entities/Tags/กปน.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-02-mof-ari-care-sfis-share-200k-accounts-3800m-debt-dec2",
+      "target": "30_Entities/Units/กระทรวงการคลัง",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-02-mof-ari-care-sfis-share-200k-accounts-3800m-debt-dec2",
+      "target": "30_Entities/Topics/เศรษฐกิจและการคลัง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-02-mof-ari-care-sfis-share-200k-accounts-3800m-debt-dec2",
+      "target": "30_Entities/Tags/ari-care",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-02-mof-ari-care-sfis-share-200k-accounts-3800m-debt-dec2",
+      "target": "30_Entities/Tags/ari-amc",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-02-mof-ari-care-sfis-share-200k-accounts-3800m-debt-dec2",
+      "target": "30_Entities/Tags/sfis-share",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-02-mof-ari-care-sfis-share-200k-accounts-3800m-debt-dec2",
+      "target": "30_Entities/Tags/หนี้ครัวเรือน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-02-mof-ari-care-sfis-share-200k-accounts-3800m-debt-dec2",
+      "target": "30_Entities/Tags/npl",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-02-mof-ari-care-sfis-share-200k-accounts-3800m-debt-dec2",
+      "target": "30_Entities/Tags/ออมสิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-02-mof-ari-care-sfis-share-200k-accounts-3800m-debt-dec2",
+      "target": "30_Entities/Tags/เครดิตบูโร",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-02-mof-ari-care-sfis-share-200k-accounts-3800m-debt-dec2",
+      "target": "30_Entities/Sectors/การเงินและสถาบันการเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-02-mof-ari-care-sfis-share-200k-accounts-3800m-debt-dec2",
+      "target": "30_Entities/Sectors/ฟินเทค",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-02-mof-ari-care-sfis-share-200k-accounts-3800m-debt-dec2",
+      "target": "30_Entities/Sectors/ไอทีและดิจิทัล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-02-mof-ari-care-sfis-share-200k-accounts-3800m-debt-dec2",
+      "target": "30_Entities/Sectors/ภาครัฐ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-02-mot-10-newyear-2570-gifts-free-expressway-airfare-cap-dec2",
+      "target": "30_Entities/Units/กระทรวงคมนาคม",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-02-mot-10-newyear-2570-gifts-free-expressway-airfare-cap-dec2",
+      "target": "30_Entities/Topics/โครงสร้างพื้นฐานและคมนาคม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-02-mot-10-newyear-2570-gifts-free-expressway-airfare-cap-dec2",
+      "target": "30_Entities/Tags/ปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-02-mot-10-newyear-2570-gifts-free-expressway-airfare-cap-dec2",
+      "target": "30_Entities/Tags/มอเตอร์เวย์ฟรี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-02-mot-10-newyear-2570-gifts-free-expressway-airfare-cap-dec2",
+      "target": "30_Entities/Tags/ทางด่วนฟรี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-02-mot-10-newyear-2570-gifts-free-expressway-airfare-cap-dec2",
+      "target": "30_Entities/Tags/เพดานราคาตั๋วเครื่องบิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-02-mot-10-newyear-2570-gifts-free-expressway-airfare-cap-dec2",
+      "target": "30_Entities/Tags/emv",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-02-mot-10-newyear-2570-gifts-free-expressway-airfare-cap-dec2",
+      "target": "30_Entities/Tags/เป๋าตัง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-02-mot-10-newyear-2570-gifts-free-expressway-airfare-cap-dec2",
+      "target": "30_Entities/Tags/smart-travel",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-02-mot-10-newyear-2570-gifts-free-expressway-airfare-cap-dec2",
+      "target": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-02-mot-10-newyear-2570-gifts-free-expressway-airfare-cap-dec2",
+      "target": "30_Entities/Sectors/ท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-02-mot-10-newyear-2570-gifts-free-expressway-airfare-cap-dec2",
+      "target": "30_Entities/Sectors/การบิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-02-mot-10-newyear-2570-gifts-free-expressway-airfare-cap-dec2",
+      "target": "30_Entities/Sectors/ค้าปลีก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-02-mot-10-newyear-2570-gifts-free-expressway-airfare-cap-dec2",
+      "target": "30_Entities/Sectors/ฟินเทค",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-02-tmd-forecast-dec2-7-south-heavy-rain-north-cold",
+      "target": "30_Entities/Units/กรมอุตุนิยมวิทยา",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-02-tmd-forecast-dec2-7-south-heavy-rain-north-cold",
+      "target": "30_Entities/Topics/ภัยพิบัติและสิ่งแวดล้อม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-02-tmd-forecast-dec2-7-south-heavy-rain-north-cold",
+      "target": "30_Entities/Tags/พยากรณ์อากาศ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-02-tmd-forecast-dec2-7-south-heavy-rain-north-cold",
+      "target": "30_Entities/Tags/ฝนตกหนักภาคใต้",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-02-tmd-forecast-dec2-7-south-heavy-rain-north-cold",
+      "target": "30_Entities/Tags/น้ำท่วมฉับพลัน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-02-tmd-forecast-dec2-7-south-heavy-rain-north-cold",
+      "target": "30_Entities/Tags/อากาศเย็น",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-02-tmd-forecast-dec2-7-south-heavy-rain-north-cold",
+      "target": "30_Entities/Tags/กรมอุตุนิยมวิทยา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-02-tmd-forecast-dec2-7-south-heavy-rain-north-cold",
+      "target": "30_Entities/Sectors/เกษตร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-02-tmd-forecast-dec2-7-south-heavy-rain-north-cold",
+      "target": "30_Entities/Sectors/ท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-02-tmd-forecast-dec2-7-south-heavy-rain-north-cold",
+      "target": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-02-tmd-forecast-dec2-7-south-heavy-rain-north-cold",
+      "target": "30_Entities/Sectors/ประกันภัย",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DSI-aggregator-2026-12-02-dsi-search-red-tiger-lottery-nonthaburi-foundation-donation-dec2",
+      "target": "30_Entities/Units/กรมสอบสวนคดีพิเศษ-(dsi)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/DSI-aggregator-2026-12-02-dsi-search-red-tiger-lottery-nonthaburi-foundation-donation-dec2",
+      "target": "30_Entities/Topics/กฎหมายและความยุติธรรม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/DSI-aggregator-2026-12-02-dsi-search-red-tiger-lottery-nonthaburi-foundation-donation-dec2",
+      "target": "30_Entities/Tags/dsi",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DSI-aggregator-2026-12-02-dsi-search-red-tiger-lottery-nonthaburi-foundation-donation-dec2",
+      "target": "30_Entities/Tags/ลอตเตอรี่ออนไลน์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DSI-aggregator-2026-12-02-dsi-search-red-tiger-lottery-nonthaburi-foundation-donation-dec2",
+      "target": "30_Entities/Tags/บัญชีม้า",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DSI-aggregator-2026-12-02-dsi-search-red-tiger-lottery-nonthaburi-foundation-donation-dec2",
+      "target": "30_Entities/Tags/เงินบริจาค",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DSI-aggregator-2026-12-02-dsi-search-red-tiger-lottery-nonthaburi-foundation-donation-dec2",
+      "target": "30_Entities/Tags/นอมินี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DSI-aggregator-2026-12-02-dsi-search-red-tiger-lottery-nonthaburi-foundation-donation-dec2",
+      "target": "30_Entities/Tags/นนทบุรี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DSI-aggregator-2026-12-02-dsi-search-red-tiger-lottery-nonthaburi-foundation-donation-dec2",
+      "target": "30_Entities/Sectors/การเงินและสถาบันการเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DSI-aggregator-2026-12-02-dsi-search-red-tiger-lottery-nonthaburi-foundation-donation-dec2",
+      "target": "30_Entities/Sectors/ภาครัฐ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DSI-aggregator-2026-12-02-dsi-search-red-tiger-lottery-nonthaburi-foundation-donation-dec2",
+      "target": "30_Entities/Sectors/ไอทีและดิจิทัล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DSI-aggregator-2026-12-02-dsi-search-red-tiger-lottery-nonthaburi-foundation-donation-dec2",
+      "target": "30_Entities/Sectors/dsi",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/OMBUDSMAN-aggregator-2026-12-02-ombudsman-thai-dress-unesco-heritage-xiamen-dec2",
+      "target": "30_Entities/Units/ผู้ตรวจการแผ่นดิน",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/OMBUDSMAN-aggregator-2026-12-02-ombudsman-thai-dress-unesco-heritage-xiamen-dec2",
+      "target": "30_Entities/Topics/วัฒนธรรมและสังคม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/OMBUDSMAN-aggregator-2026-12-02-ombudsman-thai-dress-unesco-heritage-xiamen-dec2",
+      "target": "30_Entities/Tags/ชุดไทย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/OMBUDSMAN-aggregator-2026-12-02-ombudsman-thai-dress-unesco-heritage-xiamen-dec2",
+      "target": "30_Entities/Tags/ยูเนสโก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/OMBUDSMAN-aggregator-2026-12-02-ombudsman-thai-dress-unesco-heritage-xiamen-dec2",
+      "target": "30_Entities/Tags/มรดกวัฒนธรรมที่จับต้องไม่ได้",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/OMBUDSMAN-aggregator-2026-12-02-ombudsman-thai-dress-unesco-heritage-xiamen-dec2",
+      "target": "30_Entities/Tags/ผู้ตรวจการแผ่นดิน",
       "label": "แท็ก"
     }
   ]
