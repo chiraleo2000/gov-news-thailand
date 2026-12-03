@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-02T13:00:08.349Z",
+  "generated_at": "2026-12-03T11:00:04.929Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 8600,
-    "edges": 14648,
+    "nodes": 8624,
+    "edges": 14717,
     "unresolved": 0,
     "by_kind": {
-      "case": 1956,
-      "entity": 6644
+      "case": 1962,
+      "entity": 6662
     },
     "by_entity_group": {
-      "ภาคส่วน": 526,
-      "แท็ก": 4318,
+      "ภาคส่วน": 533,
+      "แท็ก": 4329,
       "หมวด": 1182,
       "หน่วย": 618
     },
     "by_label": {
-      "เผยแพร่โดย": 1929,
-      "อยู่ในหมวด": 1943,
-      "แท็ก": 9372,
-      "เกี่ยวข้องกับภาคส่วน": 1404
+      "เผยแพร่โดย": 1935,
+      "อยู่ในหมวด": 1949,
+      "แท็ก": 9402,
+      "เกี่ยวข้องกับภาคส่วน": 1431
     }
   },
   "unresolved_samples": [],
@@ -7170,6 +7170,29 @@
       "degree": 9
     },
     {
+      "id": "20_Posts/COMMERCE-aggregator-2026-12-03-customs-ewaste-psic-certificates",
+      "title": "ศุลกากรบังคับใบรับรองตรวจสอบก่อนนำเข้า สกัดลักลอบนำเข้าขยะอิเล็กทรอนิกส์",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-03",
+      "case_id": "COMMERCE-aggregator-2026-12-03-customs-ewaste-psic-certificates",
+      "crime_type": "เศรษฐกิจและการคลัง",
+      "bureau": "กรมศุลกากร",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กรมศุลกากร",
+        "ขยะอิเล็กทรอนิกส์",
+        "PSIC",
+        "กากอุตสาหกรรม",
+        "นำเข้า"
+      ],
+      "excerpt": "กรมศุลกากรออกแนวปฏิบัติใหม่เมื่อวันที่ 2 ธันวาคม 2569 กำหนดให้ผู้นำเข้าสินค้าที่เสี่ยงปนเปื้อนขยะอิเล็กทรอนิกส์ต้องมีใบรับรองการตรวจสอบก่อนการขนส่ง หรือ Pre-shipment Inspection Certificate (PSIC) ที่ออกโดยผู้ตรวจสอบอิสระ",
+      "path": "20_Posts/COMMERCE-aggregator-2026-12-03-customs-ewaste-psic-certificates",
+      "degree": 13
+    },
+    {
       "id": "20_Posts/commerce-eudr-rubber-20260726",
       "title": "Thailand's low-risk EUDR status gives Thai rubber a competitive edge",
       "kind": "case",
@@ -11867,6 +11890,29 @@
       "degree": 10
     },
     {
+      "id": "20_Posts/ENERGY-aggregator-2026-12-03-oil-fund-gasohol-e10-75satang",
+      "title": "กบน. ขึ้นราคาน้ำมันเบนซิน-แก๊สโซฮอล์ E10 ลิตรละ 75 สตางค์ ดีเซลคงเดิม",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-03",
+      "case_id": "ENERGY-aggregator-2026-12-03-oil-fund-gasohol-e10-75satang",
+      "crime_type": "พลังงาน",
+      "bureau": "คณะกรรมการบริหารกองทุนน้ำมันเชื้อเพลิง (กบน.)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กบน.",
+        "กองทุนน้ำมันเชื้อเพลิง",
+        "แก๊สโซฮอล์ E10",
+        "ราคาน้ำมัน",
+        "ตะวันออกกลาง"
+      ],
+      "excerpt": "เมื่อวันที่ 2 ธันวาคม 2569 คณะกรรมการบริหารกองทุนน้ำมันเชื้อเพลิง หรือ กบน. มีมติปรับขึ้นราคาขายปลีกน้ำมันเบนซินและแก๊สโซฮอล์ E10 ลิตรละ 0.75 บาท มีผลตั้งแต่วันที่ 3 ธันวาคม 2569 ขณะที่แก๊สโซฮอล์ E20 และน้ำมันดีเซลยังคงร",
+      "path": "20_Posts/ENERGY-aggregator-2026-12-03-oil-fund-gasohol-e10-75satang",
+      "degree": 11
+    },
+    {
       "id": "20_Posts/ENERGY-bangkokbiznews.com-2026-09-16-diesel-price-cut-4baht",
       "title": "ราชกิจจาฯ ประกาศ กบง. ลดราคาน้ำมันดีเซล ณ โรงกลั่น 4 บาท/ลิตร มีผล 16 ก.ย. - 31 ต.ค. 69",
       "kind": "case",
@@ -12228,6 +12274,29 @@
       "excerpt": "ที่ประชุมคณะรัฐมนตรีเมื่อวันที่ 15 กันยายน 2569 ซึ่งมีนายพิพัฒน์ รัชกิจประการ รองนายกรัฐมนตรีและรัฐมนตรีว่าการ กระทรวงคมนาคม เป็นประธานแทนนายกรัฐมนตรีที่เดินทางไปเวียดนาม มีมติเห็นชอบให้การไฟฟ้าฝ่ายผลิตแห่งประเทศไทย (กฟผ",
       "path": "20_Posts/ENERGY-thaipublica.org-2026-09-16-egat-sirikit-dam-upgrade",
       "degree": 6
+    },
+    {
+      "id": "20_Posts/ENV-aggregator-2026-12-03-pcd-kraburi-water-sampling",
+      "title": "คพ.เก็บตัวอย่างน้ำกระบุรีอีก 8 จุด ส่งตรวจ 3 ห้องปฏิบัติการ",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-03",
+      "case_id": "ENV-aggregator-2026-12-03-pcd-kraburi-water-sampling",
+      "crime_type": "ภัยพิบัติและสิ่งแวดล้อม",
+      "bureau": "กรมควบคุมมลพิษ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กรมควบคุมมลพิษ",
+        "แม่น้ำกระบุรี",
+        "น้ำขุ่น",
+        "ระนอง",
+        "คุณภาพน้ำ"
+      ],
+      "excerpt": "กรมควบคุมมลพิษ กระทรวงทรัพยากรธรรมชาติและสิ่งแวดล้อม รายงานความคืบหน้าการแก้ไขปัญหาน้ำขุ่นในแม่น้ำกระบุรี จังหวัดระนอง เมื่อวันที่ 3 ธันวาคม 2569 โดยนายสุรินทร์ วรกิจธำรง อธิบดีกรมควบคุมมลพิษ แจ้งว่าสำนักงานสิ่งแวดล้อมแล",
+      "path": "20_Posts/ENV-aggregator-2026-12-03-pcd-kraburi-water-sampling",
+      "degree": 11
     },
     {
       "id": "20_Posts/ENVIRONMENT-aggregator-2026-11-24-mnre-cabinet-bang-pakong-estuary-4-subdistricts-environmental-protection-zone-irrawaddy-dolphin-nov24",
@@ -24316,6 +24385,75 @@
       ],
       "excerpt": "เมื่อวันที่ 2 ธันวาคม 2569 นายเอกนิติ นิติทัณฑ์ประภาศ รัฐมนตรีว่าการกระทรวงการคลัง เปิดตัวโครงการ ARI CARE, SFIs SHARE ร่วมกับสมาคมสถาบันการเงินของรัฐ และบริษัท บริหารสินทรัพย์ อารีย์ จำกัด (ARI-AMC) เพื่อช่วยครัวเรือนที",
       "path": "20_Posts/MOF-aggregator-2026-12-02-mof-ari-care-sfis-share-200k-accounts-3800m-debt-dec2",
+      "degree": 13
+    },
+    {
+      "id": "20_Posts/MOF-aggregator-2026-12-03-loan-screening-board-rooftop-solar",
+      "title": "บอร์ดกลั่นกรองเงินกู้ นัดประชุมพิเศษ 4 ธ.ค. รื้อเกณฑ์โซลาร์ภาคประชาชน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-03",
+      "case_id": "MOF-aggregator-2026-12-03-loan-screening-board-rooftop-solar",
+      "crime_type": "พลังงาน",
+      "bureau": "กระทรวงการคลัง",
+      "area": "",
+      "status": "",
+      "tags": [
+        "โซลาร์ภาคประชาชน",
+        "เงินกู้",
+        "ปลัดกระทรวงการคลัง",
+        "กระทรวงมหาดไทย",
+        "ครม. 8 ธ.ค."
+      ],
+      "excerpt": "เมื่อวันที่ 3 ธันวาคม 2569 ปลัดกระทรวงการคลัง ในฐานะประธานคณะกรรมการกลั่นกรองการใช้จ่ายเงินกู้ ระบุว่าคณะกรรมการอาจนัดประชุมวาระพิเศษในวันที่ 4 ธันวาคม 2569 เพื่อพิจารณาปรับหลักเกณฑ์โครงการโซลาร์ภาคประชาชน หากได้ข้อสรุปเ",
+      "path": "20_Posts/MOF-aggregator-2026-12-03-loan-screening-board-rooftop-solar",
+      "degree": 11
+    },
+    {
+      "id": "20_Posts/MOF-aggregator-2026-12-03-rd-bribe-expense-royal-decree-oecd",
+      "title": "สรรพากรแจงปมสินบน เดิมเป็นรายจ่ายต้องห้าม ต้องออก พ.ร.ฎ. ใหม่ รับเงื่อนไข OECD",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-03",
+      "case_id": "MOF-aggregator-2026-12-03-rd-bribe-expense-royal-decree-oecd",
+      "crime_type": "เศรษฐกิจและการคลัง",
+      "bureau": "กรมสรรพากร",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กรมสรรพากร",
+        "สินบน",
+        "รายจ่ายต้องห้าม",
+        "พ.ร.ฎ.",
+        "OECD"
+      ],
+      "excerpt": "กรมสรรพากรออกมาชี้แจงเมื่อวันที่ 2 ธันวาคม 2569 กรณีที่คณะรัฐมนตรีเมื่อวันที่ 1 ธันวาคม 2569 อนุมัติหลักการร่างพระราชกฤษฎีกากำหนดให้รายจ่ายที่เป็นสินบนไม่ถือเป็นรายจ่ายในการคำนวณกำไรสุทธิทางภาษี โดยนายศุภชัย บำรุงศรี โฆษ",
+      "path": "20_Posts/MOF-aggregator-2026-12-03-rd-bribe-expense-royal-decree-oecd",
+      "degree": 10
+    },
+    {
+      "id": "20_Posts/MOF-aggregator-2026-12-03-tisa-cabinet-dec-deduct-800k",
+      "title": "คลังชงครม. ธ.ค.นี้ เคาะ TISA ชูลดหย่อนภาษีสูงสุด 8 แสนบาท เริ่ม 1 ม.ค.70",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-03",
+      "case_id": "MOF-aggregator-2026-12-03-tisa-cabinet-dec-deduct-800k",
+      "crime_type": "เศรษฐกิจและการคลัง",
+      "bureau": "สำนักงานเศรษฐกิจการคลัง",
+      "area": "",
+      "status": "",
+      "tags": [
+        "TISA",
+        "ลดหย่อนภาษี",
+        "การออม",
+        "ก.ล.ต.",
+        "ภาษีปี 2570"
+      ],
+      "excerpt": "เมื่อวันที่ 3 ธันวาคม 2569 กระทรวงการคลังแจ้งว่าจะเสนอมาตรการการออมส่วนบุคคลที่เรียกว่า TISA ให้คณะรัฐมนตรีพิจารณาภายในเดือนธันวาคมนี้ โดยนายวินิจ วิเศษสุวรรณภูมิ ผู้อำนวยการสำนักงานเศรษฐกิจการคลังและโฆษกกระทรวงการคลัง เ",
+      "path": "20_Posts/MOF-aggregator-2026-12-03-tisa-cabinet-dec-deduct-800k",
       "degree": 13
     },
     {
@@ -45338,6 +45476,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/psic",
+      "title": "PSIC",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/psic",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/regtech",
       "title": "RegTech",
       "kind": "entity",
@@ -46018,6 +46173,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Sectors/กฎหมายและบัญชี",
+      "title": "กฎหมายและบัญชี",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/กฎหมายและบัญชี",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/กมธ.การอุตสาหกรรม",
       "title": "กมธ.การอุตสาหกรรม",
       "kind": "entity",
@@ -46542,7 +46714,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/กากอุตสาหกรรม",
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "30_Entities/Sectors/การกำกับดูแลดิจิทัล",
@@ -46814,7 +46986,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การเงินและสถาบันการเงิน",
-      "degree": 2
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/การจัดการของเสีย",
@@ -47239,7 +47411,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตร",
-      "degree": 38
+      "degree": 39
     },
     {
       "id": "30_Entities/Sectors/เกษตร-ปศุสัตว์",
@@ -47528,7 +47700,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/ข้อมูลเกษตร",
@@ -48004,7 +48176,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ค้าปลีก",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Sectors/ค้าปลีกบริการ",
@@ -48718,7 +48890,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ตลาดทุน",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/ตลาดแรงงาน",
@@ -48769,6 +48941,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ต่อต้านการทุจริต",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ติดตั้งโซลาร์",
+      "title": "ติดตั้งโซลาร์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ติดตั้งโซลาร์",
       "degree": 1
     },
     {
@@ -49350,6 +49539,23 @@
       "degree": 3
     },
     {
+      "id": "30_Entities/Sectors/นำเข้า-ส่งออก",
+      "title": "นำเข้า-ส่งออก",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/นำเข้า-ส่งออก",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/นำเข้าสินค้าเกษตร",
       "title": "นำเข้าสินค้าเกษตร",
       "kind": "entity",
@@ -49381,7 +49587,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/น้ำประปา",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/น้ำประปาและน้ำดื่ม",
@@ -50146,7 +50352,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงาน",
-      "degree": 34
+      "degree": 35
     },
     {
       "id": "30_Entities/Sectors/พลังงานชีวภาพ",
@@ -50180,7 +50386,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงานทดแทน",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/พลังงานนิวเคลียร์",
@@ -50316,7 +50522,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ฟินเทค",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Sectors/ฟินเทคเพื่อสังคม",
@@ -50452,7 +50658,24 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ภาครัฐ",
-      "degree": 6
+      "degree": 9
+    },
+    {
+      "id": "30_Entities/Sectors/ภาครัฐท้องถิ่น",
+      "title": "ภาครัฐท้องถิ่น",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ภาครัฐท้องถิ่น",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/ภาษี",
@@ -50673,6 +50896,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ภาษีบุคคลธรรมดา",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ภาษีปี-2570",
+      "title": "ภาษีปี 2570",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ภาษีปี-2570",
       "degree": 1
     },
     {
@@ -51608,7 +51848,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ลดหย่อนภาษี",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/โลจิสติกส์",
@@ -51625,7 +51865,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โลจิสติกส์",
-      "degree": 20
+      "degree": 21
     },
     {
       "id": "30_Entities/Sectors/โลจิสติกส์ทางการแพทย์",
@@ -52373,7 +52613,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สิ่งแวดล้อม",
-      "degree": 35
+      "degree": 37
     },
     {
       "id": "30_Entities/Sectors/สิ่งแวดล้อมและการจัดการกากของเสีย",
@@ -52818,6 +53058,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/เหมืองแร่และอุตสาหกรรม",
+      "title": "เหมืองแร่และอุตสาหกรรม",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/เหมืองแร่และอุตสาหกรรม",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/องค์กรกำกับดูแล",
       "title": "องค์กรกำกับดูแล",
       "kind": "entity",
@@ -53257,7 +53514,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อุตสาหกรรมรีไซเคิล",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/อุตสาหกรรมสร้างสรรค์",
@@ -70478,7 +70735,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/oecd",
-      "degree": 14
+      "degree": 15
     },
     {
       "id": "30_Entities/Tags/offences",
@@ -72127,6 +72384,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/psi",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/psic",
+      "title": "PSIC",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/psic",
       "degree": 1
     },
     {
@@ -76720,6 +76994,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/tisa",
+      "title": "TISA",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/tisa",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/tisi",
       "title": "TISI",
       "kind": "entity",
@@ -79182,7 +79473,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ก.ล.ต.",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/กกต",
@@ -79709,7 +80000,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กบน.",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/กบินทร์บุรี",
@@ -80423,7 +80714,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมควบคุมมลพิษ",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Tags/กรมควบคุมโรค",
@@ -81052,7 +81343,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมศุลกากร",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/กรมส่งเสริมการเกษตร",
@@ -81222,7 +81513,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมสรรพากร",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Tags/กรมสอบสวนคดีพิเศษ",
@@ -81953,7 +82244,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงมหาดไทย",
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "30_Entities/Tags/กระทรวงมหาดไทย-(กรมส่งเสริมการปกครองท้องถิ่น)",
@@ -82820,7 +83111,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กองทุนน้ำมันเชื้อเพลิง",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/กองทุนประกันความเสี่ยงลูกจ้าง",
@@ -83160,7 +83451,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กากอุตสาหกรรม",
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "30_Entities/Tags/ก๊าซชีวภาพ",
@@ -84710,6 +85001,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/การออม",
+      "title": "การออม",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/การออม",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/การออมหลังเกษียณ",
       "title": "การออมหลังเกษียณ",
       "kind": "entity",
@@ -85577,6 +85885,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/แก๊สโซฮอล์-e10",
+      "title": "แก๊สโซฮอล์ E10",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/แก๊สโซฮอล์-e10",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/แก้หนี้",
       "title": "แก้หนี้",
       "kind": "entity",
@@ -85812,7 +86137,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ขยะอิเล็กทรอนิกส์",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/ขสมก.",
@@ -87683,6 +88008,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/ครม.",
       "degree": 75
+    },
+    {
+      "id": "30_Entities/Tags/ครม.-8-ธ.ค.",
+      "title": "ครม. 8 ธ.ค.",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ครม.-8-ธ.ค.",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/ครม.สัญจร",
@@ -89742,6 +90084,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/คุณภาพน้ำ",
+      "title": "คุณภาพน้ำ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/คุณภาพน้ำ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/คุณภาพน้ำบริโภค",
       "title": "คุณภาพน้ำบริโภค",
       "kind": "entity",
@@ -91014,7 +91373,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เงินกู้",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/เงินกู้ต่างประเทศ",
@@ -93394,7 +93753,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/โซลาร์ภาคประชาชน",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/โซลาร์รูฟท็อป",
@@ -95094,7 +95453,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ตะวันออกกลาง",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/ตักบาตร",
@@ -99398,6 +99757,23 @@
       "degree": 6
     },
     {
+      "id": "30_Entities/Tags/น้ำขุ่น",
+      "title": "น้ำขุ่น",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/น้ำขุ่น",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/นำเข้า",
       "title": "นำเข้า",
       "kind": "entity",
@@ -99412,7 +99788,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/นำเข้า",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/นำเข้าสินค้าเกษตร",
@@ -103155,6 +103531,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ปลัดกระทรวงการคลัง",
+      "title": "ปลัดกระทรวงการคลัง",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ปลัดกระทรวงการคลัง",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ปลัดกระทรวงเกษตร",
       "title": "ปลัดกระทรวงเกษตร",
       "kind": "entity",
@@ -105226,6 +105619,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/พ.ร.ก.ฉุกเฉิน",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/พ.ร.ฎ.",
+      "title": "พ.ร.ฎ.",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/พ.ร.ฎ.",
       "degree": 1
     },
     {
@@ -108357,6 +108767,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ภาษีปี-2570",
+      "title": "ภาษีปี 2570",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ภาษีปี-2570",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ภาษีมาตรา-301",
       "title": "ภาษีมาตรา 301",
       "kind": "entity",
@@ -110224,7 +110651,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แม่น้ำกระบุรี",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/แม่น้ำโขง",
@@ -111907,7 +112334,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ระนอง",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/ระบบกรีดยางความถี่ต่ำ",
@@ -112604,7 +113031,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ราคาน้ำมัน",
-      "degree": 20
+      "degree": 21
     },
     {
       "id": "30_Entities/Tags/ราคาน้ำมันอากาศยาน",
@@ -113012,6 +113439,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รามาธิบดี",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/รายจ่ายต้องห้าม",
+      "title": "รายจ่ายต้องห้าม",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/รายจ่ายต้องห้าม",
       "degree": 1
     },
     {
@@ -114423,7 +114867,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ลดหย่อนภาษี",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ลพบุรี",
@@ -122073,7 +122517,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สินบน",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/สินบน-40-ล้าน",
@@ -140399,7 +140843,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/พลังงาน",
-      "degree": 25
+      "degree": 27
     },
     {
       "id": "30_Entities/Topics/พลังงาน-กฎหมาย",
@@ -141572,7 +142016,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/ภัยพิบัติและสิ่งแวดล้อม",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Topics/ภัยพิบัติและสิ่งแวดล้อม-สารปนเปื้อนในแหล่งน้ำ",
@@ -144445,7 +144889,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการคลัง",
-      "degree": 16
+      "degree": 19
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการค้า",
@@ -149018,7 +149462,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมควบคุมมลพิษ",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Units/กรมควบคุมมลพิษ-(ร่วมกับสำนักงานเขตห้วยขวางและกรมธุรกิจพลังงาน)",
@@ -149732,7 +150176,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมศุลกากร",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Units/กรมเศรษฐกิจระหว่างประเทศ",
@@ -149970,7 +150414,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมสรรพากร",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Units/กรมสรรพากร-(rd)",
@@ -150276,7 +150720,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงการคลัง",
-      "degree": 39
+      "degree": 40
     },
     {
       "id": "30_Entities/Units/กระทรวงการคลัง-(การพิจารณาร่าง-พ.ร.บ.-งบประมาณ-2570)",
@@ -152775,7 +153219,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/คณะกรรมการบริหารกองทุนน้ำมันเชื้อเพลิง-(กบน.)",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Units/คณะกรรมการบริหารกองทุนน้ำมันเชื้อเพลิง-(กบน.)-กระทรวงพลังงาน",
@@ -156685,7 +157129,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สำนักงานเศรษฐกิจการคลัง",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Units/สำนักงานเศรษฐกิจการคลัง-(สศค.)",
@@ -230642,6 +231086,351 @@
       "source": "20_Posts/OMBUDSMAN-aggregator-2026-12-02-ombudsman-thai-dress-unesco-heritage-xiamen-dec2",
       "target": "30_Entities/Tags/ผู้ตรวจการแผ่นดิน",
       "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-tisa-cabinet-dec-deduct-800k",
+      "target": "30_Entities/Units/สำนักงานเศรษฐกิจการคลัง",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-tisa-cabinet-dec-deduct-800k",
+      "target": "30_Entities/Topics/เศรษฐกิจและการคลัง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-tisa-cabinet-dec-deduct-800k",
+      "target": "30_Entities/Tags/tisa",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-tisa-cabinet-dec-deduct-800k",
+      "target": "30_Entities/Tags/ลดหย่อนภาษี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-tisa-cabinet-dec-deduct-800k",
+      "target": "30_Entities/Tags/การออม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-tisa-cabinet-dec-deduct-800k",
+      "target": "30_Entities/Tags/ก.ล.ต.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-tisa-cabinet-dec-deduct-800k",
+      "target": "30_Entities/Tags/ภาษีปี-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-tisa-cabinet-dec-deduct-800k",
+      "target": "30_Entities/Sectors/การเงินและสถาบันการเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-tisa-cabinet-dec-deduct-800k",
+      "target": "30_Entities/Sectors/ตลาดทุน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-tisa-cabinet-dec-deduct-800k",
+      "target": "30_Entities/Sectors/ฟินเทค",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-tisa-cabinet-dec-deduct-800k",
+      "target": "30_Entities/Sectors/ภาครัฐ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-tisa-cabinet-dec-deduct-800k",
+      "target": "30_Entities/Sectors/ลดหย่อนภาษี",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-tisa-cabinet-dec-deduct-800k",
+      "target": "30_Entities/Sectors/ภาษีปี-2570",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-03-oil-fund-gasohol-e10-75satang",
+      "target": "30_Entities/Units/คณะกรรมการบริหารกองทุนน้ำมันเชื้อเพลิง-(กบน.)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-03-oil-fund-gasohol-e10-75satang",
+      "target": "30_Entities/Topics/พลังงาน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-03-oil-fund-gasohol-e10-75satang",
+      "target": "30_Entities/Tags/กบน.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-03-oil-fund-gasohol-e10-75satang",
+      "target": "30_Entities/Tags/กองทุนน้ำมันเชื้อเพลิง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-03-oil-fund-gasohol-e10-75satang",
+      "target": "30_Entities/Tags/แก๊สโซฮอล์-e10",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-03-oil-fund-gasohol-e10-75satang",
+      "target": "30_Entities/Tags/ราคาน้ำมัน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-03-oil-fund-gasohol-e10-75satang",
+      "target": "30_Entities/Tags/ตะวันออกกลาง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-03-oil-fund-gasohol-e10-75satang",
+      "target": "30_Entities/Sectors/พลังงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-03-oil-fund-gasohol-e10-75satang",
+      "target": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-03-oil-fund-gasohol-e10-75satang",
+      "target": "30_Entities/Sectors/เกษตร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-03-oil-fund-gasohol-e10-75satang",
+      "target": "30_Entities/Sectors/ค้าปลีก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-rd-bribe-expense-royal-decree-oecd",
+      "target": "30_Entities/Units/กรมสรรพากร",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-rd-bribe-expense-royal-decree-oecd",
+      "target": "30_Entities/Topics/เศรษฐกิจและการคลัง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-rd-bribe-expense-royal-decree-oecd",
+      "target": "30_Entities/Tags/กรมสรรพากร",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-rd-bribe-expense-royal-decree-oecd",
+      "target": "30_Entities/Tags/สินบน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-rd-bribe-expense-royal-decree-oecd",
+      "target": "30_Entities/Tags/รายจ่ายต้องห้าม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-rd-bribe-expense-royal-decree-oecd",
+      "target": "30_Entities/Tags/พ.ร.ฎ.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-rd-bribe-expense-royal-decree-oecd",
+      "target": "30_Entities/Tags/oecd",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-rd-bribe-expense-royal-decree-oecd",
+      "target": "30_Entities/Sectors/ภาครัฐ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-rd-bribe-expense-royal-decree-oecd",
+      "target": "30_Entities/Sectors/กฎหมายและบัญชี",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-rd-bribe-expense-royal-decree-oecd",
+      "target": "30_Entities/Sectors/การเงินและสถาบันการเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-03-customs-ewaste-psic-certificates",
+      "target": "30_Entities/Units/กรมศุลกากร",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-03-customs-ewaste-psic-certificates",
+      "target": "30_Entities/Topics/เศรษฐกิจและการคลัง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-03-customs-ewaste-psic-certificates",
+      "target": "30_Entities/Tags/กรมศุลกากร",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-03-customs-ewaste-psic-certificates",
+      "target": "30_Entities/Tags/ขยะอิเล็กทรอนิกส์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-03-customs-ewaste-psic-certificates",
+      "target": "30_Entities/Tags/psic",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-03-customs-ewaste-psic-certificates",
+      "target": "30_Entities/Tags/กากอุตสาหกรรม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-03-customs-ewaste-psic-certificates",
+      "target": "30_Entities/Tags/นำเข้า",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-03-customs-ewaste-psic-certificates",
+      "target": "30_Entities/Sectors/โลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-03-customs-ewaste-psic-certificates",
+      "target": "30_Entities/Sectors/อุตสาหกรรมรีไซเคิล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-03-customs-ewaste-psic-certificates",
+      "target": "30_Entities/Sectors/สิ่งแวดล้อม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-03-customs-ewaste-psic-certificates",
+      "target": "30_Entities/Sectors/นำเข้า-ส่งออก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-03-customs-ewaste-psic-certificates",
+      "target": "30_Entities/Sectors/psic",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-03-customs-ewaste-psic-certificates",
+      "target": "30_Entities/Sectors/กากอุตสาหกรรม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-loan-screening-board-rooftop-solar",
+      "target": "30_Entities/Units/กระทรวงการคลัง",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-loan-screening-board-rooftop-solar",
+      "target": "30_Entities/Topics/พลังงาน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-loan-screening-board-rooftop-solar",
+      "target": "30_Entities/Tags/โซลาร์ภาคประชาชน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-loan-screening-board-rooftop-solar",
+      "target": "30_Entities/Tags/เงินกู้",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-loan-screening-board-rooftop-solar",
+      "target": "30_Entities/Tags/ปลัดกระทรวงการคลัง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-loan-screening-board-rooftop-solar",
+      "target": "30_Entities/Tags/กระทรวงมหาดไทย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-loan-screening-board-rooftop-solar",
+      "target": "30_Entities/Tags/ครม.-8-ธ.ค.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-loan-screening-board-rooftop-solar",
+      "target": "30_Entities/Sectors/พลังงานทดแทน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-loan-screening-board-rooftop-solar",
+      "target": "30_Entities/Sectors/ติดตั้งโซลาร์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-loan-screening-board-rooftop-solar",
+      "target": "30_Entities/Sectors/การเงินและสถาบันการเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-03-loan-screening-board-rooftop-solar",
+      "target": "30_Entities/Sectors/ภาครัฐ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-03-pcd-kraburi-water-sampling",
+      "target": "30_Entities/Units/กรมควบคุมมลพิษ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-03-pcd-kraburi-water-sampling",
+      "target": "30_Entities/Topics/ภัยพิบัติและสิ่งแวดล้อม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-03-pcd-kraburi-water-sampling",
+      "target": "30_Entities/Tags/กรมควบคุมมลพิษ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-03-pcd-kraburi-water-sampling",
+      "target": "30_Entities/Tags/แม่น้ำกระบุรี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-03-pcd-kraburi-water-sampling",
+      "target": "30_Entities/Tags/น้ำขุ่น",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-03-pcd-kraburi-water-sampling",
+      "target": "30_Entities/Tags/ระนอง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-03-pcd-kraburi-water-sampling",
+      "target": "30_Entities/Tags/คุณภาพน้ำ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-03-pcd-kraburi-water-sampling",
+      "target": "30_Entities/Sectors/สิ่งแวดล้อม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-03-pcd-kraburi-water-sampling",
+      "target": "30_Entities/Sectors/น้ำประปา",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-03-pcd-kraburi-water-sampling",
+      "target": "30_Entities/Sectors/เหมืองแร่และอุตสาหกรรม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-03-pcd-kraburi-water-sampling",
+      "target": "30_Entities/Sectors/ภาครัฐท้องถิ่น",
+      "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
 }
