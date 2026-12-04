@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-03T13:00:07.573Z",
+  "generated_at": "2026-12-04T11:00:06.376Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 8624,
-    "edges": 14717,
+    "nodes": 8648,
+    "edges": 14786,
     "unresolved": 0,
     "by_kind": {
-      "case": 1962,
-      "entity": 6662
+      "case": 1968,
+      "entity": 6680
     },
     "by_entity_group": {
-      "ภาคส่วน": 533,
-      "แท็ก": 4329,
-      "หมวด": 1182,
+      "ภาคส่วน": 538,
+      "แท็ก": 4340,
+      "หมวด": 1184,
       "หน่วย": 618
     },
     "by_label": {
-      "เผยแพร่โดย": 1935,
-      "อยู่ในหมวด": 1949,
-      "แท็ก": 9402,
-      "เกี่ยวข้องกับภาคส่วน": 1431
+      "เผยแพร่โดย": 1941,
+      "อยู่ในหมวด": 1955,
+      "แท็ก": 9434,
+      "เกี่ยวข้องกับภาคส่วน": 1456
     }
   },
   "unresolved_samples": [],
@@ -7193,6 +7193,29 @@
       "degree": 13
     },
     {
+      "id": "20_Posts/COMMERCE-aggregator-2026-12-04-cpi-nov-3-13-percent",
+      "title": "เงินเฟ้อไทยเดือน พ.ย. 69 เพิ่ม 3.13% ต่ำกว่าคาด พาณิชย์ฯ คาดปี 70 อยู่ที่ 0.6-1.6%",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-04",
+      "case_id": "COMMERCE-aggregator-2026-12-04-cpi-nov-3-13-percent",
+      "crime_type": "เศรษฐกิจและการค้า",
+      "bureau": "กระทรวงพาณิชย์",
+      "area": "",
+      "status": "",
+      "tags": [
+        "เงินเฟ้อ",
+        "CPI",
+        "กระทรวงพาณิชย์",
+        "ธปท.",
+        "เอลนีโญ"
+      ],
+      "excerpt": "กระทรวงพาณิชย์ประกาศเมื่อวันศุกร์ที่ 4 ธันวาคม 2569 ว่าดัชนีราคาผู้บริโภคทั่วไป (CPI) เดือนพฤศจิกายน 2569 เพิ่มขึ้น 3.13% เมื่อเทียบกับเดือนเดียวกันของปีก่อน ชะลอลงจากอัตราเพิ่มขึ้น 3.90% ในเดือนตุลาคม ซึ่งเป็นครั้งแรกใน",
+      "path": "20_Posts/COMMERCE-aggregator-2026-12-04-cpi-nov-3-13-percent",
+      "degree": 11
+    },
+    {
       "id": "20_Posts/commerce-eudr-rubber-20260726",
       "title": "Thailand's low-risk EUDR status gives Thai rubber a competitive edge",
       "kind": "case",
@@ -11913,6 +11936,30 @@
       "degree": 11
     },
     {
+      "id": "20_Posts/ENERGY-aggregator-2026-12-04-energy-five-priorities-transition",
+      "title": "อรรถนันท์ชูแผนพลังงาน 5 ข้อ ตัดต้นทุนน้ำมันกลั่นเกิน 1 หมื่นล้านบาท เปิดเสรีไฟฟ้าสะอาดและเก็บค่าไฟดาต้าเซ็นเตอร์เพิ่ม",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-04",
+      "case_id": "ENERGY-aggregator-2026-12-04-energy-five-priorities-transition",
+      "crime_type": "พลังงาน",
+      "bureau": "กระทรวงพลังงาน",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ภาพรวมพลังงาน",
+        "Direct PPA",
+        "TPA",
+        "CAT 9",
+        "LNG",
+        "ไบโอดีเซล"
+      ],
+      "excerpt": "เมื่อวันที่ 3 ธันวาคม 2569 นายอรรถนันท์ พรหมพันธ์ รัฐมนตรีว่าการกระทรวงพลังงาน กล่าวในงานเสวนา Dare to Do: Energy Transition ที่เครือเนชั่นจัดขึ้น โดยระบุว่าความขัดแย้งทางภูมิรัฐศาสตร์และมาตรการการค้าระหว่างประเทศ เช่น ก",
+      "path": "20_Posts/ENERGY-aggregator-2026-12-04-energy-five-priorities-transition",
+      "degree": 13
+    },
+    {
       "id": "20_Posts/ENERGY-bangkokbiznews.com-2026-09-16-diesel-price-cut-4baht",
       "title": "ราชกิจจาฯ ประกาศ กบง. ลดราคาน้ำมันดีเซล ณ โรงกลั่น 4 บาท/ลิตร มีผล 16 ก.ย. - 31 ต.ค. 69",
       "kind": "case",
@@ -12296,6 +12343,29 @@
       ],
       "excerpt": "กรมควบคุมมลพิษ กระทรวงทรัพยากรธรรมชาติและสิ่งแวดล้อม รายงานความคืบหน้าการแก้ไขปัญหาน้ำขุ่นในแม่น้ำกระบุรี จังหวัดระนอง เมื่อวันที่ 3 ธันวาคม 2569 โดยนายสุรินทร์ วรกิจธำรง อธิบดีกรมควบคุมมลพิษ แจ้งว่าสำนักงานสิ่งแวดล้อมแล",
       "path": "20_Posts/ENV-aggregator-2026-12-03-pcd-kraburi-water-sampling",
+      "degree": 11
+    },
+    {
+      "id": "20_Posts/ENV-aggregator-2026-12-04-pcd-mekong-cyanide-below-standard",
+      "title": "คพ. ผลตรวจแม่น้ำโขง 4 จุด พบไซยาไนด์ต่ำกว่าเกณฑ์ หลังพบปนเปื้อนในลำธารฝั่งลาว",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-04",
+      "case_id": "ENV-aggregator-2026-12-04-pcd-mekong-cyanide-below-standard",
+      "crime_type": "สิ่งแวดล้อม",
+      "bureau": "กรมควบคุมมลพิษ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "แม่น้ำโขง",
+        "ไซยาไนด์",
+        "คพ.",
+        "คุณภาพน้ำ",
+        "ข้ามพรมแดน"
+      ],
+      "excerpt": "กรมควบคุมมลพิษ กระทรวงทรัพยากรธรรมชาติและสิ่งแวดล้อม เปิดเผยผลการตรวจคุณภาพน้ำแม่น้ำโขง 4 จุดในจังหวัดหนองคาย บึงกาฬ และนครพนม ซึ่งดำเนินการหลังพบการปนเปื้อนไซยาไนด์ในห้วยหินไหล ลำธารสาขาแห่งหนึ่งในแขวงเชียงขวาง สปป.ลาว ",
+      "path": "20_Posts/ENV-aggregator-2026-12-04-pcd-mekong-cyanide-below-standard",
       "degree": 11
     },
     {
@@ -15912,6 +15982,29 @@
       "excerpt": "นายอนุทิน ชาญวีรกูล นายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงมหาดไทย เปิดเผยผ่านรายการ “คุยกับนายกฯ อนุทิน” เมื่อวันที่ 28 พฤศจิกายน 2569 ว่า รัฐบาลเตรียมออกมาตรการห้ามส่งออกสารเคมีที่ใช้เป็นสารตั้งต้นในการถลุงแร่ โดยคาดว่าจะ",
       "path": "20_Posts/GOV-aggregator-2026-11-28-govt-ban-export-mining-precursor-chemicals-nov30-nov28",
       "degree": 14
+    },
+    {
+      "id": "20_Posts/GOV-aggregator-2026-12-04-pmo-consular-cyber-incident",
+      "title": "รัฐบาลยืนยันเหตุโจมตีไซเบอร์ระบบสำนักนายกฯ และข้อมูลกรมการกงสุล สั่ง สกมช. สอบด่วน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-04",
+      "case_id": "GOV-aggregator-2026-12-04-pmo-consular-cyber-incident",
+      "crime_type": "ดิจิทัลและความมั่นคงไซเบอร์",
+      "bureau": "สำนักนายกรัฐมนตรี",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ภัยไซเบอร์",
+        "สกมช.",
+        "กรมการกงสุล",
+        "ข้อมูลรั่วไหล",
+        "PDPA"
+      ],
+      "excerpt": "รัฐบาลไทยยืนยันว่าเกิดเหตุความมั่นคงปลอดภัยไซเบอร์ที่กระทบระบบสารสนเทศของสำนักนายกรัฐมนตรี รวมถึงข้อมูลที่เกี่ยวข้องกับกรมการกงสุล กระทรวงการต่างประเทศ หลังมีข้อกล่าวอ้างการเผยแพร่ข้อมูลรั่วไหลทางออนไลน์ปรากฏขึ้นเมื่อวัน",
+      "path": "20_Posts/GOV-aggregator-2026-12-04-pmo-consular-cyber-incident",
+      "degree": 11
     },
     {
       "id": "20_Posts/gov-baht-low-2026-06-23-010",
@@ -27257,6 +27350,53 @@
       "excerpt": "เมื่อวันที่ 2 ธันวาคม 2569 นายพิพัฒน์ รัชกิจประการ รัฐมนตรีว่าการกระทรวงคมนาคม เป็นประธานการประชุมเตรียมมาตรการการเดินทางช่วงเทศกาลปีใหม่ 2570 ซึ่งมีวันหยุดยาว 4 วัน ตั้งแต่ 31 ธันวาคม 2569 ถึง 3 มกราคม 2570 และคาดว่าประ",
       "path": "20_Posts/MOT-aggregator-2026-12-02-mot-10-newyear-2570-gifts-free-expressway-airfare-cap-dec2",
       "degree": 14
+    },
+    {
+      "id": "20_Posts/MOT-aggregator-2026-12-04-rama2-dec25-toll-free-expressway",
+      "title": "พิพัฒน์ตั้งเป้า 25 ธ.ค. จบงานก่อสร้างพระราม 2 เปิดทางด่วนช่วงใหม่ทดลองใช้ฟรี เชื่อม M82",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-04",
+      "case_id": "MOT-aggregator-2026-12-04-rama2-dec25-toll-free-expressway",
+      "crime_type": "คมนาคมและขนส่ง",
+      "bureau": "กระทรวงคมนาคม",
+      "area": "",
+      "status": "",
+      "tags": [
+        "พระราม 2",
+        "ทางด่วน",
+        "M82",
+        "M8",
+        "กรมทางหลวง",
+        "กทพ."
+      ],
+      "excerpt": "เมื่อวันที่ 2 ธันวาคม 2569 นายพิพัฒน์ รัชกิจประการ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงคมนาคม ประกาศเป้าหมายให้งานก่อสร้างบนถนนพระราม 2 หรือทางหลวงหมายเลข 35 แล้วเสร็จภายในวันที่ 25 ธันวาคม 2569 หลังหารือกับกรมทางหลวง",
+      "path": "20_Posts/MOT-aggregator-2026-12-04-rama2-dec25-toll-free-expressway",
+      "degree": 12
+    },
+    {
+      "id": "20_Posts/MOT-aggregator-2026-12-04-seaplane-sandbox-koh-lipe",
+      "title": "คมนาคมเร่งเครื่องบินน้ำ ทดสอบแซนด์บ็อกซ์เกาะหลีเป๊ะ 180 วัน หนุนท่องเที่ยวมูลค่าสูงฝั่งอันดามัน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-04",
+      "case_id": "MOT-aggregator-2026-12-04-seaplane-sandbox-koh-lipe",
+      "crime_type": "คมนาคมและขนส่ง",
+      "bureau": "กระทรวงคมนาคม",
+      "area": "",
+      "status": "",
+      "tags": [
+        "เครื่องบินน้ำ",
+        "เกาะหลีเป๊ะ",
+        "ท่องเที่ยวมูลค่าสูง",
+        "กระบี่",
+        "Sandbox"
+      ],
+      "excerpt": "กระทรวงคมนาคมเตรียมเปิดให้บริการเครื่องบินน้ำในประเทศไทย เพื่อเพิ่มการเชื่อมต่อทางอากาศสำหรับการท่องเที่ยวบนเกาะและชายฝั่ง และตอบสนองการเปลี่ยนผ่านสู่การท่องเที่ยวมูลค่าสูง ตามรายงานของ Thailand Business News เมื่อวันที่",
+      "path": "20_Posts/MOT-aggregator-2026-12-04-seaplane-sandbox-koh-lipe",
+      "degree": 11
     },
     {
       "id": "20_Posts/MOT-dlt.go.th-2026-08-18-dlt-traffic-ticket-tax-renewal-policy-august-2026",
@@ -46156,6 +46296,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/กฎหมายและการปฏิบัติตามกฎระเบียบ",
+      "title": "กฎหมายและการปฏิบัติตามกฎระเบียบ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/กฎหมายและการปฏิบัติตามกฎระเบียบ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/กฎหมายและกำกับดูแล",
       "title": "กฎหมายและกำกับดูแล",
       "kind": "entity",
@@ -46680,7 +46837,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ก่อสร้างและโครงสร้างพื้นฐาน",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/ก่อสร้างและรับเหมา",
@@ -46986,7 +47143,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การเงินและสถาบันการเงิน",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Sectors/การจัดการของเสีย",
@@ -47122,7 +47279,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การบิน",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Sectors/การแบ่งปันข้อมูลดิจิทัล",
@@ -47632,7 +47789,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตรและอาหาร",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Sectors/เกษตรและอาหารแปรรูป",
@@ -48074,7 +48231,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ความมั่นคงไซเบอร์",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/ความมั่นคงดิจิทัล",
@@ -48176,7 +48333,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ค้าปลีก",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Sectors/ค้าปลีกบริการ",
@@ -48346,7 +48503,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โครงสร้างพื้นฐาน",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/โครงสร้างพื้นฐานดิจิทัล",
@@ -48686,6 +48843,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ดัชนีผลผลิตอุตสาหกรรม",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ดาต้าเซ็นเตอร์",
+      "title": "ดาต้าเซ็นเตอร์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ดาต้าเซ็นเตอร์",
       "degree": 1
     },
     {
@@ -49060,7 +49234,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ท่องเที่ยว",
-      "degree": 20
+      "degree": 22
     },
     {
       "id": "30_Entities/Sectors/ท่องเที่ยวชุมชน",
@@ -49896,6 +50070,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Sectors/ประกันภัยไซเบอร์",
+      "title": "ประกันภัยไซเบอร์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ประกันภัยไซเบอร์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ประกันสังคม",
       "title": "ประกันสังคม",
       "kind": "entity",
@@ -49978,7 +50169,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ประมง",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/ปลัดกระทรวงเกษตร",
@@ -50352,7 +50543,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงาน",
-      "degree": 35
+      "degree": 37
     },
     {
       "id": "30_Entities/Sectors/พลังงานชีวภาพ",
@@ -50454,7 +50645,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงานหมุนเวียน",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/พัฒนาฝีมือแรงงาน",
@@ -50658,7 +50849,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ภาครัฐ",
-      "degree": 9
+      "degree": 13
     },
     {
       "id": "30_Entities/Sectors/ภาครัฐท้องถิ่น",
@@ -50675,6 +50866,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ภาครัฐท้องถิ่น",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ภาพรวมพลังงาน",
+      "title": "ภาพรวมพลังงาน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ภาพรวมพลังงาน",
       "degree": 1
     },
     {
@@ -51865,7 +52073,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โลจิสติกส์",
-      "degree": 21
+      "degree": 22
     },
     {
       "id": "30_Entities/Sectors/โลจิสติกส์ทางการแพทย์",
@@ -52633,6 +52841,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/สิ่งแวดล้อมและน้ำ",
+      "title": "สิ่งแวดล้อมและน้ำ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/สิ่งแวดล้อมและน้ำ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/สิทธิเยาวชน",
       "title": "สิทธิเยาวชน",
       "kind": "entity",
@@ -52987,7 +53212,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ห้องปฏิบัติการ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/ห้องปฏิบัติการและการตรวจวิเคราะห์",
@@ -53327,7 +53552,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อุตสาหกรรม",
-      "degree": 17
+      "degree": 18
     },
     {
       "id": "30_Entities/Sectors/อุตสาหกรรมกลาโหม",
@@ -58515,6 +58740,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/cat-9",
+      "title": "CAT 9",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/cat-9",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/cbam",
       "title": "CBAM",
       "kind": "entity",
@@ -59617,7 +59859,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/cpi",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/cpram",
@@ -61181,7 +61423,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/direct-ppa",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/disaster",
@@ -68219,7 +68461,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/lng",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/local_government",
@@ -68494,6 +68736,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/m8",
+      "title": "M8",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/m8",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/m81",
       "title": "M81",
       "kind": "entity",
@@ -68525,7 +68784,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/m82",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/m9",
@@ -71551,7 +71810,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/pdpa",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/pea",
@@ -73591,7 +73850,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/sandbox",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/sao",
@@ -77198,6 +77457,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/tpa",
+      "title": "TPA",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/tpa",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/tpso",
       "title": "TPSO",
       "kind": "entity",
@@ -79864,7 +80140,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กทพ.",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Tags/กทม",
@@ -80476,7 +80752,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมการกงสุล",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/กรมการขนส่งทางบก",
@@ -80884,7 +81160,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมทางหลวง",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Tags/กรมทางหลวงชนบท",
@@ -82227,7 +82503,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงพาณิชย์",
-      "degree": 30
+      "degree": 31
     },
     {
       "id": "30_Entities/Tags/กระทรวงมหาดไทย",
@@ -82431,7 +82707,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระบี่",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/กระเป๋าสัมภาระ",
@@ -85766,6 +86042,23 @@
       "degree": 3
     },
     {
+      "id": "30_Entities/Tags/เกาะหลีเป๊ะ",
+      "title": "เกาะหลีเป๊ะ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เกาะหลีเป๊ะ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/แก๊งคอลเซ็นเตอร์",
       "title": "แก๊งคอลเซ็นเตอร์",
       "kind": "entity",
@@ -86341,7 +86634,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ข้อมูลรั่วไหล",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ข้อมูลส่วนบุคคล",
@@ -86443,6 +86736,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ขาดดุลการค้า",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ข้ามพรมแดน",
+      "title": "ข้ามพรมแดน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ข้ามพรมแดน",
       "degree": 1
     },
     {
@@ -87922,7 +88232,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/คพ.",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/คมนาคม",
@@ -90098,7 +90408,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/คุณภาพน้ำ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/คุณภาพน้ำบริโภค",
@@ -90608,6 +90918,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เครื่องแต่งกาย",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/เครื่องบินน้ำ",
+      "title": "เครื่องบินน้ำ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เครื่องบินน้ำ",
       "degree": 1
     },
     {
@@ -91577,7 +91904,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เงินเฟ้อ",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/เงินเยน",
@@ -93822,6 +94149,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/ไซเบอร์ซีเคียวริตี้",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/ไซยาไนด์",
+      "title": "ไซยาไนด์",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ไซยาไนด์",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/ญี่ปุ่น",
@@ -96408,6 +96752,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ท่องเที่ยวมูลค่าสูง",
+      "title": "ท่องเที่ยวมูลค่าสูง",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ท่องเที่ยวมูลค่าสูง",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ท่องเที่ยวยั่งยืน",
       "title": "ท่องเที่ยวยั่งยืน",
       "kind": "entity",
@@ -96677,7 +97038,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ทางด่วน",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/ทางด่วนพระราม-3",
@@ -98445,7 +98806,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ธปท.",
-      "degree": 41
+      "degree": 42
     },
     {
       "id": "30_Entities/Tags/ธรรมศาสตร์",
@@ -102101,6 +102462,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/ใบอนุญาตทำงาน",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/ไบโอดีเซล",
+      "title": "ไบโอดีเซล",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ไบโอดีเซล",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/ป.ป.ช",
@@ -106472,6 +106850,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/พระราม-2",
+      "title": "พระราม 2",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/พระราม-2",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/พระศพ",
       "title": "พระศพ",
       "kind": "entity",
@@ -108186,7 +108581,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ภัยไซเบอร์",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/ภัยทางการเงิน",
@@ -108492,6 +108887,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ภาคเอกชน",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ภาพรวมพลังงาน",
+      "title": "ภาพรวมพลังงาน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ภาพรวมพลังงาน",
       "degree": 1
     },
     {
@@ -110668,7 +111080,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แม่น้ำโขง",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/แม่น้ำเจ้าพระยา",
@@ -117842,7 +118254,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สกมช.",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/สกสว",
@@ -126852,7 +127264,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เอลนีโญ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/เอสเอ็มอี",
@@ -134502,7 +134914,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/คมนาคมและขนส่ง",
-      "degree": 2
+      "degree": 4
     },
     {
       "id": "30_Entities/Topics/คมนาคมและโครงสร้างพื้นฐาน",
@@ -137256,6 +137668,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/ดิจิทัล-เศรษฐกิจดิจิทัล",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/ดิจิทัลและความมั่นคงไซเบอร์",
+      "title": "ดิจิทัลและความมั่นคงไซเบอร์",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/ดิจิทัลและความมั่นคงไซเบอร์",
       "degree": 1
     },
     {
@@ -140843,7 +141272,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/พลังงาน",
-      "degree": 27
+      "degree": 28
     },
     {
       "id": "30_Entities/Topics/พลังงาน-กฎหมาย",
@@ -144906,7 +145335,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการค้า",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการค้าปลีก",
@@ -146232,6 +146661,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/สำนักนายกรัฐมนตรี-พระราชพิธี",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/สิ่งแวดล้อม",
+      "title": "สิ่งแวดล้อม",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/สิ่งแวดล้อม",
       "degree": 1
     },
     {
@@ -149462,7 +149908,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมควบคุมมลพิษ",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Units/กรมควบคุมมลพิษ-(ร่วมกับสำนักงานเขตห้วยขวางและกรมธุรกิจพลังงาน)",
@@ -151145,7 +151591,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงคมนาคม",
-      "degree": 15
+      "degree": 17
     },
     {
       "id": "30_Entities/Units/กระทรวงคมนาคม-กรมทางหลวงชนบท",
@@ -151349,7 +151795,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงพลังงาน",
-      "degree": 20
+      "degree": 21
     },
     {
       "id": "30_Entities/Units/กระทรวงพลังงาน-(moe)",
@@ -151468,7 +151914,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงพาณิชย์",
-      "degree": 61
+      "degree": 62
     },
     {
       "id": "30_Entities/Units/กระทรวงพาณิชย์-(กรมการค้าต่างประเทศ)",
@@ -157367,7 +157813,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สำนักนายกรัฐมนตรี",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Units/สำนักนายกรัฐมนตรี-(ทำเนียบรัฐบาล)",
@@ -231430,6 +231876,351 @@
     {
       "source": "20_Posts/ENV-aggregator-2026-12-03-pcd-kraburi-water-sampling",
       "target": "30_Entities/Sectors/ภาครัฐท้องถิ่น",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-04-energy-five-priorities-transition",
+      "target": "30_Entities/Units/กระทรวงพลังงาน",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-04-energy-five-priorities-transition",
+      "target": "30_Entities/Topics/พลังงาน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-04-energy-five-priorities-transition",
+      "target": "30_Entities/Tags/ภาพรวมพลังงาน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-04-energy-five-priorities-transition",
+      "target": "30_Entities/Tags/direct-ppa",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-04-energy-five-priorities-transition",
+      "target": "30_Entities/Tags/tpa",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-04-energy-five-priorities-transition",
+      "target": "30_Entities/Tags/cat-9",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-04-energy-five-priorities-transition",
+      "target": "30_Entities/Tags/lng",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-04-energy-five-priorities-transition",
+      "target": "30_Entities/Tags/ไบโอดีเซล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-04-energy-five-priorities-transition",
+      "target": "30_Entities/Sectors/พลังงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-04-energy-five-priorities-transition",
+      "target": "30_Entities/Sectors/ดาต้าเซ็นเตอร์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-04-energy-five-priorities-transition",
+      "target": "30_Entities/Sectors/พลังงานหมุนเวียน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-04-energy-five-priorities-transition",
+      "target": "30_Entities/Sectors/อุตสาหกรรม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-04-energy-five-priorities-transition",
+      "target": "30_Entities/Sectors/ภาพรวมพลังงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-rama2-dec25-toll-free-expressway",
+      "target": "30_Entities/Units/กระทรวงคมนาคม",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-rama2-dec25-toll-free-expressway",
+      "target": "30_Entities/Topics/คมนาคมและขนส่ง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-rama2-dec25-toll-free-expressway",
+      "target": "30_Entities/Tags/พระราม-2",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-rama2-dec25-toll-free-expressway",
+      "target": "30_Entities/Tags/ทางด่วน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-rama2-dec25-toll-free-expressway",
+      "target": "30_Entities/Tags/m82",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-rama2-dec25-toll-free-expressway",
+      "target": "30_Entities/Tags/m8",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-rama2-dec25-toll-free-expressway",
+      "target": "30_Entities/Tags/กรมทางหลวง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-rama2-dec25-toll-free-expressway",
+      "target": "30_Entities/Tags/กทพ.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-rama2-dec25-toll-free-expressway",
+      "target": "30_Entities/Sectors/ก่อสร้างและโครงสร้างพื้นฐาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-rama2-dec25-toll-free-expressway",
+      "target": "30_Entities/Sectors/โลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-rama2-dec25-toll-free-expressway",
+      "target": "30_Entities/Sectors/ท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-rama2-dec25-toll-free-expressway",
+      "target": "30_Entities/Sectors/ภาครัฐ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/GOV-aggregator-2026-12-04-pmo-consular-cyber-incident",
+      "target": "30_Entities/Units/สำนักนายกรัฐมนตรี",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/GOV-aggregator-2026-12-04-pmo-consular-cyber-incident",
+      "target": "30_Entities/Topics/ดิจิทัลและความมั่นคงไซเบอร์",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/GOV-aggregator-2026-12-04-pmo-consular-cyber-incident",
+      "target": "30_Entities/Tags/ภัยไซเบอร์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/GOV-aggregator-2026-12-04-pmo-consular-cyber-incident",
+      "target": "30_Entities/Tags/สกมช.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/GOV-aggregator-2026-12-04-pmo-consular-cyber-incident",
+      "target": "30_Entities/Tags/กรมการกงสุล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/GOV-aggregator-2026-12-04-pmo-consular-cyber-incident",
+      "target": "30_Entities/Tags/ข้อมูลรั่วไหล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/GOV-aggregator-2026-12-04-pmo-consular-cyber-incident",
+      "target": "30_Entities/Tags/pdpa",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/GOV-aggregator-2026-12-04-pmo-consular-cyber-incident",
+      "target": "30_Entities/Sectors/ความมั่นคงไซเบอร์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/GOV-aggregator-2026-12-04-pmo-consular-cyber-incident",
+      "target": "30_Entities/Sectors/ประกันภัยไซเบอร์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/GOV-aggregator-2026-12-04-pmo-consular-cyber-incident",
+      "target": "30_Entities/Sectors/ภาครัฐ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/GOV-aggregator-2026-12-04-pmo-consular-cyber-incident",
+      "target": "30_Entities/Sectors/กฎหมายและการปฏิบัติตามกฎระเบียบ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-04-cpi-nov-3-13-percent",
+      "target": "30_Entities/Units/กระทรวงพาณิชย์",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-04-cpi-nov-3-13-percent",
+      "target": "30_Entities/Topics/เศรษฐกิจและการค้า",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-04-cpi-nov-3-13-percent",
+      "target": "30_Entities/Tags/เงินเฟ้อ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-04-cpi-nov-3-13-percent",
+      "target": "30_Entities/Tags/cpi",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-04-cpi-nov-3-13-percent",
+      "target": "30_Entities/Tags/กระทรวงพาณิชย์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-04-cpi-nov-3-13-percent",
+      "target": "30_Entities/Tags/ธปท.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-04-cpi-nov-3-13-percent",
+      "target": "30_Entities/Tags/เอลนีโญ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-04-cpi-nov-3-13-percent",
+      "target": "30_Entities/Sectors/ค้าปลีก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-04-cpi-nov-3-13-percent",
+      "target": "30_Entities/Sectors/การเงินและสถาบันการเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-04-cpi-nov-3-13-percent",
+      "target": "30_Entities/Sectors/เกษตรและอาหาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/COMMERCE-aggregator-2026-12-04-cpi-nov-3-13-percent",
+      "target": "30_Entities/Sectors/พลังงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-04-pcd-mekong-cyanide-below-standard",
+      "target": "30_Entities/Units/กรมควบคุมมลพิษ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-04-pcd-mekong-cyanide-below-standard",
+      "target": "30_Entities/Topics/สิ่งแวดล้อม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-04-pcd-mekong-cyanide-below-standard",
+      "target": "30_Entities/Tags/แม่น้ำโขง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-04-pcd-mekong-cyanide-below-standard",
+      "target": "30_Entities/Tags/ไซยาไนด์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-04-pcd-mekong-cyanide-below-standard",
+      "target": "30_Entities/Tags/คพ.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-04-pcd-mekong-cyanide-below-standard",
+      "target": "30_Entities/Tags/คุณภาพน้ำ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-04-pcd-mekong-cyanide-below-standard",
+      "target": "30_Entities/Tags/ข้ามพรมแดน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-04-pcd-mekong-cyanide-below-standard",
+      "target": "30_Entities/Sectors/สิ่งแวดล้อมและน้ำ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-04-pcd-mekong-cyanide-below-standard",
+      "target": "30_Entities/Sectors/ห้องปฏิบัติการ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-04-pcd-mekong-cyanide-below-standard",
+      "target": "30_Entities/Sectors/ประมง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENV-aggregator-2026-12-04-pcd-mekong-cyanide-below-standard",
+      "target": "30_Entities/Sectors/ภาครัฐ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-seaplane-sandbox-koh-lipe",
+      "target": "30_Entities/Units/กระทรวงคมนาคม",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-seaplane-sandbox-koh-lipe",
+      "target": "30_Entities/Topics/คมนาคมและขนส่ง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-seaplane-sandbox-koh-lipe",
+      "target": "30_Entities/Tags/เครื่องบินน้ำ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-seaplane-sandbox-koh-lipe",
+      "target": "30_Entities/Tags/เกาะหลีเป๊ะ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-seaplane-sandbox-koh-lipe",
+      "target": "30_Entities/Tags/ท่องเที่ยวมูลค่าสูง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-seaplane-sandbox-koh-lipe",
+      "target": "30_Entities/Tags/กระบี่",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-seaplane-sandbox-koh-lipe",
+      "target": "30_Entities/Tags/sandbox",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-seaplane-sandbox-koh-lipe",
+      "target": "30_Entities/Sectors/ท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-seaplane-sandbox-koh-lipe",
+      "target": "30_Entities/Sectors/การบิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-seaplane-sandbox-koh-lipe",
+      "target": "30_Entities/Sectors/โครงสร้างพื้นฐาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-04-seaplane-sandbox-koh-lipe",
+      "target": "30_Entities/Sectors/ภาครัฐ",
       "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
