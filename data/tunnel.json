@@ -6,6 +6,6 @@
     "catalog":  "https://ai-pc-dev-rag.ngrok-free.app/",
     "llm":  "https://ai-pc-dev-rag.ngrok-free.app/1234/v1/chat/completions",
     "model":  "google/gemma-4-e2b",
-    "updated_at":  "2026-12-04T13:54:13.2895357Z",
+    "updated_at":  "2026-12-04T18:13:22.3813633Z",
     "note":  "Shared ngrok catalog at / ; MCP=gov archive tools; files via /files/gov/ ; LLM=LM Studio for GraphRAG"
 }
