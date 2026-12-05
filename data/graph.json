@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-04T13:53:59.034Z",
+  "generated_at": "2026-12-05T11:00:04.547Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 8648,
-    "edges": 14786,
+    "nodes": 8673,
+    "edges": 14851,
     "unresolved": 0,
     "by_kind": {
-      "case": 1968,
-      "entity": 6680
+      "case": 1974,
+      "entity": 6699
     },
     "by_entity_group": {
-      "ภาคส่วน": 538,
-      "แท็ก": 4340,
-      "หมวด": 1184,
+      "ภาคส่วน": 543,
+      "แท็ก": 4350,
+      "หมวด": 1188,
       "หน่วย": 618
     },
     "by_label": {
-      "เผยแพร่โดย": 1941,
-      "อยู่ในหมวด": 1955,
-      "แท็ก": 9434,
-      "เกี่ยวข้องกับภาคส่วน": 1456
+      "เผยแพร่โดย": 1947,
+      "อยู่ในหมวด": 1961,
+      "แท็ก": 9465,
+      "เกี่ยวข้องกับภาคส่วน": 1478
     }
   },
   "unresolved_samples": [],
@@ -5744,6 +5744,29 @@
       "excerpt": "นายวิทัย รัตนากร ผู้ว่าการธนาคารแห่งประเทศไทย กล่าวเปิดงานสัมมนาวิชาการประจำปี BOT Symposium 2026 หัวข้อ From Informality to Opportunity เมื่อวันที่ 24 พฤศจิกายน 2569 ว่า เศรษฐกิจนอกระบบของไทยมีขนาดเกือบ 48% ของ GDP ตามก",
       "path": "20_Posts/BOT-aggregator-2026-11-24-bot-governor-vitai-informal-economy-48pct-gdp-grey-money-symposium-2026-nov24",
       "degree": 14
+    },
+    {
+      "id": "20_Posts/BOT-aggregator-2026-12-05-data-exchange-sme-credit-debt-relief-2027",
+      "title": "ผู้ว่าการ ธปท. เร่งโครงการ Data Exchange ใช้ข้อมูลทางเลือกขยายสินเชื่อ SME พร้อมเตรียมมาตรการแก้หนี้ 15 มาตรการปี 70",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-05",
+      "case_id": "BOT-aggregator-2026-12-05-data-exchange-sme-credit-debt-relief-2027",
+      "crime_type": "เศรษฐกิจและการเงิน",
+      "bureau": "ธนาคารแห่งประเทศไทย",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ธปท.",
+        "Data Exchange",
+        "สินเชื่อ SME",
+        "มาตรการแก้หนี้ 2570",
+        "ข้อมูลทางเลือก"
+      ],
+      "excerpt": "บางกอกโพสต์รายงานเมื่อวันที่ 5 ธันวาคม 2569 ว่า นายวิทัย รัตนากร ผู้ว่าการธนาคารแห่งประเทศไทย กล่าวภายหลังเป็นประธานพิธีเปิดงาน Thailand Smart Money Bangkok ครั้งที่ 17 เมื่อวันศุกร์ที่ 4 ธันวาคม ว่า ธปท. จะขยายบทบาทในกา",
+      "path": "20_Posts/BOT-aggregator-2026-12-05-data-exchange-sme-credit-debt-relief-2027",
+      "degree": 12
     },
     {
       "id": "20_Posts/bot-baht-stability-2026-06-18-a1b2c3d4",
@@ -18444,6 +18467,29 @@
       "degree": 12
     },
     {
+      "id": "20_Posts/MDES-aggregator-2026-12-05-aipass-3-nvidia-50000-api-keys",
+      "title": "ดีอีเปิด AiPASS 3.0 จับมือ Nvidia แจก API key ฟรี 50,000 สิทธิ์ แต่ละสิทธิ์ใช้ได้สูงสุด 10 ล้านโทเคนต่อวัน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-05",
+      "case_id": "MDES-aggregator-2026-12-05-aipass-3-nvidia-50000-api-keys",
+      "crime_type": "ดิจิทัลและปัญญาประดิษฐ์",
+      "bureau": "กระทรวงดิจิทัลฯ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "AiPASS 3.0",
+        "Nvidia",
+        "API key",
+        "TH-AI Passport",
+        "Developer Route"
+      ],
+      "excerpt": "รายงานของบางกอกโพสต์เมื่อวันที่ 5 ธันวาคม 2569 ระบุว่า กระทรวงดิจิทัลเพื่อเศรษฐกิจและสังคม หรือ ดีอี เตรียมเปิดตัวระยะ AiPASS 3.0: Developer Route ซึ่งเป็นความร่วมมือกับ Nvidia ผู้ผลิตชิปสัญชาติสหรัฐ โดยจะแจก API key ฟรี",
+      "path": "20_Posts/MDES-aggregator-2026-12-05-aipass-3-nvidia-50000-api-keys",
+      "degree": 11
+    },
+    {
       "id": "20_Posts/mdes-ai-education-depa-mou-20260913",
       "title": "รมว.ดีอี ติดตามการส่งเสริมการใช้งาน AI ด้านการศึกษา ร่วม MOU ดีป้า- รร.เตรียมอุดมศึกษาภาคใต้",
       "kind": "case",
@@ -20322,6 +20368,29 @@
       "excerpt": "นายเอกภพ เพียรพิเศษ โฆษกประจำสำนักนายกรัฐมนตรี แถลงเมื่อวันที่ 27 พฤศจิกายน 2569 ว่า นายอนุทิน ชาญวีรกูล นายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงมหาดไทย มีกำหนดเดินทางไปกรุงฮานอย สาธารณรัฐสังคมนิยมเวียดนาม เพื่อเข้าร่วมการปร",
       "path": "20_Posts/MFA-aggregator-2026-11-27-pm-anutin-acmecs-summit-hanoi-chairmanship-nov27",
       "degree": 14
+    },
+    {
+      "id": "20_Posts/MFA-aggregator-2026-12-05-kok-sai-joint-river-tests-myanmar",
+      "title": "สีหศักดิ์ยืนยันเดินหน้าตรวจน้ำร่วมไทย-เมียนมา 6 จุดในฝั่งเมียนมา ผลักดันประชุมคณะทำงานรอบสองภายในธันวาคม",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-05",
+      "case_id": "MFA-aggregator-2026-12-05-kok-sai-joint-river-tests-myanmar",
+      "crime_type": "การต่างประเทศและสิ่งแวดล้อม",
+      "bureau": "กระทรวงการต่างประเทศ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "แม่น้ำกก",
+        "แม่น้ำสาย",
+        "สารหนู",
+        "เมียนมา",
+        "ศรีสุวรรณ"
+      ],
+      "excerpt": "นายสีหศักดิ์ เพียงเกตุ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการต่างประเทศ ให้สัมภาษณ์ผู้สื่อข่าวที่ทำเนียบรัฐบาลเมื่อเวลา 07.40 น. ของวันที่ 5 ธันวาคม 2569 ว่า ไทยจะยังคงยืนยันให้เจ้าหน้าที่ไทยมีส่วนร่วมในการตรวจคุณภาพ",
+      "path": "20_Posts/MFA-aggregator-2026-12-05-kok-sai-joint-river-tests-myanmar",
+      "degree": 11
     },
     {
       "id": "20_Posts/mfa-anutin-asean-vision-20260804",
@@ -24550,6 +24619,52 @@
       "degree": 13
     },
     {
+      "id": "20_Posts/MOF-aggregator-2026-12-05-land-appraisal-delay-2028",
+      "title": "รายงานชี้กรมธนารักษ์เลื่อนใช้ราคาประเมินที่ดินและอาคารรอบใหม่ไป 1 ม.ค. 2571 ขยายบัญชีเดิมอีก 1 ปี",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-05",
+      "case_id": "MOF-aggregator-2026-12-05-land-appraisal-delay-2028",
+      "crime_type": "อสังหาริมทรัพย์และภาษี",
+      "bureau": "กรมธนารักษ์",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ราคาประเมินที่ดิน",
+        "กรมธนารักษ์",
+        "ภาษีที่ดิน",
+        "ค่าธรรมเนียมโอน",
+        "อสังหาริมทรัพย์"
+      ],
+      "excerpt": "เดอะเนชั่นรายงานเมื่อวันที่ 5 ธันวาคม 2569 โดยอ้างอิงรายงานของหนังสือพิมพ์ฐานเศรษฐกิจ ว่ากรมธนารักษ์ กระทรวงการคลัง เลื่อนการประกาศใช้ราคาประเมินทุนทรัพย์ที่ดินและสิ่งปลูกสร้างรอบใหม่ออกไปอีก 1 ปี โดยบัญชีราคาประเมินรอบป",
+      "path": "20_Posts/MOF-aggregator-2026-12-05-land-appraisal-delay-2028",
+      "degree": 12
+    },
+    {
+      "id": "20_Posts/MOF-aggregator-2026-12-05-queen-sirikit-commemorative-coins",
+      "title": "กรมธนารักษ์เปิดจำหน่ายเหรียญที่ระลึกสมเด็จพระนางเจ้าสิริกิติ์ฯ 4 ชนิด ราคา 100-125,000 บาท ตั้งแต่ 8 ธ.ค.",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-05",
+      "case_id": "MOF-aggregator-2026-12-05-queen-sirikit-commemorative-coins",
+      "crime_type": "การคลังและงบประมาณ",
+      "bureau": "กรมธนารักษ์",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กรมธนารักษ์",
+        "เหรียญที่ระลึก",
+        "สมเด็จพระนางเจ้าสิริกิติ์",
+        "พระราชพิธีพระบรมศพ",
+        "เอกนิติ"
+      ],
+      "excerpt": "กรมธนารักษ์ กระทรวงการคลัง ประกาศเตรียมจำหน่ายเหรียญที่ระลึกเพื่อน้อมรำลึกในพระมหากรุณาธิคุณสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชชนนีพันปีหลวง จำนวน 4 ชนิด ตั้งแต่วันที่ 8 ธันวาคม 2569 ก่อนพระราชพิธีถวายพระเพลิงพระบรมศพ นา",
+      "path": "20_Posts/MOF-aggregator-2026-12-05-queen-sirikit-commemorative-coins",
+      "degree": 7
+    },
+    {
       "id": "20_Posts/MOF-customs.go.th-2026-08-19-bangkok-customs-office-inspection-policy",
       "title": "รักษาการที่ปรึกษาด้านพัฒนาการจัดเก็บภาษี กรมศุลกากร ตรวจเยี่ยมมอบนโยบายสำนักงานศุลกากรกรุงเทพ",
       "kind": "case",
@@ -25249,6 +25364,30 @@
       ],
       "excerpt": "เมื่อวันที่ 28 พฤศจิกายน 2569 ที่จังหวัดนครพนม ว่าที่พันตรีอดิศักดิ์ น้อยสุวรรณ ผู้ว่าราชการจังหวัดนครพนม พร้อมหน่วยงานที่เกี่ยวข้อง ได้แก่ ประมงจังหวัด เกษตรจังหวัด การประปาส่วนภูมิภาคสาขานครพนม และอำเภอชายแดนริมแม่น้ำโ",
       "path": "20_Posts/MOI-aggregator-2026-11-28-nakhon-phanom-governor-mekong-arsenic-tests-safe-nov28",
+      "degree": 12
+    },
+    {
+      "id": "20_Posts/MOI-aggregator-2026-12-05-solar-subsidy-75000-cabinet-dec8",
+      "title": "พลพีร์ชง ครม. 8 ธ.ค. ปรับเกณฑ์โซลาร์ภาคประชาชน เพิ่มเงินอุดหนุนเป็น 75,000 บาท ลดขนาดเริ่มต้น 3 กิโลวัตต์",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-05",
+      "case_id": "MOI-aggregator-2026-12-05-solar-subsidy-75000-cabinet-dec8",
+      "crime_type": "พลังงานและค่าครองชีพ",
+      "bureau": "กระทรวงมหาดไทย",
+      "area": "",
+      "status": "",
+      "tags": [
+        "โซลาร์ภาคประชาชน",
+        "เงินอุดหนุน 75,000 บาท",
+        "ครม. 8 ธ.ค.",
+        "พ.ร.ก.กู้เงิน",
+        "MEA",
+        "PEA"
+      ],
+      "excerpt": "เมื่อวันที่ 5 ธันวาคม 2569 นายพลพีร์ สุวรรณฉวี รัฐมนตรีช่วยว่าการกระทรวงมหาดไทย เปิดเผยว่า กระทรวงมหาดไทยเตรียมนำเสนอการปรับหลักเกณฑ์โครงการโซลาร์ภาคประชาชนเข้าสู่ที่ประชุมคณะรัฐมนตรีในวันอังคารที่ 8 ธันวาคม 2569 โดยสาระ",
+      "path": "20_Posts/MOI-aggregator-2026-12-05-solar-subsidy-75000-cabinet-dec8",
       "degree": 12
     },
     {
@@ -45851,7 +45990,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/sme",
-      "degree": 31
+      "degree": 32
     },
     {
       "id": "30_Entities/Sectors/sme_support",
@@ -46803,7 +46942,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ก่อสร้าง",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Sectors/ก่อสร้าง-ซ่อมแซม",
@@ -46838,6 +46977,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/ก่อสร้างและโครงสร้างพื้นฐาน",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Sectors/ก่อสร้างและติดตั้ง",
+      "title": "ก่อสร้างและติดตั้ง",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ก่อสร้างและติดตั้ง",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/ก่อสร้างและรับเหมา",
@@ -47143,7 +47299,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การเงินและสถาบันการเงิน",
-      "degree": 6
+      "degree": 9
     },
     {
       "id": "30_Entities/Sectors/การจัดการของเสีย",
@@ -47449,7 +47605,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การศึกษา",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/การศึกษาและฝึกอบรม",
@@ -47928,6 +48084,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Sectors/ข้อมูลและวิเคราะห์",
+      "title": "ข้อมูลและวิเคราะห์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ข้อมูลและวิเคราะห์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ข้อมูลสุขภาพ",
       "title": "ข้อมูลสุขภาพ",
       "kind": "entity",
@@ -48129,6 +48302,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/คลาวด์",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/คลาวด์และดาต้าเซ็นเตอร์",
+      "title": "คลาวด์และดาต้าเซ็นเตอร์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/คลาวด์และดาต้าเซ็นเตอร์",
       "degree": 1
     },
     {
@@ -48795,6 +48985,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Sectors/ซอฟต์แวร์และสตาร์ทอัพ",
+      "title": "ซอฟต์แวร์และสตาร์ทอัพ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ซอฟต์แวร์และสตาร์ทอัพ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ไซเบอร์ซีเคียวริตี้",
       "title": "ไซเบอร์ซีเคียวริตี้",
       "kind": "entity",
@@ -49234,7 +49441,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ท่องเที่ยว",
-      "degree": 22
+      "degree": 23
     },
     {
       "id": "30_Entities/Sectors/ท่องเที่ยวชุมชน",
@@ -50254,7 +50461,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ปัญญาประดิษฐ์",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/ปิโตรเลียมและพลังงาน",
@@ -50645,7 +50852,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงานหมุนเวียน",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Sectors/พัฒนาฝีมือแรงงาน",
@@ -50713,7 +50920,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ฟินเทค",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Sectors/ฟินเทคเพื่อสังคม",
@@ -50849,7 +51056,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ภาครัฐ",
-      "degree": 13
+      "degree": 15
     },
     {
       "id": "30_Entities/Sectors/ภาครัฐท้องถิ่น",
@@ -51019,7 +51226,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ภาษีที่ดิน",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/ภาษีนำเข้า",
@@ -52855,7 +53062,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สิ่งแวดล้อมและน้ำ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/สิทธิเยาวชน",
@@ -52974,7 +53181,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สินเชื่อ-sme",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/สินเชื่อ-smes",
@@ -53266,6 +53473,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/เหมืองแร่",
+      "title": "เหมืองแร่",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/เหมืองแร่",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/เหมืองแร่และปุ๋ย",
       "title": "เหมืองแร่และปุ๋ย",
       "kind": "entity",
@@ -53382,7 +53606,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อสังหาริมทรัพย์",
-      "degree": 5
+      "degree": 7
     },
     {
       "id": "30_Entities/Sectors/อสังหาริมทรัพย์สำนักงาน",
@@ -55765,6 +55989,23 @@
       "degree": 5
     },
     {
+      "id": "30_Entities/Tags/aipass-3.0",
+      "title": "AiPASS 3.0",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/aipass-3.0",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/aiph",
       "title": "AIPH",
       "kind": "entity",
@@ -56425,6 +56666,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/apec-ดิจิทัล-ai",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/api-key",
+      "title": "API key",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/api-key",
       "degree": 1
     },
     {
@@ -60287,6 +60545,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/data-exchange",
+      "title": "Data Exchange",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/data-exchange",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/data-governance",
       "title": "Data Governance",
       "kind": "entity",
@@ -60709,6 +60984,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/deputy-pm-suphajee",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/developer-route",
+      "title": "Developer Route",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/developer-route",
       "degree": 1
     },
     {
@@ -69243,7 +69535,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/mea",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/med",
@@ -70943,7 +71235,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/nvidia",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/nxpo",
@@ -71827,7 +72119,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/pea",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/peace-deal",
@@ -76332,7 +76624,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/th-ai-passport",
-      "degree": 17
+      "degree": 18
     },
     {
       "id": "30_Entities/Tags/thai-ai-pass",
@@ -81228,7 +81520,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมธนารักษ์",
-      "degree": 2
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/กรมธุรกิจพลังงาน",
@@ -86586,6 +86878,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ข้อมูลทางเลือก",
+      "title": "ข้อมูลทางเลือก",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ข้อมูลทางเลือก",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ข้อมูลเปิด",
       "title": "ข้อมูลเปิด",
       "kind": "entity",
@@ -88334,7 +88643,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ครม.-8-ธ.ค.",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ครม.สัญจร",
@@ -90051,7 +90360,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ค่าธรรมเนียมโอน",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ค่าธรรมเนียมโอนที่ดิน",
@@ -92058,6 +92367,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/เงินอุดหนุน",
       "degree": 3
+    },
+    {
+      "id": "30_Entities/Tags/เงินอุดหนุน-75,000-บาท",
+      "title": "เงินอุดหนุน 75,000 บาท",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เงินอุดหนุน-75,000-บาท",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/จดจำนอง",
@@ -94080,7 +94406,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/โซลาร์ภาคประชาชน",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/โซลาร์รูฟท็อป",
@@ -98806,7 +99132,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ธปท.",
-      "degree": 42
+      "degree": 43
     },
     {
       "id": "30_Entities/Tags/ธรรมศาสตร์",
@@ -105980,7 +106306,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/พ.ร.ก.กู้เงิน",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/พ.ร.ก.ฉุกเฉิน",
@@ -106831,6 +107157,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/พระราชพิธีถวายพระเพลิงพระบรมศพ",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/พระราชพิธีพระบรมศพ",
+      "title": "พระราชพิธีพระบรมศพ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/พระราชพิธีพระบรมศพ",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/พระราชินี",
@@ -109091,7 +109434,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ภาษีที่ดิน",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ภาษีนำเข้า",
@@ -110267,6 +110610,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/มาตรการแก้หนี้-2570",
+      "title": "มาตรการแก้หนี้ 2570",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/มาตรการแก้หนี้-2570",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/มาตรการควบคุมการส่งออก",
       "title": "มาตรการควบคุมการส่งออก",
       "kind": "entity",
@@ -110944,7 +111304,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เมียนมา",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Tags/เมืองการบินภาคตะวันออก",
@@ -111046,7 +111406,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แม่น้ำกก",
-      "degree": 17
+      "degree": 18
     },
     {
       "id": "30_Entities/Tags/แม่น้ำกระบุรี",
@@ -111165,7 +111525,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แม่น้ำสาย",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Tags/แม่น้ำสาละวิน",
@@ -113494,7 +113854,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ราคาประเมินที่ดิน",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ราคาพลังงาน",
@@ -117339,6 +117699,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/ศรีสุวรรณ",
+      "title": "ศรีสุวรรณ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ศรีสุวรรณ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ศอ.บต.",
       "title": "ศอ.บต.",
       "kind": "entity",
@@ -119767,7 +120144,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สมเด็จพระนางเจ้าสิริกิติ์",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/สมเด็จพระพันปีหลวง",
@@ -121926,7 +122303,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สารหนู",
-      "degree": 24
+      "degree": 25
     },
     {
       "id": "30_Entities/Tags/สารหนูปนเปื้อน",
@@ -122708,7 +123085,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สินเชื่อ-sme",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/สินเชื่อ-smes",
@@ -124479,6 +124856,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/เหรียญที่ระลึก",
+      "title": "เหรียญที่ระลึก",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เหรียญที่ระลึก",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/เหล็ก",
       "title": "เหล็ก",
       "kind": "entity",
@@ -125360,7 +125754,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อสังหาริมทรัพย์",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/อหิวาตกโรค",
@@ -126992,7 +127386,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เอกนิติ",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/เอกนิติ-นิติทัณฑ์ประภาศ",
@@ -129423,7 +129817,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การคลังและงบประมาณ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Topics/การคลังและภาษี",
@@ -130970,6 +131364,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การต่างประเทศและแรงงานไทยในต่างประเทศ",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/การต่างประเทศและสิ่งแวดล้อม",
+      "title": "การต่างประเทศและสิ่งแวดล้อม",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/การต่างประเทศและสิ่งแวดล้อม",
       "degree": 1
     },
     {
@@ -137756,6 +138167,23 @@
       "degree": 18
     },
     {
+      "id": "30_Entities/Topics/ดิจิทัลและปัญญาประดิษฐ์",
+      "title": "ดิจิทัลและปัญญาประดิษฐ์",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/ดิจิทัลและปัญญาประดิษฐ์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Topics/ดิจิทัลและสาธารณสุข",
       "title": "ดิจิทัลและสาธารณสุข",
       "kind": "entity",
@@ -141527,6 +141955,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/พลังงานและความมั่นคงทางพลังงาน",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/พลังงานและค่าครองชีพ",
+      "title": "พลังงานและค่าครองชีพ",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/พลังงานและค่าครองชีพ",
       "degree": 1
     },
     {
@@ -145386,7 +145831,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการเงิน",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการเงินการคลัง",
@@ -147290,6 +147735,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/อสังหาริมทรัพย์",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/อสังหาริมทรัพย์และภาษี",
+      "title": "อสังหาริมทรัพย์และภาษี",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/อสังหาริมทรัพย์และภาษี",
       "degree": 1
     },
     {
@@ -150214,7 +150676,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมธนารักษ์",
-      "degree": 1
+      "degree": 3
     },
     {
       "id": "30_Entities/Units/กรมธุรกิจพลังงาน",
@@ -151319,7 +151781,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงการต่างประเทศ",
-      "degree": 35
+      "degree": 36
     },
     {
       "id": "30_Entities/Units/กระทรวงการต่างประเทศ-ครม",
@@ -151744,7 +152206,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงดิจิทัลฯ",
-      "degree": 17
+      "degree": 18
     },
     {
       "id": "30_Entities/Units/กระทรวงทรัพยากรธรรมชาติและสิ่งแวดล้อม",
@@ -152118,7 +152580,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงมหาดไทย",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Units/กระทรวงมหาดไทย-(กรมการปกครอง)",
@@ -154379,7 +154841,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/ธนาคารแห่งประเทศไทย",
-      "degree": 35
+      "degree": 36
     },
     {
       "id": "30_Entities/Units/ธนาคารแห่งประเทศไทย-(bot)-—-คณะกรรมการนโยบายการเงิน-(กนง.)",
@@ -232221,6 +232683,331 @@
     {
       "source": "20_Posts/MOT-aggregator-2026-12-04-seaplane-sandbox-koh-lipe",
       "target": "30_Entities/Sectors/ภาครัฐ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-05-solar-subsidy-75000-cabinet-dec8",
+      "target": "30_Entities/Units/กระทรวงมหาดไทย",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-05-solar-subsidy-75000-cabinet-dec8",
+      "target": "30_Entities/Topics/พลังงานและค่าครองชีพ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-05-solar-subsidy-75000-cabinet-dec8",
+      "target": "30_Entities/Tags/โซลาร์ภาคประชาชน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-05-solar-subsidy-75000-cabinet-dec8",
+      "target": "30_Entities/Tags/เงินอุดหนุน-75,000-บาท",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-05-solar-subsidy-75000-cabinet-dec8",
+      "target": "30_Entities/Tags/ครม.-8-ธ.ค.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-05-solar-subsidy-75000-cabinet-dec8",
+      "target": "30_Entities/Tags/พ.ร.ก.กู้เงิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-05-solar-subsidy-75000-cabinet-dec8",
+      "target": "30_Entities/Tags/mea",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-05-solar-subsidy-75000-cabinet-dec8",
+      "target": "30_Entities/Tags/pea",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-05-solar-subsidy-75000-cabinet-dec8",
+      "target": "30_Entities/Sectors/พลังงานหมุนเวียน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-05-solar-subsidy-75000-cabinet-dec8",
+      "target": "30_Entities/Sectors/ก่อสร้างและติดตั้ง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-05-solar-subsidy-75000-cabinet-dec8",
+      "target": "30_Entities/Sectors/การเงินและสถาบันการเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-05-solar-subsidy-75000-cabinet-dec8",
+      "target": "30_Entities/Sectors/อสังหาริมทรัพย์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-05-queen-sirikit-commemorative-coins",
+      "target": "30_Entities/Units/กรมธนารักษ์",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-05-queen-sirikit-commemorative-coins",
+      "target": "30_Entities/Topics/การคลังและงบประมาณ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-05-queen-sirikit-commemorative-coins",
+      "target": "30_Entities/Tags/กรมธนารักษ์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-05-queen-sirikit-commemorative-coins",
+      "target": "30_Entities/Tags/เหรียญที่ระลึก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-05-queen-sirikit-commemorative-coins",
+      "target": "30_Entities/Tags/สมเด็จพระนางเจ้าสิริกิติ์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-05-queen-sirikit-commemorative-coins",
+      "target": "30_Entities/Tags/พระราชพิธีพระบรมศพ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-05-queen-sirikit-commemorative-coins",
+      "target": "30_Entities/Tags/เอกนิติ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-05-land-appraisal-delay-2028",
+      "target": "30_Entities/Units/กรมธนารักษ์",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-05-land-appraisal-delay-2028",
+      "target": "30_Entities/Topics/อสังหาริมทรัพย์และภาษี",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-05-land-appraisal-delay-2028",
+      "target": "30_Entities/Tags/ราคาประเมินที่ดิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-05-land-appraisal-delay-2028",
+      "target": "30_Entities/Tags/กรมธนารักษ์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-05-land-appraisal-delay-2028",
+      "target": "30_Entities/Tags/ภาษีที่ดิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-05-land-appraisal-delay-2028",
+      "target": "30_Entities/Tags/ค่าธรรมเนียมโอน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-05-land-appraisal-delay-2028",
+      "target": "30_Entities/Tags/อสังหาริมทรัพย์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-05-land-appraisal-delay-2028",
+      "target": "30_Entities/Sectors/อสังหาริมทรัพย์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-05-land-appraisal-delay-2028",
+      "target": "30_Entities/Sectors/การเงินและสถาบันการเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-05-land-appraisal-delay-2028",
+      "target": "30_Entities/Sectors/ก่อสร้าง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-05-land-appraisal-delay-2028",
+      "target": "30_Entities/Sectors/ภาครัฐ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-05-land-appraisal-delay-2028",
+      "target": "30_Entities/Sectors/ภาษีที่ดิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-05-kok-sai-joint-river-tests-myanmar",
+      "target": "30_Entities/Units/กระทรวงการต่างประเทศ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-05-kok-sai-joint-river-tests-myanmar",
+      "target": "30_Entities/Topics/การต่างประเทศและสิ่งแวดล้อม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-05-kok-sai-joint-river-tests-myanmar",
+      "target": "30_Entities/Tags/แม่น้ำกก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-05-kok-sai-joint-river-tests-myanmar",
+      "target": "30_Entities/Tags/แม่น้ำสาย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-05-kok-sai-joint-river-tests-myanmar",
+      "target": "30_Entities/Tags/สารหนู",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-05-kok-sai-joint-river-tests-myanmar",
+      "target": "30_Entities/Tags/เมียนมา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-05-kok-sai-joint-river-tests-myanmar",
+      "target": "30_Entities/Tags/ศรีสุวรรณ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-05-kok-sai-joint-river-tests-myanmar",
+      "target": "30_Entities/Sectors/สิ่งแวดล้อมและน้ำ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-05-kok-sai-joint-river-tests-myanmar",
+      "target": "30_Entities/Sectors/เหมืองแร่",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-05-kok-sai-joint-river-tests-myanmar",
+      "target": "30_Entities/Sectors/ท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-05-kok-sai-joint-river-tests-myanmar",
+      "target": "30_Entities/Sectors/ภาครัฐ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-05-aipass-3-nvidia-50000-api-keys",
+      "target": "30_Entities/Units/กระทรวงดิจิทัลฯ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-05-aipass-3-nvidia-50000-api-keys",
+      "target": "30_Entities/Topics/ดิจิทัลและปัญญาประดิษฐ์",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-05-aipass-3-nvidia-50000-api-keys",
+      "target": "30_Entities/Tags/aipass-3.0",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-05-aipass-3-nvidia-50000-api-keys",
+      "target": "30_Entities/Tags/nvidia",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-05-aipass-3-nvidia-50000-api-keys",
+      "target": "30_Entities/Tags/api-key",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-05-aipass-3-nvidia-50000-api-keys",
+      "target": "30_Entities/Tags/th-ai-passport",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-05-aipass-3-nvidia-50000-api-keys",
+      "target": "30_Entities/Tags/developer-route",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-05-aipass-3-nvidia-50000-api-keys",
+      "target": "30_Entities/Sectors/ปัญญาประดิษฐ์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-05-aipass-3-nvidia-50000-api-keys",
+      "target": "30_Entities/Sectors/ซอฟต์แวร์และสตาร์ทอัพ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-05-aipass-3-nvidia-50000-api-keys",
+      "target": "30_Entities/Sectors/คลาวด์และดาต้าเซ็นเตอร์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-05-aipass-3-nvidia-50000-api-keys",
+      "target": "30_Entities/Sectors/การศึกษา",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-05-data-exchange-sme-credit-debt-relief-2027",
+      "target": "30_Entities/Units/ธนาคารแห่งประเทศไทย",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-05-data-exchange-sme-credit-debt-relief-2027",
+      "target": "30_Entities/Topics/เศรษฐกิจและการเงิน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-05-data-exchange-sme-credit-debt-relief-2027",
+      "target": "30_Entities/Tags/ธปท.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-05-data-exchange-sme-credit-debt-relief-2027",
+      "target": "30_Entities/Tags/data-exchange",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-05-data-exchange-sme-credit-debt-relief-2027",
+      "target": "30_Entities/Tags/สินเชื่อ-sme",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-05-data-exchange-sme-credit-debt-relief-2027",
+      "target": "30_Entities/Tags/มาตรการแก้หนี้-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-05-data-exchange-sme-credit-debt-relief-2027",
+      "target": "30_Entities/Tags/ข้อมูลทางเลือก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-05-data-exchange-sme-credit-debt-relief-2027",
+      "target": "30_Entities/Sectors/การเงินและสถาบันการเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-05-data-exchange-sme-credit-debt-relief-2027",
+      "target": "30_Entities/Sectors/sme",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-05-data-exchange-sme-credit-debt-relief-2027",
+      "target": "30_Entities/Sectors/ฟินเทค",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-05-data-exchange-sme-credit-debt-relief-2027",
+      "target": "30_Entities/Sectors/ข้อมูลและวิเคราะห์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-05-data-exchange-sme-credit-debt-relief-2027",
+      "target": "30_Entities/Sectors/สินเชื่อ-sme",
       "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
