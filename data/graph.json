@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-05T13:00:07.451Z",
+  "generated_at": "2026-12-06T11:00:06.009Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 8673,
-    "edges": 14851,
+    "nodes": 8701,
+    "edges": 14909,
     "unresolved": 0,
     "by_kind": {
-      "case": 1974,
-      "entity": 6699
+      "case": 1979,
+      "entity": 6722
     },
     "by_entity_group": {
-      "ภาคส่วน": 543,
-      "แท็ก": 4350,
-      "หมวด": 1188,
+      "ภาคส่วน": 549,
+      "แท็ก": 4365,
+      "หมวด": 1190,
       "หน่วย": 618
     },
     "by_label": {
-      "เผยแพร่โดย": 1947,
-      "อยู่ในหมวด": 1961,
-      "แท็ก": 9465,
-      "เกี่ยวข้องกับภาคส่วน": 1478
+      "เผยแพร่โดย": 1952,
+      "อยู่ในหมวด": 1966,
+      "แท็ก": 9490,
+      "เกี่ยวข้องกับภาคส่วน": 1501
     }
   },
   "unresolved_samples": [],
@@ -20393,6 +20393,29 @@
       "degree": 11
     },
     {
+      "id": "20_Posts/MFA-aggregator-2026-12-06-conciliation-commission-thai-cambodia-sea",
+      "title": "คณะกรรมาธิการประนอมข้อพิพาทตาม UNCLOS เยือนพื้นที่ทับซ้อนทางทะเลไทย-กัมพูชา 7-11 ธ.ค. ไทยยืนยันร่วมมืออย่างสร้างสรรค์",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-06",
+      "case_id": "MFA-aggregator-2026-12-06-conciliation-commission-thai-cambodia-sea",
+      "crime_type": "การต่างประเทศและความมั่นคง",
+      "bureau": "กระทรวงการต่างประเทศ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ไทย-กัมพูชา",
+        "เขตทางทะเล",
+        "UNCLOS",
+        "คณะผู้ประนอม",
+        "MoU 2544"
+      ],
+      "excerpt": "คณะกรรมาธิการประนอมข้อพิพาท (Conciliation Commission) ซึ่งตั้งขึ้นตามกรอบอนุสัญญาสหประชาชาติว่าด้วยกฎหมายทะเล (UNCLOS) จะเดินทางตรวจพื้นที่จริงเป็นครั้งแรกบริเวณอ่าวไทยตะวันออก ซึ่งเป็นพื้นที่ที่เขตแดนทางทะเลระหว่างไทยแล",
+      "path": "20_Posts/MFA-aggregator-2026-12-06-conciliation-commission-thai-cambodia-sea",
+      "degree": 7
+    },
+    {
       "id": "20_Posts/mfa-anutin-asean-vision-20260804",
       "title": "Anutin urges stronger ASEAN unity amid global challenges",
       "kind": "case",
@@ -21933,6 +21956,29 @@
       "excerpt": "นางสาวปิยะรัฐชย์ ติยะไพรัช รัฐมนตรีช่วยว่าการกระทรวงเกษตรและสหกรณ์ เปิดเผยภายหลังเป็นประธานการประชุมคณะกรรมการมาตรฐานสินค้าเกษตร ครั้งที่ 4/2569 ว่า ที่ประชุมมีมติเห็นชอบร่างมาตรฐานสินค้าเกษตร 5 เรื่อง เพื่อดำเนินการประก",
       "path": "20_Posts/MOAC-aggregator-2026-11-28-acfs-board-approves-5-new-agri-standards-dates-pepper-nov28",
       "degree": 14
+    },
+    {
+      "id": "20_Posts/MOAC-aggregator-2026-12-06-full-farm-import-checks-heavy-metal",
+      "title": "รัฐบาลสั่งตรวจสินค้าเกษตรนำเข้าจากเมียนมาและประเทศเสี่ยงโลหะหนัก 100% พร้อมเร่งตรวจ 350 ตัวอย่างในเชียงราย ผลกลางเดือนธันวาคม",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-06",
+      "case_id": "MOAC-aggregator-2026-12-06-full-farm-import-checks-heavy-metal",
+      "crime_type": "เกษตรและความปลอดภัยอาหาร",
+      "bureau": "กระทรวงเกษตรและสหกรณ์",
+      "area": "",
+      "status": "",
+      "tags": [
+        "โลหะหนัก",
+        "สินค้าเกษตรนำเข้า",
+        "เมียนมา",
+        "เชียงราย",
+        "แผนที่เสี่ยง 3 สี"
+      ],
+      "excerpt": "รัฐบาลสั่งการให้ตรวจสอบสินค้าเกษตรนำเข้าทั้งหมดจากประเทศที่มีความเสี่ยงปนเปื้อนโลหะหนัก โดยกัปตันภัทรธรรม ทองสลวยกร รองโฆษกรัฐบาล ระบุเมื่อวันที่ 6 ธันวาคม 2569 ว่า กระทรวงเกษตรและสหกรณ์ได้เสริมมาตรการความปลอดภัยอาหารและ",
+      "path": "20_Posts/MOAC-aggregator-2026-12-06-full-farm-import-checks-heavy-metal",
+      "degree": 13
     },
     {
       "id": "20_Posts/moac-alro-land-opportunity-20260618",
@@ -24663,6 +24709,29 @@
       "excerpt": "กรมธนารักษ์ กระทรวงการคลัง ประกาศเตรียมจำหน่ายเหรียญที่ระลึกเพื่อน้อมรำลึกในพระมหากรุณาธิคุณสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชชนนีพันปีหลวง จำนวน 4 ชนิด ตั้งแต่วันที่ 8 ธันวาคม 2569 ก่อนพระราชพิธีถวายพระเพลิงพระบรมศพ นา",
       "path": "20_Posts/MOF-aggregator-2026-12-05-queen-sirikit-commemorative-coins",
       "degree": 7
+    },
+    {
+      "id": "20_Posts/MOF-aggregator-2026-12-06-help-thais-plus-pickup-80000-scrap",
+      "title": "นายกฯ เปิดโครงการ Help Thais Plus ลดราคารถกระบะผลิตในไทย 80,000 บาท เมื่อนำรถเก่าไปทำลาย เริ่มทำสัญญา 1 ม.ค. 2570 หวังลดการนำเข้าน้ำมัน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-06",
+      "case_id": "MOF-aggregator-2026-12-06-help-thais-plus-pickup-80000-scrap",
+      "crime_type": "พลังงานและยานยนต์",
+      "bureau": "กระทรวงการคลัง",
+      "area": "",
+      "status": "",
+      "tags": [
+        "Help Thais Plus",
+        "ส่วนลดรถกระบะ 80,000 บาท",
+        "B20",
+        "มอเตอร์ไซค์ไฟฟ้า 17,000 บาท",
+        "นำรถเก่าเข้าโครงการ"
+      ],
+      "excerpt": "นายอนุทิน ชาญวีรกูล นายกรัฐมนตรี ประกาศโครงการ Help Thais Plus เมื่อวันที่ 4 ธันวาคม 2569 ในงานมหกรรมยานยนต์ Thailand International Motor Expo ที่จังหวัดนนทบุรี โดยเป็นมาตรการสามส่วนที่มุ่งลดการพึ่งพาน้ำมันดิบนำเข้า ซึ่ง",
+      "path": "20_Posts/MOF-aggregator-2026-12-06-help-thais-plus-pickup-80000-scrap",
+      "degree": 12
     },
     {
       "id": "20_Posts/MOF-customs.go.th-2026-08-19-bangkok-customs-office-inspection-policy",
@@ -32486,6 +32555,29 @@
       "degree": 10
     },
     {
+      "id": "20_Posts/PCD-aggregator-2026-12-06-toxic-waste-prachin-buri-saraburi",
+      "title": "รัฐบาลเริ่มขนย้ายกากอุตสาหกรรมอันตรายจากปราจีนบุรีไปกำจัดที่สระบุรี เตรียมจัดการอีก 16 จุดทิ้งผิดกฎหมาย ตรวจโรงงาน 160 แห่ง",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-06",
+      "case_id": "PCD-aggregator-2026-12-06-toxic-waste-prachin-buri-saraburi",
+      "crime_type": "สิ่งแวดล้อมและอุตสาหกรรม",
+      "bureau": "กรมควบคุมมลพิษ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กากอุตสาหกรรม",
+        "ปราจีนบุรี",
+        "สระบุรี",
+        "เผา RDF",
+        "ตรวจโรงงาน 160 แห่ง"
+      ],
+      "excerpt": "รัฐบาลเริ่มปฏิบัติการขนย้ายกากอุตสาหกรรมที่ตกค้างในจังหวัดปราจีนบุรีไปกำจัดที่จังหวัดสระบุรีเมื่อวันที่ 6 ธันวาคม 2569 โดยนางลลิดา เพอร์ซีวาวานา รองโฆษกรัฐบาล ระบุว่าปฏิบัติการนี้เป็นส่วนหนึ่งของการแก้ปัญหากากและขยะพิษขอ",
+      "path": "20_Posts/PCD-aggregator-2026-12-06-toxic-waste-prachin-buri-saraburi",
+      "degree": 13
+    },
+    {
       "id": "20_Posts/PCD-nationthailand.com-2026-09-07-rama9-datacentre-oil-contamination",
       "title": "Oil-contaminated waste treatment monitored at Rama 9 data centre",
       "kind": "case",
@@ -35532,6 +35624,29 @@
       "excerpt": "เมื่อวันที่ 28 พฤศจิกายน 2569 นายอนุทิน ชาญวีรกูล นายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงมหาดไทย ได้เปิดเผยผ่านรายการ “คุยกับนายกฯ อนุทิน” ถึงเบื้องหลังการเจรจาการค้ากับสหรัฐอเมริกา ภายหลังจากที่ไทยได้รับข้อเสนออัตราภาษีศุล",
       "path": "20_Posts/SPM-aggregator-2026-11-28-anutin-us-tariff-18-percent-handwritten-letter-trump-nov28",
       "degree": 15
+    },
+    {
+      "id": "20_Posts/SPM-aggregator-2026-12-06-recovery-farm-income-exports-investment",
+      "title": "รัฐบาลชี้สัญญาณเศรษฐกิจฟื้นตัว รายได้เกษตรกรไตรมาส 3 โต 14.3% ส่งออกตุลาคมโต 27.5% ลงทุนเอกชนโตเร็วสุดรอบ 55 ไตรมาส",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-06",
+      "case_id": "SPM-aggregator-2026-12-06-recovery-farm-income-exports-investment",
+      "crime_type": "เศรษฐกิจและการลงทุน",
+      "bureau": "สำนักโฆษก",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ดัชนีรายได้เกษตรกร",
+        "ส่งออกเดือนตุลาคม",
+        "การลงทุนภาคเอกชน",
+        "BOI",
+        "ยางพารา มันสำปะหลัง ข้าว"
+      ],
+      "excerpt": "รัฐบาลโดยนายเอกภพ เพียรพิเศษ โฆษกรัฐบาล แถลงเมื่อวันที่ 6 ธันวาคม 2569 ว่าเศรษฐกิจไทยมีสัญญาณฟื้นตัวในไตรมาสสุดท้ายของปี จากการขยายตัวพร้อมกันของรายได้เกษตรกร การส่งออก และการลงทุนภาคเอกชน โดยนายกรัฐมนตรีต้องการให้ผลของก",
+      "path": "20_Posts/SPM-aggregator-2026-12-06-recovery-farm-income-exports-investment",
+      "degree": 13
     },
     {
       "id": "20_Posts/spm-award-lertrat-20260912",
@@ -45990,7 +46105,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/sme",
-      "degree": 32
+      "degree": 33
     },
     {
       "id": "30_Entities/Sectors/sme_support",
@@ -47027,7 +47142,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/กากอุตสาหกรรม",
-      "degree": 14
+      "degree": 15
     },
     {
       "id": "30_Entities/Sectors/การกำกับดูแลดิจิทัล",
@@ -47588,7 +47703,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การลงทุน",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/การศึกษา",
@@ -47724,7 +47839,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตร",
-      "degree": 39
+      "degree": 41
     },
     {
       "id": "30_Entities/Sectors/เกษตร-ปศุสัตว์",
@@ -47877,7 +47992,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตรแปรรูป",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/เกษตรเพื่อภูมิอากาศ",
@@ -49002,6 +49117,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/ซีเมนต์และพลังงานทดแทน",
+      "title": "ซีเมนต์และพลังงานทดแทน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ซีเมนต์และพลังงานทดแทน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ไซเบอร์ซีเคียวริตี้",
       "title": "ไซเบอร์ซีเคียวริตี้",
       "kind": "entity",
@@ -49050,6 +49182,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ดัชนีผลผลิตอุตสาหกรรม",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ดัชนีรายได้เกษตรกร",
+      "title": "ดัชนีรายได้เกษตรกร",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ดัชนีรายได้เกษตรกร",
       "degree": 1
     },
     {
@@ -49611,6 +49760,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ที่ปรึกษา",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ที่ปรึกษากฎหมาย",
+      "title": "ที่ปรึกษากฎหมาย",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ที่ปรึกษากฎหมาย",
       "degree": 1
     },
     {
@@ -50767,7 +50933,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงานชีวภาพ",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Sectors/พลังงานทดแทน",
@@ -51668,7 +51834,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ยานยนต์",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Sectors/ยานยนต์ไฟฟ้าและชิ้นส่วน",
@@ -52042,7 +52208,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/รีไซเคิล",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/รีไซเคิลแบตเตอรี่",
@@ -52093,7 +52259,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/แรงงาน",
-      "degree": 32
+      "degree": 33
     },
     {
       "id": "30_Entities/Sectors/แรงงานข้ามชาติ",
@@ -52280,7 +52446,24 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โลจิสติกส์",
-      "degree": 22
+      "degree": 23
+    },
+    {
+      "id": "30_Entities/Sectors/โลจิสติกส์ชายแดน",
+      "title": "โลจิสติกส์ชายแดน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/โลจิสติกส์ชายแดน",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/โลจิสติกส์ทางการแพทย์",
@@ -53028,7 +53211,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สิ่งแวดล้อม",
-      "degree": 37
+      "degree": 39
     },
     {
       "id": "30_Entities/Sectors/สิ่งแวดล้อมและการจัดการกากของเสีย",
@@ -53113,6 +53296,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สินค้าเกษตร",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/สินค้าเกษตรนำเข้า",
+      "title": "สินค้าเกษตรนำเข้า",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/สินค้าเกษตรนำเข้า",
       "degree": 1
     },
     {
@@ -53232,6 +53432,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สินเชื่อพลังงาน",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/สินเชื่อรถยนต์",
+      "title": "สินเชื่อรถยนต์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/สินเชื่อรถยนต์",
       "degree": 1
     },
     {
@@ -53419,7 +53636,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ห้องปฏิบัติการ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/ห้องปฏิบัติการและการตรวจวิเคราะห์",
@@ -53674,7 +53891,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อาหาร",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/อาหารปลอดภัย",
@@ -53742,7 +53959,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อิเล็กทรอนิกส์",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Sectors/อีคอมเมิร์ซ",
@@ -53776,7 +53993,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อุตสาหกรรม",
-      "degree": 18
+      "degree": 19
     },
     {
       "id": "30_Entities/Sectors/อุตสาหกรรมกลาโหม",
@@ -57278,7 +57495,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/b20",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Tags/back-to-school",
@@ -58247,7 +58464,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/boi",
-      "degree": 35
+      "degree": 36
     },
     {
       "id": "30_Entities/Tags/boi-fast-pass",
@@ -65985,6 +66202,23 @@
       "degree": 8
     },
     {
+      "id": "30_Entities/Tags/help-thais-plus",
+      "title": "Help Thais Plus",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/help-thais-plus",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/high-season",
       "title": "High Season",
       "kind": "entity",
@@ -70250,6 +70484,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/mou",
       "degree": 18
+    },
+    {
+      "id": "30_Entities/Tags/mou-2544",
+      "title": "MoU 2544",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/mou-2544",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/mou-ข้าว",
@@ -78511,7 +78762,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/unclos",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/unesco",
@@ -84019,7 +84270,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กากอุตสาหกรรม",
-      "degree": 14
+      "degree": 15
     },
     {
       "id": "30_Entities/Tags/ก๊าซชีวภาพ",
@@ -85481,7 +85732,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/การลงทุนภาคเอกชน",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/การเลือกตั้ง",
@@ -87609,6 +87860,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/เขตทางทะเล",
+      "title": "เขตทางทะเล",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เขตทางทะเล",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/เขตปลอดอากร",
       "title": "เขตปลอดอากร",
       "kind": "entity",
@@ -88134,6 +88402,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/คณะผู้ไต่สวนอิสระ",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/คณะผู้ประนอม",
+      "title": "คณะผู้ประนอม",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/คณะผู้ประนอม",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/คณะมนตรี-itu",
@@ -93913,7 +94198,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เชียงราย",
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "30_Entities/Tags/เชียงแสน",
@@ -94851,6 +95136,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ดัชนีรายได้เกษตรกร",
+      "title": "ดัชนีรายได้เกษตรกร",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ดัชนีรายได้เกษตรกร",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ดาต้าเซ็นเตอร์",
       "title": "ดาต้าเซ็นเตอร์",
       "kind": "entity",
@@ -95580,6 +95882,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/ตรวจราชการ",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/ตรวจโรงงาน-160-แห่ง",
+      "title": "ตรวจโรงงาน 160 แห่ง",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ตรวจโรงงาน-160-แห่ง",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/ตรวจสอบ",
@@ -98452,7 +98771,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ไทย-กัมพูชา",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/ไทย-จีน",
@@ -100968,6 +101287,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/น้ำมันปาล์ม",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/นำรถเก่าเข้าโครงการ",
+      "title": "นำรถเก่าเข้าโครงการ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/นำรถเก่าเข้าโครงการ",
       "degree": 1
     },
     {
@@ -104045,7 +104381,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ปราจีนบุรี",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Tags/ปราบโกงสอบ",
@@ -105748,6 +106084,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/เผา-rdf",
+      "title": "เผา RDF",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เผา-rdf",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/แผนการคลังระยะปานกลาง",
       "title": "แผนการคลังระยะปานกลาง",
       "kind": "entity",
@@ -105762,6 +106115,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แผนการคลังระยะปานกลาง",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/แผนที่เสี่ยง-3-สี",
+      "title": "แผนที่เสี่ยง 3 สี",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/แผนที่เสี่ยง-3-สี",
       "degree": 1
     },
     {
@@ -110355,6 +110725,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/มอเตอร์ไซค์ไฟฟ้า-17,000-บาท",
+      "title": "มอเตอร์ไซค์ไฟฟ้า 17,000 บาท",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/มอเตอร์ไซค์ไฟฟ้า-17,000-บาท",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/มอเตอร์เวย์",
       "title": "มอเตอร์เวย์",
       "kind": "entity",
@@ -111304,7 +111691,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เมียนมา",
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "30_Entities/Tags/เมืองการบินภาคตะวันออก",
@@ -111866,6 +112253,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/ยางพารา",
       "degree": 3
+    },
+    {
+      "id": "30_Entities/Tags/ยางพารา-มันสำปะหลัง-ข้าว",
+      "title": "ยางพารา มันสำปะหลัง ข้าว",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ยางพารา-มันสำปะหลัง-ข้าว",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/ยาฉีดเถื่อน",
@@ -116268,7 +116672,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/โลหะหนัก",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/ไลน์แมน",
@@ -118889,6 +119293,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/ส่งออกเดือนตุลาคม",
+      "title": "ส่งออกเดือนตุลาคม",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ส่งออกเดือนตุลาคม",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ส่งออกไทย",
       "title": "ส่งออกไทย",
       "kind": "entity",
@@ -120589,6 +121010,23 @@
       "degree": 3
     },
     {
+      "id": "30_Entities/Tags/สระบุรี",
+      "title": "สระบุรี",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/สระบุรี",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/สร้างงาน",
       "title": "สร้างงาน",
       "kind": "entity",
@@ -120756,6 +121194,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สวนดุสิตโพล",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ส่วนลดรถกระบะ-80,000-บาท",
+      "title": "ส่วนลดรถกระบะ 80,000 บาท",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ส่วนลดรถกระบะ-80,000-บาท",
       "degree": 1
     },
     {
@@ -122949,6 +123404,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สินค้าเกษตร",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/สินค้าเกษตรนำเข้า",
+      "title": "สินค้าเกษตรนำเข้า",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/สินค้าเกษตรนำเข้า",
       "degree": 1
     },
     {
@@ -131296,7 +131768,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การต่างประเทศและความมั่นคง",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Topics/การต่างประเทศและความมั่นคงชายแดน",
@@ -134679,7 +135151,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เกษตรและความปลอดภัยอาหาร",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Topics/เกษตรและความมั่นคงทางอาหาร",
@@ -141975,6 +142447,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Topics/พลังงานและยานยนต์",
+      "title": "พลังงานและยานยนต์",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/พลังงานและยานยนต์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Topics/พลังงานและรัฐวิสาหกิจ",
       "title": "พลังงานและรัฐวิสาหกิจ",
       "kind": "entity",
@@ -145882,7 +146371,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการลงทุน",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและค่าครองชีพ",
@@ -147446,6 +147935,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/สิ่งแวดล้อมและสาธารณสุข",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/สิ่งแวดล้อมและอุตสาหกรรม",
+      "title": "สิ่งแวดล้อมและอุตสาหกรรม",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/สิ่งแวดล้อมและอุตสาหกรรม",
       "degree": 1
     },
     {
@@ -150370,7 +150876,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมควบคุมมลพิษ",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Units/กรมควบคุมมลพิษ-(ร่วมกับสำนักงานเขตห้วยขวางและกรมธุรกิจพลังงาน)",
@@ -151628,7 +152134,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงการคลัง",
-      "degree": 40
+      "degree": 41
     },
     {
       "id": "30_Entities/Units/กระทรวงการคลัง-(การพิจารณาร่าง-พ.ร.บ.-งบประมาณ-2570)",
@@ -151781,7 +152287,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงการต่างประเทศ",
-      "degree": 36
+      "degree": 37
     },
     {
       "id": "30_Entities/Units/กระทรวงการต่างประเทศ-ครม",
@@ -151985,7 +152491,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงเกษตรและสหกรณ์",
-      "degree": 48
+      "degree": 49
     },
     {
       "id": "30_Entities/Units/กระทรวงเกษตรและสหกรณ์-(กรมชลประทาน)",
@@ -156558,7 +157064,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สำนักโฆษก",
-      "degree": 14
+      "degree": 15
     },
     {
       "id": "30_Entities/Units/สำนักโฆษก-สำนักนายกรัฐมนตรี",
@@ -233009,6 +233515,296 @@
       "source": "20_Posts/BOT-aggregator-2026-12-05-data-exchange-sme-credit-debt-relief-2027",
       "target": "30_Entities/Sectors/สินเชื่อ-sme",
       "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-06-help-thais-plus-pickup-80000-scrap",
+      "target": "30_Entities/Units/กระทรวงการคลัง",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-06-help-thais-plus-pickup-80000-scrap",
+      "target": "30_Entities/Topics/พลังงานและยานยนต์",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-06-help-thais-plus-pickup-80000-scrap",
+      "target": "30_Entities/Tags/help-thais-plus",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-06-help-thais-plus-pickup-80000-scrap",
+      "target": "30_Entities/Tags/ส่วนลดรถกระบะ-80,000-บาท",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-06-help-thais-plus-pickup-80000-scrap",
+      "target": "30_Entities/Tags/b20",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-06-help-thais-plus-pickup-80000-scrap",
+      "target": "30_Entities/Tags/มอเตอร์ไซค์ไฟฟ้า-17,000-บาท",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-06-help-thais-plus-pickup-80000-scrap",
+      "target": "30_Entities/Tags/นำรถเก่าเข้าโครงการ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-06-help-thais-plus-pickup-80000-scrap",
+      "target": "30_Entities/Sectors/ยานยนต์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-06-help-thais-plus-pickup-80000-scrap",
+      "target": "30_Entities/Sectors/พลังงานชีวภาพ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-06-help-thais-plus-pickup-80000-scrap",
+      "target": "30_Entities/Sectors/รีไซเคิล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-06-help-thais-plus-pickup-80000-scrap",
+      "target": "30_Entities/Sectors/สินเชื่อรถยนต์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-06-help-thais-plus-pickup-80000-scrap",
+      "target": "30_Entities/Sectors/เกษตรแปรรูป",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-06-recovery-farm-income-exports-investment",
+      "target": "30_Entities/Units/สำนักโฆษก",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-06-recovery-farm-income-exports-investment",
+      "target": "30_Entities/Topics/เศรษฐกิจและการลงทุน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-06-recovery-farm-income-exports-investment",
+      "target": "30_Entities/Tags/ดัชนีรายได้เกษตรกร",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-06-recovery-farm-income-exports-investment",
+      "target": "30_Entities/Tags/ส่งออกเดือนตุลาคม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-06-recovery-farm-income-exports-investment",
+      "target": "30_Entities/Tags/การลงทุนภาคเอกชน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-06-recovery-farm-income-exports-investment",
+      "target": "30_Entities/Tags/boi",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-06-recovery-farm-income-exports-investment",
+      "target": "30_Entities/Tags/ยางพารา-มันสำปะหลัง-ข้าว",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-06-recovery-farm-income-exports-investment",
+      "target": "30_Entities/Sectors/เกษตร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-06-recovery-farm-income-exports-investment",
+      "target": "30_Entities/Sectors/อิเล็กทรอนิกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-06-recovery-farm-income-exports-investment",
+      "target": "30_Entities/Sectors/การลงทุน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-06-recovery-farm-income-exports-investment",
+      "target": "30_Entities/Sectors/sme",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-06-recovery-farm-income-exports-investment",
+      "target": "30_Entities/Sectors/แรงงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-06-recovery-farm-income-exports-investment",
+      "target": "30_Entities/Sectors/ดัชนีรายได้เกษตรกร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-06-full-farm-import-checks-heavy-metal",
+      "target": "30_Entities/Units/กระทรวงเกษตรและสหกรณ์",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-06-full-farm-import-checks-heavy-metal",
+      "target": "30_Entities/Topics/เกษตรและความปลอดภัยอาหาร",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-06-full-farm-import-checks-heavy-metal",
+      "target": "30_Entities/Tags/โลหะหนัก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-06-full-farm-import-checks-heavy-metal",
+      "target": "30_Entities/Tags/สินค้าเกษตรนำเข้า",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-06-full-farm-import-checks-heavy-metal",
+      "target": "30_Entities/Tags/เมียนมา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-06-full-farm-import-checks-heavy-metal",
+      "target": "30_Entities/Tags/เชียงราย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-06-full-farm-import-checks-heavy-metal",
+      "target": "30_Entities/Tags/แผนที่เสี่ยง-3-สี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-06-full-farm-import-checks-heavy-metal",
+      "target": "30_Entities/Sectors/เกษตร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-06-full-farm-import-checks-heavy-metal",
+      "target": "30_Entities/Sectors/อาหาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-06-full-farm-import-checks-heavy-metal",
+      "target": "30_Entities/Sectors/ห้องปฏิบัติการ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-06-full-farm-import-checks-heavy-metal",
+      "target": "30_Entities/Sectors/โลจิสติกส์ชายแดน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-06-full-farm-import-checks-heavy-metal",
+      "target": "30_Entities/Sectors/สิ่งแวดล้อม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-06-full-farm-import-checks-heavy-metal",
+      "target": "30_Entities/Sectors/สินค้าเกษตรนำเข้า",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PCD-aggregator-2026-12-06-toxic-waste-prachin-buri-saraburi",
+      "target": "30_Entities/Units/กรมควบคุมมลพิษ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/PCD-aggregator-2026-12-06-toxic-waste-prachin-buri-saraburi",
+      "target": "30_Entities/Topics/สิ่งแวดล้อมและอุตสาหกรรม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/PCD-aggregator-2026-12-06-toxic-waste-prachin-buri-saraburi",
+      "target": "30_Entities/Tags/กากอุตสาหกรรม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PCD-aggregator-2026-12-06-toxic-waste-prachin-buri-saraburi",
+      "target": "30_Entities/Tags/ปราจีนบุรี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PCD-aggregator-2026-12-06-toxic-waste-prachin-buri-saraburi",
+      "target": "30_Entities/Tags/สระบุรี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PCD-aggregator-2026-12-06-toxic-waste-prachin-buri-saraburi",
+      "target": "30_Entities/Tags/เผา-rdf",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PCD-aggregator-2026-12-06-toxic-waste-prachin-buri-saraburi",
+      "target": "30_Entities/Tags/ตรวจโรงงาน-160-แห่ง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PCD-aggregator-2026-12-06-toxic-waste-prachin-buri-saraburi",
+      "target": "30_Entities/Sectors/สิ่งแวดล้อม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PCD-aggregator-2026-12-06-toxic-waste-prachin-buri-saraburi",
+      "target": "30_Entities/Sectors/อุตสาหกรรม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PCD-aggregator-2026-12-06-toxic-waste-prachin-buri-saraburi",
+      "target": "30_Entities/Sectors/โลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PCD-aggregator-2026-12-06-toxic-waste-prachin-buri-saraburi",
+      "target": "30_Entities/Sectors/ซีเมนต์และพลังงานทดแทน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PCD-aggregator-2026-12-06-toxic-waste-prachin-buri-saraburi",
+      "target": "30_Entities/Sectors/ที่ปรึกษากฎหมาย",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PCD-aggregator-2026-12-06-toxic-waste-prachin-buri-saraburi",
+      "target": "30_Entities/Sectors/กากอุตสาหกรรม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-06-conciliation-commission-thai-cambodia-sea",
+      "target": "30_Entities/Units/กระทรวงการต่างประเทศ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-06-conciliation-commission-thai-cambodia-sea",
+      "target": "30_Entities/Topics/การต่างประเทศและความมั่นคง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-06-conciliation-commission-thai-cambodia-sea",
+      "target": "30_Entities/Tags/ไทย-กัมพูชา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-06-conciliation-commission-thai-cambodia-sea",
+      "target": "30_Entities/Tags/เขตทางทะเล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-06-conciliation-commission-thai-cambodia-sea",
+      "target": "30_Entities/Tags/unclos",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-06-conciliation-commission-thai-cambodia-sea",
+      "target": "30_Entities/Tags/คณะผู้ประนอม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-06-conciliation-commission-thai-cambodia-sea",
+      "target": "30_Entities/Tags/mou-2544",
+      "label": "แท็ก"
     }
   ]
 }
