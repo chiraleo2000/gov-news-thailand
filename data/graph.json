@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-06T11:00:06.009Z",
+  "generated_at": "2026-12-07T06:56:35.627Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 8701,
-    "edges": 14909,
+    "nodes": 8721,
+    "edges": 14947,
     "unresolved": 0,
     "by_kind": {
-      "case": 1979,
-      "entity": 6722
+      "case": 1983,
+      "entity": 6738
     },
     "by_entity_group": {
-      "ภาคส่วน": 549,
-      "แท็ก": 4365,
+      "ภาคส่วน": 556,
+      "แท็ก": 4374,
       "หมวด": 1190,
       "หน่วย": 618
     },
     "by_label": {
-      "เผยแพร่โดย": 1952,
-      "อยู่ในหมวด": 1966,
-      "แท็ก": 9490,
-      "เกี่ยวข้องกับภาคส่วน": 1501
+      "เผยแพร่โดย": 1956,
+      "อยู่ในหมวด": 1970,
+      "แท็ก": 9510,
+      "เกี่ยวข้องกับภาคส่วน": 1511
     }
   },
   "unresolved_samples": [],
@@ -18490,6 +18490,29 @@
       "degree": 11
     },
     {
+      "id": "20_Posts/MDES-aggregator-2026-12-07-thai-passport-ad-screens-tender-challenge",
+      "title": "สภาซักฟอกปม TH-AI Passport 1.621 พันล้าน ‘วรงค์’ ชี้เงื่อนไขจอสะดวกซื้อ 6,000 จอเอื้อผู้ให้บริการรายเดียว เรียกประมูลใหม่",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-07",
+      "case_id": "MDES-aggregator-2026-12-07-thai-passport-ad-screens-tender-challenge",
+      "crime_type": "ดิจิทัลและเทคโนโลยี",
+      "bureau": "กระทรวงดิจิทัลฯ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "TH-AI Passport",
+        "จัดซื้อจัดจ้าง",
+        "จอโฆษณา 6,000 จอ",
+        "ไชยชนก ชิดชอบ",
+        "วรงค์ เดชกิจวิกรม"
+      ],
+      "excerpt": "นายวรงค์ เดชกิจวิกรม หัวหน้าพรรคไทยภักดีและ สส.บัญชีรายชื่อ อภิปรายในสภาเมื่อวันที่ 7 ธันวาคม 2569 เรียกให้ประมูลโครงการ TH-AI Passport มูลค่า 1,621 ล้านบาทใหม่ และท้าทายนายไชยชนก ชิดชอบ รัฐมนตรีว่าการกระทรวงดิจิทัลเพื่อ",
+      "path": "20_Posts/MDES-aggregator-2026-12-07-thai-passport-ad-screens-tender-challenge",
+      "degree": 12
+    },
+    {
       "id": "20_Posts/mdes-ai-education-depa-mou-20260913",
       "title": "รมว.ดีอี ติดตามการส่งเสริมการใช้งาน AI ด้านการศึกษา ร่วม MOU ดีป้า- รร.เตรียมอุดมศึกษาภาคใต้",
       "kind": "case",
@@ -20414,6 +20437,52 @@
       "excerpt": "คณะกรรมาธิการประนอมข้อพิพาท (Conciliation Commission) ซึ่งตั้งขึ้นตามกรอบอนุสัญญาสหประชาชาติว่าด้วยกฎหมายทะเล (UNCLOS) จะเดินทางตรวจพื้นที่จริงเป็นครั้งแรกบริเวณอ่าวไทยตะวันออก ซึ่งเป็นพื้นที่ที่เขตแดนทางทะเลระหว่างไทยแล",
       "path": "20_Posts/MFA-aggregator-2026-12-06-conciliation-commission-thai-cambodia-sea",
       "degree": 7
+    },
+    {
+      "id": "20_Posts/MFA-aggregator-2026-12-07-mae-sot-schoolboy-myanmar-fire-protest",
+      "title": "รมว.ต่างประเทศย้ำต้องประท้วงเมียนมาอีกครั้งหลังเด็กชายไทยวัย 14 ปีถูกกระสุนบาดเจ็บที่สนามฟุตบอลโรงเรียนแม่สอด",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-07",
+      "case_id": "MFA-aggregator-2026-12-07-mae-sot-schoolboy-myanmar-fire-protest",
+      "crime_type": "การต่างประเทศและความมั่นคง",
+      "bureau": "กระทรวงการต่างประเทศ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "แม่สอด",
+        "ชายแดนไทย-เมียนมา",
+        "เด็กถูกยิง",
+        "หนังสือประท้วง",
+        "โรงเรียนบ้านแม่ก้อนแก่น"
+      ],
+      "excerpt": "นายสีหศักดิ์ พวงเกตุแก้ว รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการต่างประเทศ แถลงกับสื่อที่ทำเนียบรัฐบาลเวลาประมาณ 06.35 น. ของวันที่ 7 ธันวาคม 2569 ว่าประเทศไทยต้องประท้วงเมียนมาอีกครั้ง หลังเด็กชายไทยอายุ 14 ปีถูกยิงบ",
+      "path": "20_Posts/MFA-aggregator-2026-12-07-mae-sot-schoolboy-myanmar-fire-protest",
+      "degree": 7
+    },
+    {
+      "id": "20_Posts/MFA-aggregator-2026-12-07-myanmar-800-thai-detainees-repatriation",
+      "title": "รมว.ต่างประเทศเร่งเมียนมาคัดกรองคนไทยกว่า 800 คนที่ถูกจับหลังปราบแก๊งหลอกลวงเมียวดี ขอส่งกลับผู้ไม่เกี่ยวข้องโดยเร็ว",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-07",
+      "case_id": "MFA-aggregator-2026-12-07-myanmar-800-thai-detainees-repatriation",
+      "crime_type": "การต่างประเทศและความมั่นคง",
+      "bureau": "กระทรวงการต่างประเทศ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "เมียนมา",
+        "คนไทยถูกคุมขัง",
+        "เมียวดี",
+        "แก๊งคอลเซ็นเตอร์",
+        "กงสุล"
+      ],
+      "excerpt": "นายสีหศักดิ์ พวงเกตุแก้ว รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการต่างประเทศ แถลงที่รัฐสภาเมื่อวันที่ 7 ธันวาคม 2569 ว่าประเทศไทยกำลังกดดันให้เมียนมาเร่งคัดกรองคนไทยกว่า 800 คนที่ถูกควบคุมตัว และส่งกลับผู้ที่ตรวจสอบแล้ว",
+      "path": "20_Posts/MFA-aggregator-2026-12-07-myanmar-800-thai-detainees-repatriation",
+      "degree": 12
     },
     {
       "id": "20_Posts/mfa-anutin-asean-vision-20260804",
@@ -32347,6 +32416,29 @@
       "excerpt": "วันที่ 23 พฤศจิกายน 2569 เจ้าหน้าที่สำนักงาน ป.ป.ท. เขต 6 ร่วมกับตำรวจ สภ.แม่วงก์ ตำรวจสืบสวนจังหวัดนครสวรรค์ และ กก.4 บก.ปทส. จับกุมข้าราชการประจำสำนักงานป่าไม้แห่งหนึ่งในจังหวัดนครสวรรค์ อายุ 57 ปี ตามหมายจับศาลอาญาคดี",
       "path": "20_Posts/PACC-aggregator-2026-11-23-pacc-region6-arrest-forestry-official-fake-pbt5-land-sale-2133-rai-19m-baht-nov23",
       "degree": 8
+    },
+    {
+      "id": "20_Posts/PARL-aggregator-2026-12-07-censure-debate-opens-18-ministers",
+      "title": "สภาเปิดอภิปรายไม่ไว้วางใจนายกฯ อนุทินและ รมต. 17 คน ฝ่ายค้านชี้กินรวบ-ปล้นเรียบ-ปรนเปรอผู้มีพระคุณ ลงมติ 11 ธ.ค.",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-07",
+      "case_id": "PARL-aggregator-2026-12-07-censure-debate-opens-18-ministers",
+      "crime_type": "การเมืองและการบริหารราชการ",
+      "bureau": "สำนักนายกรัฐมนตรี",
+      "area": "",
+      "status": "",
+      "tags": [
+        "อภิปรายไม่ไว้วางใจ",
+        "อนุทิน ชาญวีรกูล",
+        "18 รัฐมนตรี",
+        "พรรคประชาชน",
+        "ลงมติ 11 ธ.ค."
+      ],
+      "excerpt": "สภาผู้แทนราษฎรเปิดอภิปรายไม่ไว้วางใจรัฐมนตรีเป็นรายบุคคลเมื่อเช้าวันที่ 7 ธันวาคม 2569 โดยนายณัฐพงษ์ เรืองปัญญาวุฒิ สส.บัญชีรายชื่อ หัวหน้าพรรคประชาชน และผู้นำฝ่ายค้าน เป็นผู้อภิปรายเปิดญัตติตามรัฐธรรมนูญมาตรา 151 กล่าวห",
+      "path": "20_Posts/PARL-aggregator-2026-12-07-censure-debate-opens-18-ministers",
+      "degree": 7
     },
     {
       "id": "20_Posts/PARLIAMENT-thairath.co.th-2026-09-11-มติสภาฯ-ผ่านร่างงบประมาณ-2570-วาระ-3-338ต่อ144เสียง",
@@ -45020,6 +45112,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/ai",
+      "title": "AI",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ai",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ai-เกษตร",
       "title": "AI เกษตร",
       "kind": "entity",
@@ -46533,6 +46642,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/กงสุล",
+      "title": "กงสุล",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/กงสุล",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/กฎระเบียบการเงิน",
       "title": "กฎระเบียบการเงิน",
       "kind": "entity",
@@ -46547,6 +46673,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/กฎระเบียบการเงิน",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/กฎหมาย",
+      "title": "กฎหมาย",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/กฎหมาย",
       "degree": 1
     },
     {
@@ -47499,6 +47642,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การท่องเที่ยวเชิงนิเวศ",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/การทูต",
+      "title": "การทูต",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/การทูต",
       "degree": 1
     },
     {
@@ -48522,6 +48682,23 @@
       "degree": 8
     },
     {
+      "id": "30_Entities/Sectors/ความมั่นคงชายแดน",
+      "title": "ความมั่นคงชายแดน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ความมั่นคงชายแดน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ความมั่นคงไซเบอร์",
       "title": "ความมั่นคงไซเบอร์",
       "kind": "entity",
@@ -48828,6 +49005,23 @@
       "degree": 3
     },
     {
+      "id": "30_Entities/Sectors/โฆษณา",
+      "title": "โฆษณา",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/โฆษณา",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/งบการเงิน",
       "title": "งบการเงิน",
       "kind": "entity",
@@ -48927,7 +49121,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/จัดซื้อจัดจ้าง",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Sectors/จัดซื้อจัดจ้างภาครัฐ",
@@ -49250,7 +49444,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ดิจิทัล",
-      "degree": 35
+      "degree": 36
     },
     {
       "id": "30_Entities/Sectors/ดิจิทัลไทยแลนด์",
@@ -50440,7 +50634,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ประกันภัย",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/ประกันภัยไซเบอร์",
@@ -53486,6 +53680,23 @@
       "degree": 3
     },
     {
+      "id": "30_Entities/Sectors/สื่อ",
+      "title": "สื่อ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/สื่อ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/สุขภาพ",
       "title": "สุขภาพ",
       "kind": "entity",
@@ -54537,6 +54748,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/1784",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/18-รัฐมนตรี",
+      "title": "18 รัฐมนตรี",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/18-รัฐมนตรี",
       "degree": 1
     },
     {
@@ -76875,7 +77103,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/th-ai-passport",
-      "degree": 18
+      "degree": 19
     },
     {
       "id": "30_Entities/Tags/thai-ai-pass",
@@ -80462,7 +80690,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กงสุล",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/กฎกระทรวง",
@@ -86616,7 +86844,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แก๊งคอลเซ็นเตอร์",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/แก๊งสแกมเมอร์",
@@ -88707,6 +88935,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/คนไทยต่างแดน",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/คนไทยถูกคุมขัง",
+      "title": "คนไทยถูกคุมขัง",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/คนไทยถูกคุมขัง",
       "degree": 1
     },
     {
@@ -92739,6 +92984,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/จอโฆษณา-6,000-จอ",
+      "title": "จอโฆษณา 6,000 จอ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/จอโฆษณา-6,000-จอ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/จองเปรียง",
       "title": "จองเปรียง",
       "kind": "entity",
@@ -92838,7 +93100,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/จัดซื้อจัดจ้าง",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/จัดซื้อจัดจ้างภาครัฐ",
@@ -93858,7 +94120,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ชายแดนไทย-เมียนมา",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ชายแดนภาคใต้",
@@ -94351,7 +94613,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ไชยชนก-ชิดชอบ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ซอฟต์พาวเวอร์",
@@ -95660,6 +95922,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เด็กชายแดน",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/เด็กถูกยิง",
+      "title": "เด็กถูกยิง",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เด็กถูกยิง",
       "degree": 1
     },
     {
@@ -107339,7 +107618,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/พรรคประชาชน",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/พรรคประชาธิปัตย์",
@@ -111691,7 +111970,24 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เมียนมา",
-      "degree": 13
+      "degree": 14
+    },
+    {
+      "id": "30_Entities/Tags/เมียวดี",
+      "title": "เมียวดี",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เมียวดี",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/เมืองการบินภาคตะวันออก",
@@ -111980,7 +112276,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แม่สอด",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/แม่สาย",
@@ -115672,6 +115968,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/โรงเรียนบ้านแม่ก้อนแก่น",
+      "title": "โรงเรียนบ้านแม่ก้อนแก่น",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/โรงเรียนบ้านแม่ก้อนแก่น",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/โรงเรียนผู้สูงอายุ",
       "title": "โรงเรียนผู้สูงอายุ",
       "kind": "entity",
@@ -115873,6 +116186,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ลงนามแสดงความอาลัย",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ลงมติ-11-ธ.ค.",
+      "title": "ลงมติ 11 ธ.ค.",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ลงมติ-11-ธ.ค.",
       "degree": 1
     },
     {
@@ -116741,6 +117071,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/วช.",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/วรงค์-เดชกิจวิกรม",
+      "title": "วรงค์ เดชกิจวิกรม",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/วรงค์-เดชกิจวิกรม",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/วรศิษฎ์",
@@ -124580,6 +124927,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/หนังสือประท้วง",
+      "title": "หนังสือประท้วง",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/หนังสือประท้วง",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/หนังสือเวียน",
       "title": "หนังสือเวียน",
       "kind": "entity",
@@ -125665,7 +126029,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อนุทิน-ชาญวีรกูล",
-      "degree": 20
+      "degree": 21
     },
     {
       "id": "30_Entities/Tags/อนุภูมิภาคแม่โขง",
@@ -125886,7 +126250,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อภิปรายไม่ไว้วางใจ",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/อภิสิทธิ์-เวชชาชีวะ",
@@ -131768,7 +132132,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การต่างประเทศและความมั่นคง",
-      "degree": 3
+      "degree": 5
     },
     {
       "id": "30_Entities/Topics/การต่างประเทศและความมั่นคงชายแดน",
@@ -133485,7 +133849,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การเมืองและการบริหารราชการ",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Topics/การเมืองและการเลือกตั้ง",
@@ -138619,7 +138983,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/ดิจิทัลและเทคโนโลยี",
-      "degree": 23
+      "degree": 24
     },
     {
       "id": "30_Entities/Topics/ดิจิทัลและนวัตกรรม",
@@ -152287,7 +152651,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงการต่างประเทศ",
-      "degree": 37
+      "degree": 39
     },
     {
       "id": "30_Entities/Units/กระทรวงการต่างประเทศ-ครม",
@@ -152712,7 +153076,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงดิจิทัลฯ",
-      "degree": 18
+      "degree": 19
     },
     {
       "id": "30_Entities/Units/กระทรวงทรัพยากรธรรมชาติและสิ่งแวดล้อม",
@@ -158781,7 +159145,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สำนักนายกรัฐมนตรี",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Units/สำนักนายกรัฐมนตรี-(ทำเนียบรัฐบาล)",
@@ -233805,6 +234169,196 @@
       "source": "20_Posts/MFA-aggregator-2026-12-06-conciliation-commission-thai-cambodia-sea",
       "target": "30_Entities/Tags/mou-2544",
       "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PARL-aggregator-2026-12-07-censure-debate-opens-18-ministers",
+      "target": "30_Entities/Units/สำนักนายกรัฐมนตรี",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/PARL-aggregator-2026-12-07-censure-debate-opens-18-ministers",
+      "target": "30_Entities/Topics/การเมืองและการบริหารราชการ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/PARL-aggregator-2026-12-07-censure-debate-opens-18-ministers",
+      "target": "30_Entities/Tags/อภิปรายไม่ไว้วางใจ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PARL-aggregator-2026-12-07-censure-debate-opens-18-ministers",
+      "target": "30_Entities/Tags/อนุทิน-ชาญวีรกูล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PARL-aggregator-2026-12-07-censure-debate-opens-18-ministers",
+      "target": "30_Entities/Tags/18-รัฐมนตรี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PARL-aggregator-2026-12-07-censure-debate-opens-18-ministers",
+      "target": "30_Entities/Tags/พรรคประชาชน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PARL-aggregator-2026-12-07-censure-debate-opens-18-ministers",
+      "target": "30_Entities/Tags/ลงมติ-11-ธ.ค.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-07-myanmar-800-thai-detainees-repatriation",
+      "target": "30_Entities/Units/กระทรวงการต่างประเทศ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-07-myanmar-800-thai-detainees-repatriation",
+      "target": "30_Entities/Topics/การต่างประเทศและความมั่นคง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-07-myanmar-800-thai-detainees-repatriation",
+      "target": "30_Entities/Tags/เมียนมา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-07-myanmar-800-thai-detainees-repatriation",
+      "target": "30_Entities/Tags/คนไทยถูกคุมขัง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-07-myanmar-800-thai-detainees-repatriation",
+      "target": "30_Entities/Tags/เมียวดี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-07-myanmar-800-thai-detainees-repatriation",
+      "target": "30_Entities/Tags/แก๊งคอลเซ็นเตอร์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-07-myanmar-800-thai-detainees-repatriation",
+      "target": "30_Entities/Tags/กงสุล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-07-myanmar-800-thai-detainees-repatriation",
+      "target": "30_Entities/Sectors/การทูต",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-07-myanmar-800-thai-detainees-repatriation",
+      "target": "30_Entities/Sectors/กงสุล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-07-myanmar-800-thai-detainees-repatriation",
+      "target": "30_Entities/Sectors/ความมั่นคงชายแดน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-07-myanmar-800-thai-detainees-repatriation",
+      "target": "30_Entities/Sectors/กฎหมาย",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-07-myanmar-800-thai-detainees-repatriation",
+      "target": "30_Entities/Sectors/ประกันภัย",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-07-mae-sot-schoolboy-myanmar-fire-protest",
+      "target": "30_Entities/Units/กระทรวงการต่างประเทศ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-07-mae-sot-schoolboy-myanmar-fire-protest",
+      "target": "30_Entities/Topics/การต่างประเทศและความมั่นคง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-07-mae-sot-schoolboy-myanmar-fire-protest",
+      "target": "30_Entities/Tags/แม่สอด",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-07-mae-sot-schoolboy-myanmar-fire-protest",
+      "target": "30_Entities/Tags/ชายแดนไทย-เมียนมา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-07-mae-sot-schoolboy-myanmar-fire-protest",
+      "target": "30_Entities/Tags/เด็กถูกยิง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-07-mae-sot-schoolboy-myanmar-fire-protest",
+      "target": "30_Entities/Tags/หนังสือประท้วง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-07-mae-sot-schoolboy-myanmar-fire-protest",
+      "target": "30_Entities/Tags/โรงเรียนบ้านแม่ก้อนแก่น",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-07-thai-passport-ad-screens-tender-challenge",
+      "target": "30_Entities/Units/กระทรวงดิจิทัลฯ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-07-thai-passport-ad-screens-tender-challenge",
+      "target": "30_Entities/Topics/ดิจิทัลและเทคโนโลยี",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-07-thai-passport-ad-screens-tender-challenge",
+      "target": "30_Entities/Tags/th-ai-passport",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-07-thai-passport-ad-screens-tender-challenge",
+      "target": "30_Entities/Tags/จัดซื้อจัดจ้าง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-07-thai-passport-ad-screens-tender-challenge",
+      "target": "30_Entities/Tags/จอโฆษณา-6,000-จอ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-07-thai-passport-ad-screens-tender-challenge",
+      "target": "30_Entities/Tags/ไชยชนก-ชิดชอบ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-07-thai-passport-ad-screens-tender-challenge",
+      "target": "30_Entities/Tags/วรงค์-เดชกิจวิกรม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-07-thai-passport-ad-screens-tender-challenge",
+      "target": "30_Entities/Sectors/ดิจิทัล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-07-thai-passport-ad-screens-tender-challenge",
+      "target": "30_Entities/Sectors/โฆษณา",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-07-thai-passport-ad-screens-tender-challenge",
+      "target": "30_Entities/Sectors/จัดซื้อจัดจ้าง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-07-thai-passport-ad-screens-tender-challenge",
+      "target": "30_Entities/Sectors/ai",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-07-thai-passport-ad-screens-tender-challenge",
+      "target": "30_Entities/Sectors/สื่อ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
 }
