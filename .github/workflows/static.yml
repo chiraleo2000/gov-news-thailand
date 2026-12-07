@@ -4,6 +4,16 @@ name: Deploy static content to Pages
 on:
   push:
     branches: ["master"]
+    paths:
+      - "data/**"
+      - "index.html"
+      - "article.html"
+      - "assets/**"
+      - "js/**"
+      - "mcp/**"
+      - "docs/**"
+      - ".github/workflows/static.yml"
+      - ".nojekyll"
   workflow_dispatch:
 
 permissions:
@@ -14,7 +24,7 @@ permissions:
 
 concurrency:
   group: "pages"
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   deploy:
