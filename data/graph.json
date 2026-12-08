@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-07T13:00:07.674Z",
+  "generated_at": "2026-12-08T11:00:05.593Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 8721,
-    "edges": 14947,
+    "nodes": 8743,
+    "edges": 14993,
     "unresolved": 0,
     "by_kind": {
-      "case": 1983,
-      "entity": 6738
+      "case": 1987,
+      "entity": 6756
     },
     "by_entity_group": {
-      "ภาคส่วน": 556,
-      "แท็ก": 4374,
-      "หมวด": 1190,
-      "หน่วย": 618
+      "ภาคส่วน": 562,
+      "แท็ก": 4381,
+      "หมวด": 1192,
+      "หน่วย": 621
     },
     "by_label": {
-      "เผยแพร่โดย": 1956,
-      "อยู่ในหมวด": 1970,
-      "แท็ก": 9510,
-      "เกี่ยวข้องกับภาคส่วน": 1511
+      "เผยแพร่โดย": 1960,
+      "อยู่ในหมวด": 1974,
+      "แท็ก": 9533,
+      "เกี่ยวข้องกับภาคส่วน": 1526
     }
   },
   "unresolved_samples": [],
@@ -5217,6 +5217,29 @@
       "excerpt": "ศูนย์ข้อมูลคุณภาพอากาศ สำนักสิ่งแวดล้อม กรุงเทพมหานคร รายงานเมื่อเวลา 07.00 น. วันที่ 26 พฤศจิกายน 2569 ว่าค่าฝุ่นละออง PM2.5 เฉลี่ยทั้งกรุงเทพฯ ลดลงเหลือ 19 ไมโครกรัมต่อลูกบาศก์เมตร จาก 28 ไมโครกรัมต่อลูกบาศก์เมตรในช่วง",
       "path": "20_Posts/BMA-aggregator-2026-11-26-bma-pm25-falls-19-all-districts-below-standard-nov26",
       "degree": 9
+    },
+    {
+      "id": "20_Posts/BMA-aggregator-2026-12-08-ukrainian-fashion-days-bangkok",
+      "title": "สถานเอกอัครราชทูตยูเครนจัด Ukrainian Fashion Days ครั้งแรกในกรุงเทพฯ ร่วมกับ กทม. ผู้ว่าฯ ชัชชาติร่วมงาน กระชับความสัมพันธ์ไทย-ยูเครน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-08",
+      "case_id": "BMA-aggregator-2026-12-08-ukrainian-fashion-days-bangkok",
+      "crime_type": "การต่างประเทศและวัฒนธรรม",
+      "bureau": "กรุงเทพมหานคร (BMA)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กทม.",
+        "ยูเครน",
+        "Ukrainian Fashion Days",
+        "ชัชชาติ สิทธิพันธุ์",
+        "ความสัมพันธ์ทวิภาคี"
+      ],
+      "excerpt": "สถานเอกอัครราชทูตยูเครนประจำประเทศไทยจัดงาน Ukrainian Fashion Days เป็นครั้งแรกในกรุงเทพมหานครเมื่อวันที่ 8 ธันวาคม 2569 โดยได้รับการสนับสนุนจากกรุงเทพมหานคร หรือ กทม. มีนายชัชชาติ สิทธิพันธุ์ ผู้ว่าราชการกรุงเทพมหานคร เ",
+      "path": "20_Posts/BMA-aggregator-2026-12-08-ukrainian-fashion-days-bangkok",
+      "degree": 7
     },
     {
       "id": "20_Posts/BMA-nationthailand-2026-10-07-bangkok-100bn-flood-defence-plan",
@@ -10966,6 +10989,30 @@
       "excerpt": "นางศุภจี สุธรรมพันธุ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงพาณิชย์ เปิดเผยว่า เย็นวันที่ 24 พฤศจิกายน 2569 ตามเวลาไทย สหราชอาณาจักรได้ประกาศเปิดรับฟังความคิดเห็น (Call for Input) จากภาคธุรกิจและผู้มีส่วนได้ส่วนเสียเกี่",
       "path": "20_Posts/DTN-aggregator-2026-11-25-dtn-uk-call-for-input-thailand-uk-fta-supachee-negotiating-framework-cabinet-nov24",
       "degree": 13
+    },
+    {
+      "id": "20_Posts/DTN-aggregator-2026-12-08-us-art-signing-march-april-2027",
+      "title": "กรมเจรจาการค้าฯ คาดลงนามความตกลงการค้าตอบแทนไทย-สหรัฐฯ มี.ค.–เม.ย. 2570 ขอยกเว้นภาษี Section 301 รวม 2,121 รายการ",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-08",
+      "case_id": "DTN-aggregator-2026-12-08-us-art-signing-march-april-2027",
+      "crime_type": "เศรษฐกิจและการค้าระหว่างประเทศ",
+      "bureau": "กรมเจรจาการค้าระหว่างประเทศ (DTN)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ข้อตกลงการค้าตอบแทน",
+        "ART",
+        "สหรัฐฯ",
+        "ภาษี Section 301",
+        "กรมเจรจาการค้าฯ",
+        "ส่งออก"
+      ],
+      "excerpt": "นางขวัญนภา ผิวนิล รองอธิบดีกรมเจรจาการค้าระหว่างประเทศ กระทรวงพาณิชย์ ให้ข้อมูลเมื่อวันที่ 8 ธันวาคม 2569 ว่าไทยและสหรัฐอเมริกาเจรจาสาระสำคัญของความตกลงว่าด้วยการค้าตอบแทน หรือ Agreement on Reciprocal Trade (ART) เสร็จสิ",
+      "path": "20_Posts/DTN-aggregator-2026-12-08-us-art-signing-march-april-2027",
+      "degree": 14
     },
     {
       "id": "20_Posts/e11c3a33",
@@ -28381,6 +28428,30 @@
       "degree": 8
     },
     {
+      "id": "20_Posts/MRTA-aggregator-2026-12-08-mrt-free-rides-dec16-royal-cremation",
+      "title": "รฟม. เปิดให้นั่งรถไฟฟ้า MRT ทั้ง 4 สายฟรีตั้งแต่ 03.00 น. วันที่ 16 ธ.ค. รองรับประชาชนร่วมพระราชพิธีถวายพระเพลิงพระบรมศพ พร้อมจอดรถฟรี 9 จุด",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-08",
+      "case_id": "MRTA-aggregator-2026-12-08-mrt-free-rides-dec16-royal-cremation",
+      "crime_type": "คมนาคมและขนส่ง",
+      "bureau": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย (รฟม.)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "รฟม.",
+        "รถไฟฟ้าฟรี",
+        "16 ธ.ค.",
+        "พระราชพิธีพระบรมศพ",
+        "สนามหลวง",
+        "ไม้จันทน์"
+      ],
+      "excerpt": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย หรือ รฟม. ประกาศเมื่อวันที่ 8 ธันวาคม 2569 ร่วมกับบริษัททางด่วนและรถไฟฟ้ากรุงเทพ จำกัด (มหาชน) บริษัทรถไฟฟ้า กรุงเทพฯ โมโนเรลฝั่งตะวันออก และบริษัทรถไฟฟ้าโมโนเรลฝั่งเหนือ ว่าจะเปิดให้ประ",
+      "path": "20_Posts/MRTA-aggregator-2026-12-08-mrt-free-rides-dec16-royal-cremation",
+      "degree": 13
+    },
+    {
       "id": "20_Posts/msdhs-child-youth-plan3-approved-20260630",
       "title": "ครม. เห็นชอบแผนพัฒนาเด็กและเยาวชนแห่งชาติ ฉบับที่ 3 (2566-2570) มุ่ง 4 ยุทธศาสตร์ พัฒนาระบบนิเวศ-รายช่วงวัย-การมีส่วนร่วม-วิจัย",
       "kind": "case",
@@ -34200,6 +34271,30 @@
       "excerpt": "กรมสรรพากร (RD) เปิดเผยข้อมูลสำคัญเกี่ยวกับฐานภาษีเงินได้บุคคลธรรมดาของไทย พบว่าจากผู้ยื่นแบบแสดงรายการภาษี ภ.ง.ด.90/91 ทั้งหมด 12.57 ล้านคน มีเพียง 5.14 ล้านคนเท่านั้นที่มีภาระต้องชำระภาษีจริง คิดเป็นสัดส่วนเพียง 40.9% ",
       "path": "20_Posts/rd-taxbase-5m-filers-20260801",
       "degree": 7
+    },
+    {
+      "id": "20_Posts/REIC-aggregator-2026-12-08-resale-listings-up-7-1pct-q3-transfers-down",
+      "title": "REIC เผยบ้านมือสองประกาศขายไตรมาส 3 เพิ่ม 7.1% แต่การโอนกรรมสิทธิ์ลด 9.3% ตะวันออกพุ่ง 35% ทาวน์เฮาส์แซงคอนโดเป็นอันดับสอง",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-08",
+      "case_id": "REIC-aggregator-2026-12-08-resale-listings-up-7-1pct-q3-transfers-down",
+      "crime_type": "เศรษฐกิจและอสังหาริมทรัพย์",
+      "bureau": "ธนาคารอาคารสงเคราะห์ (ศูนย์ข้อมูลอสังหาริมทรัพย์ REIC)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "REIC",
+        "ธอส.",
+        "บ้านมือสอง",
+        "โอนกรรมสิทธิ์",
+        "กรมที่ดิน",
+        "EEC"
+      ],
+      "excerpt": "ศูนย์ข้อมูลอสังหาริมทรัพย์ (REIC) ของธนาคารอาคารสงเคราะห์ เปิดเผยเมื่อวันที่ 8 ธันวาคม 2569 ถึงสถานการณ์ตลาดบ้านมือสองในไตรมาส 3 ปี 2569 โดยข้อมูลประกาศขายรวบรวมจากเว็บไซต์อสังหาริมทรัพย์ สถาบันการเงิน บริษัทบริหารสินทรั",
+      "path": "20_Posts/REIC-aggregator-2026-12-08-resale-listings-up-7-1pct-q3-transfers-down",
+      "degree": 12
     },
     {
       "id": "20_Posts/reic-homes-2026-06-18-n5o6p7q8",
@@ -47254,6 +47349,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/ก่อสร้างและปรับปรุงบ้าน",
+      "title": "ก่อสร้างและปรับปรุงบ้าน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ก่อสร้างและปรับปรุงบ้าน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ก่อสร้างและรับเหมา",
       "title": "ก่อสร้างและรับเหมา",
       "kind": "entity",
@@ -47625,7 +47737,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การท่องเที่ยว",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/การท่องเที่ยวเชิงนิเวศ",
@@ -48237,7 +48349,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตรและอาหารแปรรูป",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/เกษตรสมัยใหม่",
@@ -48289,6 +48401,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
       "degree": 5
+    },
+    {
+      "id": "30_Entities/Sectors/ขนส่งสาธารณะ",
+      "title": "ขนส่งสาธารณะ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ขนส่งสาธารณะ",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/ข้อมูลเกษตร",
@@ -48373,7 +48502,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ข้อมูลและวิเคราะห์",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/ข้อมูลสุขภาพ",
@@ -48815,7 +48944,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ค้าปลีก",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Sectors/ค้าปลีกบริการ",
@@ -51487,6 +51616,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/ภาษี-section-301",
+      "title": "ภาษี Section 301",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ภาษี-section-301",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ภาษีขั้นต่ำโลก",
       "title": "ภาษีขั้นต่ำโลก",
       "kind": "entity",
@@ -52014,6 +52160,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Sectors/ยางและผลิตภัณฑ์",
+      "title": "ยางและผลิตภัณฑ์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ยางและผลิตภัณฑ์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ยานยนต์",
       "title": "ยานยนต์",
       "kind": "entity",
@@ -52079,6 +52242,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เยียวยาเกษตรกร",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/รถไฟฟ้า",
+      "title": "รถไฟฟ้า",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/รถไฟฟ้า",
       "degree": 1
     },
     {
@@ -52640,7 +52820,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โลจิสติกส์",
-      "degree": 23
+      "degree": 24
     },
     {
       "id": "30_Entities/Sectors/โลจิสติกส์ชายแดน",
@@ -53082,7 +53262,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ส่งออก",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Sectors/ส่งออกไลฟ์สไตล์",
@@ -53116,7 +53296,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สถาบันการเงิน",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/สถาบันการเงินเฉพาะกิจ",
@@ -54034,7 +54214,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อสังหาริมทรัพย์",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Sectors/อสังหาริมทรัพย์สำนักงาน",
@@ -54170,7 +54350,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อิเล็กทรอนิกส์",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Sectors/อีคอมเมิร์ซ",
@@ -54188,6 +54368,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/อีคอมเมิร์ซ",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Sectors/อีเวนต์และการจัดการฝูงชน",
+      "title": "อีเวนต์และการจัดการฝูงชน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/อีเวนต์และการจัดการฝูงชน",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/อุตสาหกรรม",
@@ -54680,7 +54877,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/16-ธ.ค.",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/16-ธันวาคม-2569",
@@ -57264,7 +57461,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/art",
-      "degree": 22
+      "degree": 23
     },
     {
       "id": "30_Entities/Tags/art-ไทย-สหรัฐ",
@@ -63163,7 +63360,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/eec",
-      "degree": 29
+      "degree": 30
     },
     {
       "id": "30_Entities/Tags/eec-policy-committee",
@@ -74145,7 +74342,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/reic",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/reinvent-thailand",
@@ -78942,6 +79139,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ukrainian-fashion-days",
+      "title": "Ukrainian Fashion Days",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ukrainian-fashion-days",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/un",
       "title": "UN",
       "kind": "entity",
@@ -80945,7 +81159,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กทม.",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "30_Entities/Tags/กนง.",
@@ -81829,7 +82043,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมเจรจาการค้าฯ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/กรมเจ้าท่า",
@@ -81982,7 +82196,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมที่ดิน",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/กรมธนารักษ์",
@@ -87289,6 +87503,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ข้อตกลงการค้าตอบแทน",
+      "title": "ข้อตกลงการค้าตอบแทน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ข้อตกลงการค้าตอบแทน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ข้อพิพาทเขตทะเล",
       "title": "ข้อพิพาทเขตทะเล",
       "kind": "entity",
@@ -90380,7 +90611,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ความสัมพันธ์ทวิภาคี",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ความสัมพันธ์ไทย-กัมพูชา",
@@ -93933,7 +94164,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ชัชชาติ-สิทธิพันธุ์",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ชัยชนะ-เดชเดโช",
@@ -99849,7 +100080,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ธอส.",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ธุรกิจการแลกเปลี่ยนเงิน",
@@ -102722,7 +102953,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/บ้านมือสอง",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/บ้านรักไทย",
@@ -107822,7 +108053,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/พระราชพิธีพระบรมศพ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/พระราชินี",
@@ -109998,6 +110229,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ภาษี-e20-b20",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ภาษี-section-301",
+      "title": "ภาษี Section 301",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ภาษี-section-301",
       "degree": 1
     },
     {
@@ -112347,6 +112595,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ไม้จันทน์",
+      "title": "ไม้จันทน์",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ไม้จันทน์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ไม่มีหลักประกัน",
       "title": "ไม่มีหลักประกัน",
       "kind": "entity",
@@ -112993,6 +113258,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ยูเครน",
+      "title": "ยูเครน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ยูเครน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ยูเนสโก",
       "title": "ยูเนสโก",
       "kind": "entity",
@@ -113350,6 +113632,23 @@
       "degree": 7
     },
     {
+      "id": "30_Entities/Tags/รถไฟฟ้าฟรี",
+      "title": "รถไฟฟ้าฟรี",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/รถไฟฟ้าฟรี",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/รถไฟฟ้ารางล้อยาง",
       "title": "รถไฟฟ้ารางล้อยาง",
       "kind": "entity",
@@ -113619,7 +113918,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รฟม.",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/รมช.ดีอี",
@@ -119620,7 +119919,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ส่งออก",
-      "degree": 38
+      "degree": 39
     },
     {
       "id": "30_Entities/Tags/ส่งออกข้าว",
@@ -120385,7 +120684,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สนามหลวง",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/สบน.",
@@ -122051,7 +122350,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สหรัฐฯ",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/สหราชอาณาจักร",
@@ -128667,6 +128966,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/โอนกรรมสิทธิ์",
+      "title": "โอนกรรมสิทธิ์",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/โอนกรรมสิทธิ์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ไอกรน",
       "title": "ไอกรน",
       "kind": "entity",
@@ -132200,6 +132516,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การต่างประเทศและแรงงานไทยในต่างประเทศ",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/การต่างประเทศและวัฒนธรรม",
+      "title": "การต่างประเทศและวัฒนธรรม",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/การต่างประเทศและวัฒนธรรม",
       "degree": 1
     },
     {
@@ -136161,7 +136494,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/คมนาคมและขนส่ง",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Topics/คมนาคมและโครงสร้างพื้นฐาน",
@@ -146667,7 +147000,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการค้าระหว่างประเทศ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการเงิน",
@@ -146786,6 +147119,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและนโยบายรัฐบาล",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/เศรษฐกิจและอสังหาริมทรัพย์",
+      "title": "เศรษฐกิจและอสังหาริมทรัพย์",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/เศรษฐกิจและอสังหาริมทรัพย์",
       "degree": 1
     },
     {
@@ -151328,6 +151678,23 @@
       "degree": 5
     },
     {
+      "id": "30_Entities/Units/กรมเจรจาการค้าระหว่างประเทศ-(dtn)",
+      "title": "กรมเจรจาการค้าระหว่างประเทศ (DTN)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/กรมเจรจาการค้าระหว่างประเทศ-(dtn)",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Units/กรมเจ้าท่า",
       "title": "กรมเจ้าท่า",
       "kind": "entity",
@@ -153861,6 +154228,23 @@
       "degree": 6
     },
     {
+      "id": "30_Entities/Units/กรุงเทพมหานคร-(bma)",
+      "title": "กรุงเทพมหานคร (BMA)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/กรุงเทพมหานคร-(bma)",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Units/กรุงเทพมหานคร-(กทม.)",
       "title": "กรุงเทพมหานคร (กทม.)",
       "kind": "entity",
@@ -154657,7 +155041,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย-(รฟม.)",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Units/การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย-(รฟม.)-กรุงเทพมหานคร",
@@ -155779,6 +156163,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/ธนาคารอาคารสงเคราะห์-(ธอส.)",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Units/ธนาคารอาคารสงเคราะห์-(ศูนย์ข้อมูลอสังหาริมทรัพย์-reic)",
+      "title": "ธนาคารอาคารสงเคราะห์ (ศูนย์ข้อมูลอสังหาริมทรัพย์ REIC)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/ธนาคารอาคารสงเคราะห์-(ศูนย์ข้อมูลอสังหาริมทรัพย์-reic)",
       "degree": 1
     },
     {
@@ -234359,6 +234760,236 @@
       "source": "20_Posts/MDES-aggregator-2026-12-07-thai-passport-ad-screens-tender-challenge",
       "target": "30_Entities/Sectors/สื่อ",
       "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MRTA-aggregator-2026-12-08-mrt-free-rides-dec16-royal-cremation",
+      "target": "30_Entities/Units/การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย-(รฟม.)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MRTA-aggregator-2026-12-08-mrt-free-rides-dec16-royal-cremation",
+      "target": "30_Entities/Topics/คมนาคมและขนส่ง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MRTA-aggregator-2026-12-08-mrt-free-rides-dec16-royal-cremation",
+      "target": "30_Entities/Tags/รฟม.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MRTA-aggregator-2026-12-08-mrt-free-rides-dec16-royal-cremation",
+      "target": "30_Entities/Tags/รถไฟฟ้าฟรี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MRTA-aggregator-2026-12-08-mrt-free-rides-dec16-royal-cremation",
+      "target": "30_Entities/Tags/16-ธ.ค.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MRTA-aggregator-2026-12-08-mrt-free-rides-dec16-royal-cremation",
+      "target": "30_Entities/Tags/พระราชพิธีพระบรมศพ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MRTA-aggregator-2026-12-08-mrt-free-rides-dec16-royal-cremation",
+      "target": "30_Entities/Tags/สนามหลวง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MRTA-aggregator-2026-12-08-mrt-free-rides-dec16-royal-cremation",
+      "target": "30_Entities/Tags/ไม้จันทน์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MRTA-aggregator-2026-12-08-mrt-free-rides-dec16-royal-cremation",
+      "target": "30_Entities/Sectors/ขนส่งสาธารณะ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MRTA-aggregator-2026-12-08-mrt-free-rides-dec16-royal-cremation",
+      "target": "30_Entities/Sectors/รถไฟฟ้า",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MRTA-aggregator-2026-12-08-mrt-free-rides-dec16-royal-cremation",
+      "target": "30_Entities/Sectors/อีเวนต์และการจัดการฝูงชน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MRTA-aggregator-2026-12-08-mrt-free-rides-dec16-royal-cremation",
+      "target": "30_Entities/Sectors/การท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MRTA-aggregator-2026-12-08-mrt-free-rides-dec16-royal-cremation",
+      "target": "30_Entities/Sectors/ค้าปลีก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DTN-aggregator-2026-12-08-us-art-signing-march-april-2027",
+      "target": "30_Entities/Units/กรมเจรจาการค้าระหว่างประเทศ-(dtn)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/DTN-aggregator-2026-12-08-us-art-signing-march-april-2027",
+      "target": "30_Entities/Topics/เศรษฐกิจและการค้าระหว่างประเทศ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/DTN-aggregator-2026-12-08-us-art-signing-march-april-2027",
+      "target": "30_Entities/Tags/ข้อตกลงการค้าตอบแทน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DTN-aggregator-2026-12-08-us-art-signing-march-april-2027",
+      "target": "30_Entities/Tags/art",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DTN-aggregator-2026-12-08-us-art-signing-march-april-2027",
+      "target": "30_Entities/Tags/สหรัฐฯ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DTN-aggregator-2026-12-08-us-art-signing-march-april-2027",
+      "target": "30_Entities/Tags/ภาษี-section-301",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DTN-aggregator-2026-12-08-us-art-signing-march-april-2027",
+      "target": "30_Entities/Tags/กรมเจรจาการค้าฯ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DTN-aggregator-2026-12-08-us-art-signing-march-april-2027",
+      "target": "30_Entities/Tags/ส่งออก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DTN-aggregator-2026-12-08-us-art-signing-march-april-2027",
+      "target": "30_Entities/Sectors/ส่งออก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DTN-aggregator-2026-12-08-us-art-signing-march-april-2027",
+      "target": "30_Entities/Sectors/เกษตรและอาหารแปรรูป",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DTN-aggregator-2026-12-08-us-art-signing-march-april-2027",
+      "target": "30_Entities/Sectors/อิเล็กทรอนิกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DTN-aggregator-2026-12-08-us-art-signing-march-april-2027",
+      "target": "30_Entities/Sectors/ยางและผลิตภัณฑ์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DTN-aggregator-2026-12-08-us-art-signing-march-april-2027",
+      "target": "30_Entities/Sectors/โลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DTN-aggregator-2026-12-08-us-art-signing-march-april-2027",
+      "target": "30_Entities/Sectors/ภาษี-section-301",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/REIC-aggregator-2026-12-08-resale-listings-up-7-1pct-q3-transfers-down",
+      "target": "30_Entities/Units/ธนาคารอาคารสงเคราะห์-(ศูนย์ข้อมูลอสังหาริมทรัพย์-reic)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/REIC-aggregator-2026-12-08-resale-listings-up-7-1pct-q3-transfers-down",
+      "target": "30_Entities/Topics/เศรษฐกิจและอสังหาริมทรัพย์",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/REIC-aggregator-2026-12-08-resale-listings-up-7-1pct-q3-transfers-down",
+      "target": "30_Entities/Tags/reic",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/REIC-aggregator-2026-12-08-resale-listings-up-7-1pct-q3-transfers-down",
+      "target": "30_Entities/Tags/ธอส.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/REIC-aggregator-2026-12-08-resale-listings-up-7-1pct-q3-transfers-down",
+      "target": "30_Entities/Tags/บ้านมือสอง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/REIC-aggregator-2026-12-08-resale-listings-up-7-1pct-q3-transfers-down",
+      "target": "30_Entities/Tags/โอนกรรมสิทธิ์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/REIC-aggregator-2026-12-08-resale-listings-up-7-1pct-q3-transfers-down",
+      "target": "30_Entities/Tags/กรมที่ดิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/REIC-aggregator-2026-12-08-resale-listings-up-7-1pct-q3-transfers-down",
+      "target": "30_Entities/Tags/eec",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/REIC-aggregator-2026-12-08-resale-listings-up-7-1pct-q3-transfers-down",
+      "target": "30_Entities/Sectors/อสังหาริมทรัพย์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/REIC-aggregator-2026-12-08-resale-listings-up-7-1pct-q3-transfers-down",
+      "target": "30_Entities/Sectors/สถาบันการเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/REIC-aggregator-2026-12-08-resale-listings-up-7-1pct-q3-transfers-down",
+      "target": "30_Entities/Sectors/ก่อสร้างและปรับปรุงบ้าน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/REIC-aggregator-2026-12-08-resale-listings-up-7-1pct-q3-transfers-down",
+      "target": "30_Entities/Sectors/ข้อมูลและวิเคราะห์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-08-ukrainian-fashion-days-bangkok",
+      "target": "30_Entities/Units/กรุงเทพมหานคร-(bma)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-08-ukrainian-fashion-days-bangkok",
+      "target": "30_Entities/Topics/การต่างประเทศและวัฒนธรรม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-08-ukrainian-fashion-days-bangkok",
+      "target": "30_Entities/Tags/กทม.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-08-ukrainian-fashion-days-bangkok",
+      "target": "30_Entities/Tags/ยูเครน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-08-ukrainian-fashion-days-bangkok",
+      "target": "30_Entities/Tags/ukrainian-fashion-days",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-08-ukrainian-fashion-days-bangkok",
+      "target": "30_Entities/Tags/ชัชชาติ-สิทธิพันธุ์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-08-ukrainian-fashion-days-bangkok",
+      "target": "30_Entities/Tags/ความสัมพันธ์ทวิภาคี",
+      "label": "แท็ก"
     }
   ]
 }
