@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-08T13:00:07.678Z",
+  "generated_at": "2026-12-09T11:00:07.484Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 8743,
-    "edges": 14993,
+    "nodes": 8761,
+    "edges": 15057,
     "unresolved": 0,
     "by_kind": {
-      "case": 1987,
-      "entity": 6756
+      "case": 1992,
+      "entity": 6769
     },
     "by_entity_group": {
-      "ภาคส่วน": 562,
-      "แท็ก": 4381,
+      "ภาคส่วน": 566,
+      "แท็ก": 4389,
       "หมวด": 1192,
-      "หน่วย": 621
+      "หน่วย": 622
     },
     "by_label": {
-      "เผยแพร่โดย": 1960,
-      "อยู่ในหมวด": 1974,
-      "แท็ก": 9533,
-      "เกี่ยวข้องกับภาคส่วน": 1526
+      "เผยแพร่โดย": 1965,
+      "อยู่ในหมวด": 1979,
+      "แท็ก": 9567,
+      "เกี่ยวข้องกับภาคส่วน": 1546
     }
   },
   "unresolved_samples": [],
@@ -9495,6 +9495,31 @@
       "degree": 11
     },
     {
+      "id": "20_Posts/DFT-aggregator-2026-12-09-fta-exports-70-5bn-9m",
+      "title": "กรมการค้าต่างประเทศเผยส่งออกใช้สิทธิ FTA 9 เดือนแรกปี 2569 มูลค่า 70,510 ล้านดอลลาร์สหรัฐ เพิ่มขึ้นร้อยละ 3.79",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-09",
+      "case_id": "DFT-aggregator-2026-12-09-fta-exports-70-5bn-9m",
+      "crime_type": "เศรษฐกิจและการค้าระหว่างประเทศ",
+      "bureau": "กรมการค้าต่างประเทศ (DFT)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กรมการค้าต่างประเทศ",
+        "FTA",
+        "ATIGA",
+        "ACFTA",
+        "ทุเรียน",
+        "EFTA",
+        "ภูฏาน"
+      ],
+      "excerpt": "อรอาดา เฟื่องทอง อธิบดีกรมการค้าต่างประเทศ กระทรวงพาณิชย์ เปิดเผยตัวเลขล่าสุดของการส่งออกที่ใช้สิทธิประโยชน์ทางภาษีภายใต้ความตกลงการค้าเสรี หรือ FTA ในช่วง 9 เดือนแรกของปี 2569 คือตั้งแต่เดือนมกราคมถึงเดือนกันยายน โดยมีม",
+      "path": "20_Posts/DFT-aggregator-2026-12-09-fta-exports-70-5bn-9m",
+      "degree": 14
+    },
+    {
       "id": "20_Posts/DFT-prachachat.net-2026-09-04-thailand-us-art-trade-deal-ustr",
       "title": "ศุภจี ถก USTR เร่งปิดดีลการค้า สหรัฐให้ความมั่นใจไทย จะได้อัตราภาษีเป็นธรรม",
       "kind": "case",
@@ -15686,6 +15711,31 @@
       "excerpt": "ผู้อำนวยการ สศค. ระบุในการชี้แจงวันที่ 30 พฤศจิกายน 2569 ว่าเป้าหมายของบัตรสวัสดิการแห่งรัฐไม่ใช่ประคองประชาชนด้วยเงินช่วยเหลือไปเรื่อย ๆ แต่ต้องช่วยกลุ่มรายได้ต่ำกว่า 100,000 บาทต่อปี หรือกลุ่มสีแดง ให้ขยับสู่กลุ่มสีเหล",
       "path": "20_Posts/FPO-aggregator-2026-11-30-welfare-card-two-missions",
       "degree": 9
+    },
+    {
+      "id": "20_Posts/FPO-aggregator-2026-12-09-financial-access-master-plan-review",
+      "title": "กระทรวงการคลังทบทวนแผนแม่บทการเข้าถึงบริการทางการเงิน แก้หนี้นอกระบบ ขยายสินเชื่อ SME และเสนอเพิกถอนใบอนุญาตพิโกไฟแนนซ์ที่ฝ่าฝืน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-09",
+      "case_id": "FPO-aggregator-2026-12-09-financial-access-master-plan-review",
+      "crime_type": "เศรษฐกิจและการเงิน",
+      "bureau": "สำนักงานเศรษฐกิจการคลัง (สศค.)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กระทรวงการคลัง",
+        "หนี้นอกระบบ",
+        "Virtual Bank",
+        "พิโกไฟแนนซ์",
+        "กองทุนหมู่บ้าน",
+        "Data Lake",
+        "SME"
+      ],
+      "excerpt": "กระทรวงการคลังกำลังเตรียมทบทวนแผนแม่บทการเข้าถึงบริการทางการเงินระยะ 5-10 ปี โดยมีเป้าหมายลดปัญหาหนี้นอกระบบ และขยายการให้สินเชื่อแก่ครัวเรือนรายได้น้อยและผู้ประกอบการขนาดกลางและขนาดย่อมหรือ SME โดยเฉพาะกลุ่มที่ไม่มีหลัก",
+      "path": "20_Posts/FPO-aggregator-2026-12-09-financial-access-master-plan-review",
+      "degree": 14
     },
     {
       "id": "20_Posts/fti-car-output-cut-20260801",
@@ -31200,6 +31250,32 @@
       "degree": 12
     },
     {
+      "id": "20_Posts/NCSA-aggregator-2026-12-09-cyber-risks-2027-ai-geopolitics",
+      "title": "สกมช. บันทึกเหตุไซเบอร์ 3,520 ครั้งใน 10 เดือนแรกปี 2569 เพิ่มร้อยละ 4.02 AI และภูมิรัฐศาสตร์ดันความเสี่ยงปี 2570",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-09",
+      "case_id": "NCSA-aggregator-2026-12-09-cyber-risks-2027-ai-geopolitics",
+      "crime_type": "ดิจิทัลและความมั่นคงไซเบอร์",
+      "bureau": "สำนักงานคณะกรรมการการรักษาความมั่นคงปลอดภัยไซเบอร์แห่งชาติ (สกมช.)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "สกมช.",
+        "NCSA",
+        "ความมั่นคงไซเบอร์",
+        "AI",
+        "PDPC",
+        "BDMS",
+        "Telecom CERT",
+        "MFA"
+      ],
+      "excerpt": "สำนักงานคณะกรรมการการรักษาความมั่นคงปลอดภัยไซเบอร์แห่งชาติ หรือ สกมช. บันทึกเหตุการณ์ภัยคุกคามทางไซเบอร์ในช่วง 10 เดือนแรกของปี 2569 รวม 3,520 ครั้ง เพิ่มขึ้นร้อยละ 4.02 เมื่อเทียบกับปีก่อน โดยเหตุที่เกี่ยวกับมัลแวร์เพิ่",
+      "path": "20_Posts/NCSA-aggregator-2026-12-09-cyber-risks-2027-ai-geopolitics",
+      "degree": 15
+    },
+    {
       "id": "20_Posts/NECTEC-nectec.or.th-2026-08-10-abdul-uni-ai-education-platform",
       "title": "อว. จับมือ เนคเทค สวทช. คิกออฟ ABDUL Uni แพลตฟอร์ม AI ผู้ช่วยครู-ผู้เรียน นำร่อง 20 มหาวิทยาลัย",
       "kind": "case",
@@ -35928,6 +36004,30 @@
       "degree": 9
     },
     {
+      "id": "20_Posts/SPOKESPERSON-aggregator-2026-12-09-russia-invites-anutin-brics-maritime",
+      "title": "รัสเซียเชิญนายกฯ อนุทินร่วมประชุมขนส่งทางทะเล BRICS ปี 2570 ไทยหารือขยายความร่วมมือการค้าและความมั่นคงทางทะเล",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-09",
+      "case_id": "SPOKESPERSON-aggregator-2026-12-09-russia-invites-anutin-brics-maritime",
+      "crime_type": "การต่างประเทศและความมั่นคง",
+      "bureau": "สำนักโฆษกรัฐบาล",
+      "area": "",
+      "status": "",
+      "tags": [
+        "รัสเซีย",
+        "BRICS",
+        "อนุทิน ชาญวีรกูล",
+        "นิโคไล ปาตรูเชฟ",
+        "ความร่วมมือทางทะเล",
+        "สำนักโฆษก"
+      ],
+      "excerpt": "นายนิโคไล ปาตรูเชฟ ผู้ช่วยประธานาธิบดีรัสเซียและประธานคณะกรรมการกิจการทางทะเลของรัสเซีย เข้าพบและหารือกับนายกรัฐมนตรีอนุทิน ชาญวีรกูล ที่กรุงเทพมหานครเมื่อวันที่ 9 ธันวาคม 2569 โดยนายเอกพจน์ เพียรพิเศษ โฆษกรัฐบาล เป็นผู้",
+      "path": "20_Posts/SPOKESPERSON-aggregator-2026-12-09-russia-invites-anutin-brics-maritime",
+      "degree": 13
+    },
+    {
       "id": "20_Posts/SRT-aggregator-2026-11-16-srt-floating-train-pasak-jolasid-dam-350-baht-nov-jan2027",
       "title": "รฟท. เปิดเที่ยวรถไฟลอยน้ำเขื่อนป่าสักชลสิทธิ์ เริ่ม 350 บาท ถึง 31 ม.ค. 2570 จองผ่าน D-Ticket",
       "kind": "case",
@@ -38199,6 +38299,30 @@
       "excerpt": "กรมอุตุนิยมวิทยาพยากรณ์อากาศรายภาคช่วงวันที่ 2-7 ธันวาคม 2569 โดยภาคใต้ยังมีฝนตกหนักบางพื้นที่ โดยเฉพาะวันที่ 3-4 ธันวาคม ให้ระวังน้ำท่วมฉับพลันและน้ำป่าไหลหลากในพื้นที่ลาดเชิงเขา ใกล้ทางน้ำ และที่ลุ่ม ภาคใต้ฝั่งตะวันออก",
       "path": "20_Posts/TMD-aggregator-2026-12-02-tmd-forecast-dec2-7-south-heavy-rain-north-cold",
       "degree": 11
+    },
+    {
+      "id": "20_Posts/TMD-aggregator-2026-12-09-weather-notice-4-23-provinces",
+      "title": "กรมอุตุนิยมวิทยาประกาศฉบับที่ 4 เตือน 23 จังหวัดรวมกรุงเทพฯ อากาศแปรปรวน ฝนฟ้าคะนอง ลมกระโชกแรง 9-11 ธ.ค. ภาคใต้ฝนเพิ่ม 12-15 ธ.ค.",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-09",
+      "case_id": "TMD-aggregator-2026-12-09-weather-notice-4-23-provinces",
+      "crime_type": "สิ่งแวดล้อมและภัยพิบัติ",
+      "bureau": "กรมอุตุนิยมวิทยา (TMD)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กรมอุตุนิยมวิทยา",
+        "อากาศแปรปรวน",
+        "ฝนฟ้าคะนอง",
+        "23 จังหวัด",
+        "น้ำท่วมฉับพลัน",
+        "ภาคใต้"
+      ],
+      "excerpt": "กรมอุตุนิยมวิทยาออกประกาศฉบับที่ 4 เตือนสภาพอากาศแปรปรวนในพื้นที่ประเทศไทยตอนบน โดยมีผลระหว่างวันที่ 9 ถึง 11 ธันวาคม 2569 สาเหตุเกิดจากมวลอากาศเย็นกำลังแรงปานกลางจากประเทศจีนแผ่ลงมาปกคลุมภาคตะวันออกเฉียงเหนือและทะเลจีนใ",
+      "path": "20_Posts/TMD-aggregator-2026-12-09-weather-notice-4-23-provinces",
+      "degree": 8
     },
     {
       "id": "20_Posts/tmd-bavi-typhoon-20260705-001",
@@ -45629,7 +45753,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/fintech",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/foreign-business",
@@ -46309,7 +46433,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/sme",
-      "degree": 33
+      "degree": 34
     },
     {
       "id": "30_Entities/Sectors/sme_support",
@@ -47584,7 +47708,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การค้าระหว่างประเทศ",
-      "degree": 20
+      "degree": 21
     },
     {
       "id": "30_Entities/Sectors/การเงิน",
@@ -47655,6 +47779,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/การเงินและธนาคาร",
+      "title": "การเงินและธนาคาร",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/การเงินและธนาคาร",
+      "degree": 2
+    },
+    {
       "id": "30_Entities/Sectors/การเงินและสถาบันการเงิน",
       "title": "การเงินและสถาบันการเงิน",
       "kind": "entity",
@@ -47720,7 +47861,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การต่างประเทศ",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Sectors/การท่องเที่ยว",
@@ -48349,7 +48490,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตรและอาหารแปรรูป",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/เกษตรสมัยใหม่",
@@ -48383,6 +48524,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตรอัจฉริยะ",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ขนส่งทางทะเล",
+      "title": "ขนส่งทางทะเล",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ขนส่งทางทะเล",
       "degree": 1
     },
     {
@@ -48876,7 +49034,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ความมั่นคงปลอดภัยไซเบอร์",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/ความมั่นคงพลังงาน",
@@ -49080,6 +49238,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เครื่องใช้ไฟฟ้าและอิเล็กทรอนิกส์",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/เครื่องประดับ",
+      "title": "เครื่องประดับ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/เครื่องประดับ",
       "degree": 1
     },
     {
@@ -50032,7 +50207,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ท่าเรือ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/ที่ดิน",
@@ -50270,7 +50445,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โทรคมนาคม",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Sectors/ธรรมาภิบาล",
@@ -51548,6 +51723,23 @@
       "degree": 15
     },
     {
+      "id": "30_Entities/Sectors/ภาครัฐดิจิทัล",
+      "title": "ภาครัฐดิจิทัล",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ภาครัฐดิจิทัล",
+      "degree": 2
+    },
+    {
       "id": "30_Entities/Sectors/ภาครัฐท้องถิ่น",
       "title": "ภาครัฐท้องถิ่น",
       "kind": "entity",
@@ -52191,7 +52383,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ยานยนต์",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Sectors/ยานยนต์ไฟฟ้าและชิ้นส่วน",
@@ -52820,7 +53012,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โลจิสติกส์",
-      "degree": 24
+      "degree": 26
     },
     {
       "id": "30_Entities/Sectors/โลจิสติกส์ชายแดน",
@@ -53262,7 +53454,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ส่งออก",
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "30_Entities/Sectors/ส่งออกไลฟ์สไตล์",
@@ -53534,7 +53726,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สาธารณสุข",
-      "degree": 15
+      "degree": 16
     },
     {
       "id": "30_Entities/Sectors/สาธารณสุขดิจิทัล",
@@ -53840,7 +54032,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สินเชื่อรายย่อย",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/สินทรัพย์ดิจิทัล",
@@ -55064,7 +55256,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/23-จังหวัด",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/23-ตุลาคม",
@@ -55795,7 +55987,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/acfta",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/acfta-3.0",
@@ -56084,7 +56276,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ai",
-      "degree": 96
+      "degree": 97
     },
     {
       "id": "30_Entities/Tags/ai-2026",
@@ -57699,7 +57891,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/atiga",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/atm",
@@ -58346,6 +58538,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/bdi",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/bdms",
+      "title": "BDMS",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/bdms",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/belgium",
@@ -59110,6 +59319,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/brent",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/brics",
+      "title": "BRICS",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/brics",
       "degree": 1
     },
     {
@@ -61252,7 +61478,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/data-lake",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/data-protection",
@@ -63411,7 +63637,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/efta",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/efta-fta",
@@ -65281,7 +65507,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/fta",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "30_Entities/Tags/fta-ไทย-eu",
@@ -70483,7 +70709,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/mfa",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/mhesi",
@@ -71486,7 +71712,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ncsa",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/nectec",
@@ -72779,6 +73005,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/pdpa",
       "degree": 5
+    },
+    {
+      "id": "30_Entities/Tags/pdpc",
+      "title": "PDPC",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/pdpc",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/pea",
@@ -75736,7 +75979,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/sme",
-      "degree": 30
+      "degree": 31
     },
     {
       "id": "30_Entities/Tags/sme_support",
@@ -77165,6 +77408,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/telecom",
       "degree": 3
+    },
+    {
+      "id": "30_Entities/Tags/telecom-cert",
+      "title": "Telecom CERT",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/telecom-cert",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/telemedicine",
@@ -79714,7 +79974,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/virtual-bank",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/visa",
@@ -81788,7 +82048,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมการค้าต่างประเทศ",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Tags/กรมการค้าต่างประเทศ-(พาณิชย์)",
@@ -82842,7 +83102,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมอุตุนิยมวิทยา",
-      "degree": 42
+      "degree": 43
     },
     {
       "id": "30_Entities/Tags/กรมอุตุฯ",
@@ -83165,7 +83425,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงการคลัง",
-      "degree": 44
+      "degree": 45
     },
     {
       "id": "30_Entities/Tags/กระทรวงการคลัง-(สำนักงานเศรษฐกิจการคลัง)",
@@ -84457,7 +84717,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กองทุนหมู่บ้าน",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/กองทุนหลักประกันสุขภาพ",
@@ -90254,7 +90514,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ความมั่นคงไซเบอร์",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/ความมั่นคงดิจิทัล",
@@ -90458,6 +90718,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ความร่วมมือทางการเงินระหว่างประเทศ",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ความร่วมมือทางทะเล",
+      "title": "ความร่วมมือทางทะเล",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ความร่วมมือทางทะเล",
       "degree": 1
     },
     {
@@ -98924,7 +99201,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ทุเรียน",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/ทุเรียนแช่แข็ง",
@@ -101457,7 +101734,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/น้ำท่วมฉับพลัน",
-      "degree": 29
+      "degree": 30
     },
     {
       "id": "30_Entities/Tags/น้ำท่วมซ้ำซาก",
@@ -101883,6 +102160,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/นิคมอุตสาหกรรม",
       "degree": 6
+    },
+    {
+      "id": "30_Entities/Tags/นิโคไล-ปาตรูเชฟ",
+      "title": "นิโคไล ปาตรูเชฟ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/นิโคไล-ปาตรูเชฟ",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/นิด้าโพล",
@@ -106846,7 +107140,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ฝนฟ้าคะนอง",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ฝนภาคใต้",
@@ -108716,7 +109010,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/พิโกไฟแนนซ์",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/พิธีกรรม",
@@ -110008,7 +110302,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ภาคใต้",
-      "degree": 35
+      "degree": 36
     },
     {
       "id": "30_Entities/Tags/ภาครัฐ",
@@ -110637,7 +110931,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ภูฏาน",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ภูมิใจไทย",
@@ -114717,7 +115011,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รัสเซีย",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ราคา",
@@ -119681,7 +119975,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สกมช.",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/สกสว",
@@ -123489,7 +123783,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สำนักโฆษก",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/สำนักโฆษกประจำสำนักนายกรัฐมนตรี",
@@ -125294,6 +125588,23 @@
       "degree": 6
     },
     {
+      "id": "30_Entities/Tags/หนี้นอกระบบ",
+      "title": "หนี้นอกระบบ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/หนี้นอกระบบ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/หนี้สาธารณะ",
       "title": "หนี้สาธารณะ",
       "kind": "entity",
@@ -126328,7 +126639,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อนุทิน-ชาญวีรกูล",
-      "degree": 21
+      "degree": 22
     },
     {
       "id": "30_Entities/Tags/อนุภูมิภาคแม่โขง",
@@ -127212,6 +127523,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อากรขาเข้า",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/อากาศแปรปรวน",
+      "title": "อากาศแปรปรวน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/อากาศแปรปรวน",
       "degree": 1
     },
     {
@@ -132448,7 +132776,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การต่างประเทศและความมั่นคง",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Topics/การต่างประเทศและความมั่นคงชายแดน",
@@ -139265,7 +139593,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/ดิจิทัลและความมั่นคงไซเบอร์",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Topics/ดิจิทัลและความมั่นคงปลอดภัยไซเบอร์",
@@ -147000,7 +147328,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการค้าระหว่างประเทศ",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการเงิน",
@@ -147017,7 +147345,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการเงิน",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการเงินการคลัง",
@@ -148615,7 +148943,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/สิ่งแวดล้อมและภัยพิบัติ",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Topics/สิ่งแวดล้อมและมลพิษ",
@@ -151267,7 +151595,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมการค้าต่างประเทศ-(dft)",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Units/กรมการค้าต่างประเทศ-(คต.)",
@@ -152695,7 +153023,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมอุตุนิยมวิทยา-(tmd)",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Units/กรมอุตุนิยมวิทยา-(ผ่าน-the-nation)",
@@ -157897,7 +158225,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สำนักโฆษกรัฐบาล",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Units/สำนักโฆษกสำนักนายกรัฐมนตรี",
@@ -158237,6 +158565,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สำนักงานคณะกรรมการการแข่งขันทางการค้า",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Units/สำนักงานคณะกรรมการการรักษาความมั่นคงปลอดภัยไซเบอร์แห่งชาติ-(สกมช.)",
+      "title": "สำนักงานคณะกรรมการการรักษาความมั่นคงปลอดภัยไซเบอร์แห่งชาติ (สกมช.)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/สำนักงานคณะกรรมการการรักษาความมั่นคงปลอดภัยไซเบอร์แห่งชาติ-(สกมช.)",
       "degree": 1
     },
     {
@@ -159325,7 +159670,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สำนักงานเศรษฐกิจการคลัง-(สศค.)",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Units/สำนักงานเศรษฐกิจการคลัง-(สศค.)-กระทรวงการคลัง",
@@ -234990,6 +235335,326 @@
       "source": "20_Posts/BMA-aggregator-2026-12-08-ukrainian-fashion-days-bangkok",
       "target": "30_Entities/Tags/ความสัมพันธ์ทวิภาคี",
       "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DFT-aggregator-2026-12-09-fta-exports-70-5bn-9m",
+      "target": "30_Entities/Units/กรมการค้าต่างประเทศ-(dft)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/DFT-aggregator-2026-12-09-fta-exports-70-5bn-9m",
+      "target": "30_Entities/Topics/เศรษฐกิจและการค้าระหว่างประเทศ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/DFT-aggregator-2026-12-09-fta-exports-70-5bn-9m",
+      "target": "30_Entities/Tags/กรมการค้าต่างประเทศ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DFT-aggregator-2026-12-09-fta-exports-70-5bn-9m",
+      "target": "30_Entities/Tags/fta",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DFT-aggregator-2026-12-09-fta-exports-70-5bn-9m",
+      "target": "30_Entities/Tags/atiga",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DFT-aggregator-2026-12-09-fta-exports-70-5bn-9m",
+      "target": "30_Entities/Tags/acfta",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DFT-aggregator-2026-12-09-fta-exports-70-5bn-9m",
+      "target": "30_Entities/Tags/ทุเรียน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DFT-aggregator-2026-12-09-fta-exports-70-5bn-9m",
+      "target": "30_Entities/Tags/efta",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DFT-aggregator-2026-12-09-fta-exports-70-5bn-9m",
+      "target": "30_Entities/Tags/ภูฏาน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DFT-aggregator-2026-12-09-fta-exports-70-5bn-9m",
+      "target": "30_Entities/Sectors/ส่งออก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DFT-aggregator-2026-12-09-fta-exports-70-5bn-9m",
+      "target": "30_Entities/Sectors/เกษตรและอาหารแปรรูป",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DFT-aggregator-2026-12-09-fta-exports-70-5bn-9m",
+      "target": "30_Entities/Sectors/ยานยนต์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DFT-aggregator-2026-12-09-fta-exports-70-5bn-9m",
+      "target": "30_Entities/Sectors/เครื่องประดับ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DFT-aggregator-2026-12-09-fta-exports-70-5bn-9m",
+      "target": "30_Entities/Sectors/โลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-09-russia-invites-anutin-brics-maritime",
+      "target": "30_Entities/Units/สำนักโฆษกรัฐบาล",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-09-russia-invites-anutin-brics-maritime",
+      "target": "30_Entities/Topics/การต่างประเทศและความมั่นคง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-09-russia-invites-anutin-brics-maritime",
+      "target": "30_Entities/Tags/รัสเซีย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-09-russia-invites-anutin-brics-maritime",
+      "target": "30_Entities/Tags/brics",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-09-russia-invites-anutin-brics-maritime",
+      "target": "30_Entities/Tags/อนุทิน-ชาญวีรกูล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-09-russia-invites-anutin-brics-maritime",
+      "target": "30_Entities/Tags/นิโคไล-ปาตรูเชฟ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-09-russia-invites-anutin-brics-maritime",
+      "target": "30_Entities/Tags/ความร่วมมือทางทะเล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-09-russia-invites-anutin-brics-maritime",
+      "target": "30_Entities/Tags/สำนักโฆษก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-09-russia-invites-anutin-brics-maritime",
+      "target": "30_Entities/Sectors/โลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-09-russia-invites-anutin-brics-maritime",
+      "target": "30_Entities/Sectors/ขนส่งทางทะเล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-09-russia-invites-anutin-brics-maritime",
+      "target": "30_Entities/Sectors/ท่าเรือ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-09-russia-invites-anutin-brics-maritime",
+      "target": "30_Entities/Sectors/การค้าระหว่างประเทศ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-09-russia-invites-anutin-brics-maritime",
+      "target": "30_Entities/Sectors/การต่างประเทศ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-09-financial-access-master-plan-review",
+      "target": "30_Entities/Units/สำนักงานเศรษฐกิจการคลัง-(สศค.)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-09-financial-access-master-plan-review",
+      "target": "30_Entities/Topics/เศรษฐกิจและการเงิน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-09-financial-access-master-plan-review",
+      "target": "30_Entities/Tags/กระทรวงการคลัง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-09-financial-access-master-plan-review",
+      "target": "30_Entities/Tags/หนี้นอกระบบ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-09-financial-access-master-plan-review",
+      "target": "30_Entities/Tags/virtual-bank",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-09-financial-access-master-plan-review",
+      "target": "30_Entities/Tags/พิโกไฟแนนซ์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-09-financial-access-master-plan-review",
+      "target": "30_Entities/Tags/กองทุนหมู่บ้าน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-09-financial-access-master-plan-review",
+      "target": "30_Entities/Tags/data-lake",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-09-financial-access-master-plan-review",
+      "target": "30_Entities/Tags/sme",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-09-financial-access-master-plan-review",
+      "target": "30_Entities/Sectors/การเงินและธนาคาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-09-financial-access-master-plan-review",
+      "target": "30_Entities/Sectors/fintech",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-09-financial-access-master-plan-review",
+      "target": "30_Entities/Sectors/sme",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-09-financial-access-master-plan-review",
+      "target": "30_Entities/Sectors/สินเชื่อรายย่อย",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-09-financial-access-master-plan-review",
+      "target": "30_Entities/Sectors/ภาครัฐดิจิทัล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-09-weather-notice-4-23-provinces",
+      "target": "30_Entities/Units/กรมอุตุนิยมวิทยา-(tmd)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-09-weather-notice-4-23-provinces",
+      "target": "30_Entities/Topics/สิ่งแวดล้อมและภัยพิบัติ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-09-weather-notice-4-23-provinces",
+      "target": "30_Entities/Tags/กรมอุตุนิยมวิทยา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-09-weather-notice-4-23-provinces",
+      "target": "30_Entities/Tags/อากาศแปรปรวน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-09-weather-notice-4-23-provinces",
+      "target": "30_Entities/Tags/ฝนฟ้าคะนอง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-09-weather-notice-4-23-provinces",
+      "target": "30_Entities/Tags/23-จังหวัด",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-09-weather-notice-4-23-provinces",
+      "target": "30_Entities/Tags/น้ำท่วมฉับพลัน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-09-weather-notice-4-23-provinces",
+      "target": "30_Entities/Tags/ภาคใต้",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NCSA-aggregator-2026-12-09-cyber-risks-2027-ai-geopolitics",
+      "target": "30_Entities/Units/สำนักงานคณะกรรมการการรักษาความมั่นคงปลอดภัยไซเบอร์แห่งชาติ-(สกมช.)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/NCSA-aggregator-2026-12-09-cyber-risks-2027-ai-geopolitics",
+      "target": "30_Entities/Topics/ดิจิทัลและความมั่นคงไซเบอร์",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/NCSA-aggregator-2026-12-09-cyber-risks-2027-ai-geopolitics",
+      "target": "30_Entities/Tags/สกมช.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NCSA-aggregator-2026-12-09-cyber-risks-2027-ai-geopolitics",
+      "target": "30_Entities/Tags/ncsa",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NCSA-aggregator-2026-12-09-cyber-risks-2027-ai-geopolitics",
+      "target": "30_Entities/Tags/ความมั่นคงไซเบอร์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NCSA-aggregator-2026-12-09-cyber-risks-2027-ai-geopolitics",
+      "target": "30_Entities/Tags/ai",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NCSA-aggregator-2026-12-09-cyber-risks-2027-ai-geopolitics",
+      "target": "30_Entities/Tags/pdpc",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NCSA-aggregator-2026-12-09-cyber-risks-2027-ai-geopolitics",
+      "target": "30_Entities/Tags/bdms",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NCSA-aggregator-2026-12-09-cyber-risks-2027-ai-geopolitics",
+      "target": "30_Entities/Tags/telecom-cert",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NCSA-aggregator-2026-12-09-cyber-risks-2027-ai-geopolitics",
+      "target": "30_Entities/Tags/mfa",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NCSA-aggregator-2026-12-09-cyber-risks-2027-ai-geopolitics",
+      "target": "30_Entities/Sectors/ความมั่นคงปลอดภัยไซเบอร์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NCSA-aggregator-2026-12-09-cyber-risks-2027-ai-geopolitics",
+      "target": "30_Entities/Sectors/โทรคมนาคม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NCSA-aggregator-2026-12-09-cyber-risks-2027-ai-geopolitics",
+      "target": "30_Entities/Sectors/การเงินและธนาคาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NCSA-aggregator-2026-12-09-cyber-risks-2027-ai-geopolitics",
+      "target": "30_Entities/Sectors/สาธารณสุข",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NCSA-aggregator-2026-12-09-cyber-risks-2027-ai-geopolitics",
+      "target": "30_Entities/Sectors/ภาครัฐดิจิทัล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
 }
