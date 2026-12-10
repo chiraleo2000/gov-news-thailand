@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-09T13:00:06.347Z",
+  "generated_at": "2026-12-10T11:00:06.482Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 8761,
-    "edges": 15057,
+    "nodes": 8793,
+    "edges": 15127,
     "unresolved": 0,
     "by_kind": {
-      "case": 1992,
-      "entity": 6769
+      "case": 1997,
+      "entity": 6796
     },
     "by_entity_group": {
-      "ภาคส่วน": 566,
-      "แท็ก": 4389,
+      "ภาคส่วน": 577,
+      "แท็ก": 4405,
       "หมวด": 1192,
       "หน่วย": 622
     },
     "by_label": {
-      "เผยแพร่โดย": 1965,
-      "อยู่ในหมวด": 1979,
-      "แท็ก": 9567,
-      "เกี่ยวข้องกับภาคส่วน": 1546
+      "เผยแพร่โดย": 1970,
+      "อยู่ในหมวด": 1984,
+      "แท็ก": 9606,
+      "เกี่ยวข้องกับภาคส่วน": 1567
     }
   },
   "unresolved_samples": [],
@@ -5989,6 +5989,31 @@
       "excerpt": "ธนาคารแห่งประเทศไทย (ธปท.) ชี้แจงว่าธนาคารพาณิชย์จะยังคงเปิดให้บริการตามปกติในวันที่ 28-29 กันยายน 2569 แม้รัฐบาลจะประกาศให้เป็นวันหยุดราชการกรณีพิเศษในพื้นที่กรุงเทพมหานครและปริมณฑลเพื่อรับมือสถานการณ์น้ำท่วม โดยภายหลัง",
       "path": "20_Posts/BOT-dailynews-2026-09-28-banks-open-flood-holiday",
       "degree": 8
+    },
+    {
+      "id": "20_Posts/BOT-direct-2026-12-10-insurance-symposium-keynote",
+      "title": "ผู้ช่วยผู้ว่าการ ธปท. ชวนระบบการเงินไทยเตรียมรับความผันผวนที่ถี่และแรงขึ้น เตือนความเสี่ยงจากการพึ่งพาเทคโนโลยีร่วมกัน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-10",
+      "case_id": "BOT-direct-2026-12-10-insurance-symposium-keynote",
+      "crime_type": "เศรษฐกิจและการเงิน",
+      "bureau": "ธนาคารแห่งประเทศไทย (ธปท.)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ธนาคารแห่งประเทศไทย",
+        "International Insurance Symposium",
+        "NBFIs",
+        "เสถียรภาพระบบการเงิน",
+        "IMF",
+        "World Bank",
+        "ความเสี่ยงทางเทคโนโลยี"
+      ],
+      "excerpt": "นางสาวชญาวดี ชัยอนันต์ ผู้ช่วยผู้ว่าการธนาคารแห่งประเทศไทย กล่าวปาฐกถาเปิดในงาน International Insurance Symposium 2026 ซึ่งธนาคารแห่งประเทศไทยเผยแพร่ข้อมูลกิจกรรมเมื่อวันที่ 9 ธันวาคม 2569 เนื้อหาสำคัญคือการนำมุมมองจากกา",
+      "path": "20_Posts/BOT-direct-2026-12-10-insurance-symposium-keynote",
+      "degree": 16
     },
     {
       "id": "20_Posts/bot-forecast-20251022-001",
@@ -20582,6 +20607,56 @@
       "degree": 12
     },
     {
+      "id": "20_Posts/MFA-aggregator-2026-12-10-827-thais-detained-myanmar",
+      "title": "ไทยระบุตัวตนและที่ควบคุมตัวคนไทย 827 คนในเมียนมาครบ 4 แห่ง ทุกคนถูกตั้งข้อหาเข้าเมืองผิดกฎหมาย ทูตเตรียมขอเยี่ยม",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-10",
+      "case_id": "MFA-aggregator-2026-12-10-827-thais-detained-myanmar",
+      "crime_type": "การต่างประเทศและความมั่นคง",
+      "bureau": "กระทรวงการต่างประเทศ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กระทรวงการต่างประเทศ",
+        "เมียนมา",
+        "แก๊งสแกมเมอร์",
+        "คนไทยถูกควบคุมตัว",
+        "รัฐมอญ",
+        "รัฐกะเหรี่ยง",
+        "ศิริพงษ์"
+      ],
+      "excerpt": "นายสีหศักดิ์ พวงเกตุแก้ว รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการต่างประเทศ แถลงเมื่อวันที่ 9 ธันวาคม 2569 ว่ารัฐบาลไทยได้รับรายชื่อคนไทยทั้ง 827 คนที่ถูกควบคุมตัวในเมียนมา และทราบแล้วว่าแต่ละคนถูกควบคุมอยู่ที่ใด โดยทั",
+      "path": "20_Posts/MFA-aggregator-2026-12-10-827-thais-detained-myanmar",
+      "degree": 9
+    },
+    {
+      "id": "20_Posts/MFA-aggregator-2026-12-10-thais-recruited-russian-army",
+      "title": "ไทยยื่นข้อกังวลต่อสถานทูตรัสเซียกรณีคนไทยถูกหลอกไปทำงานแล้วถูกส่งเข้าร่วมรบ ตั้งสายด่วนกงสุล 24 ชั่วโมง",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-10",
+      "case_id": "MFA-aggregator-2026-12-10-thais-recruited-russian-army",
+      "crime_type": "การต่างประเทศและความมั่นคง",
+      "bureau": "กระทรวงการต่างประเทศ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กระทรวงการต่างประเทศ",
+        "รัสเซีย",
+        "แรงงานไทยในต่างประเทศ",
+        "หลอกลวงงาน",
+        "กรมการกงสุล",
+        "สีหศักดิ์",
+        "สถานทูตมอสโก"
+      ],
+      "excerpt": "นายสีหศักดิ์ พวงเกตุแก้ว รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการต่างประเทศ ยืนยันเมื่อวันที่ 9 ธันวาคม 2569 ขณะชี้แจงในรัฐสภาว่า รัฐบาลไทยได้ยื่นข้อคัดค้านอย่างเป็นทางการต่อสถานเอกอัครราชทูตรัสเซียประจำกรุงเทพฯ เรื่อง",
+      "path": "20_Posts/MFA-aggregator-2026-12-10-thais-recruited-russian-army",
+      "degree": 10
+    },
+    {
       "id": "20_Posts/mfa-anutin-asean-vision-20260804",
       "title": "Anutin urges stronger ASEAN unity amid global challenges",
       "kind": "case",
@@ -22145,6 +22220,33 @@
       "excerpt": "รัฐบาลสั่งการให้ตรวจสอบสินค้าเกษตรนำเข้าทั้งหมดจากประเทศที่มีความเสี่ยงปนเปื้อนโลหะหนัก โดยกัปตันภัทรธรรม ทองสลวยกร รองโฆษกรัฐบาล ระบุเมื่อวันที่ 6 ธันวาคม 2569 ว่า กระทรวงเกษตรและสหกรณ์ได้เสริมมาตรการความปลอดภัยอาหารและ",
       "path": "20_Posts/MOAC-aggregator-2026-12-06-full-farm-import-checks-heavy-metal",
       "degree": 13
+    },
+    {
+      "id": "20_Posts/MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "title": "ไทยเข้มตรวจโลหะหนักในสินค้าเกษตรนำเข้าจากเมียนมา สั่ง 8 มาตรการเร่งด่วน กักสินค้าเสี่ยงสูงจนกว่าผลแล็บผ่านเกณฑ์",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-10",
+      "case_id": "MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "crime_type": "เกษตรและความมั่นคงทางอาหาร",
+      "bureau": "กระทรวงเกษตรฯ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กระทรวงเกษตรฯ",
+        "สินค้าเกษตรนำเข้า",
+        "เมียนมา",
+        "โลหะหนัก",
+        "สารหนู",
+        "กรมวิชาการเกษตร",
+        "กรมปศุสัตว์",
+        "กรมประมง",
+        "พระพิรุณ"
+      ],
+      "excerpt": "กระทรวงเกษตรและสหกรณ์ผ่านกองบัญชาการร่วมด้านความมั่นคงทางการเกษตรและอาหาร หรือ พระพิรุณ ได้ออกคำสั่งเมื่อวันที่ 9 ธันวาคม 2569 ถึงกรมวิชาการเกษตร กรมปศุสัตว์ และกรมประมง กำหนดมาตรการเร่งด่วน 8 ข้อ เพื่อเพิ่มความเข้มงวดใน",
+      "path": "20_Posts/MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "degree": 19
     },
     {
       "id": "20_Posts/moac-alro-land-opportunity-20260618",
@@ -36028,6 +36130,33 @@
       "degree": 13
     },
     {
+      "id": "20_Posts/SPOKESPERSON-aggregator-2026-12-10-myanmar-mines-kok-river-arsenic",
+      "title": "รัฐบาลไล่ตรวจเจ้าของเหมืองในรัฐฉานหลังพบสารหนูในแม่น้ำกกสูงสุด 13.1 เท่าของมาตรฐาน เตรียมเจรจาเมียนมาและจีน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-10",
+      "case_id": "SPOKESPERSON-aggregator-2026-12-10-myanmar-mines-kok-river-arsenic",
+      "crime_type": "สิ่งแวดล้อมและภัยพิบัติ",
+      "bureau": "สำนักโฆษกรัฐบาล",
+      "area": "",
+      "status": "",
+      "tags": [
+        "แม่น้ำกก",
+        "สารหนู",
+        "เหมืองแร่",
+        "รัฐฉาน",
+        "เมียนมา",
+        "GISTDA",
+        "อว.",
+        "สภาความมั่นคงแห่งชาติ",
+        "ลุ่มน้ำสาละวิน"
+      ],
+      "excerpt": "กัปตันภัทรสมิ ทองสลวย รองโฆษกรัฐบาล แถลงเมื่อวันที่ 9 ธันวาคม 2569 ว่ารัฐบาลไทยกำลังไล่ตรวจสอบเจ้าของเหมือง ผู้ลงทุนที่สนับสนุนด้านการเงิน และบริษัทที่รับซื้อแร่จากเหมืองในรัฐฉานของเมียนมา เพื่อรวบรวมหลักฐานสำหรับการเจรจ",
+      "path": "20_Posts/SPOKESPERSON-aggregator-2026-12-10-myanmar-mines-kok-river-arsenic",
+      "degree": 16
+    },
+    {
       "id": "20_Posts/SRT-aggregator-2026-11-16-srt-floating-train-pasak-jolasid-dam-350-baht-nov-jan2027",
       "title": "รฟท. เปิดเที่ยวรถไฟลอยน้ำเขื่อนป่าสักชลสิทธิ์ เริ่ม 350 บาท ถึง 31 ม.ค. 2570 จองผ่าน D-Ticket",
       "kind": "case",
@@ -45909,6 +46038,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/international-insurance-symposium",
+      "title": "International Insurance Symposium",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/international-insurance-symposium",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/iot",
       "title": "IoT",
       "kind": "entity",
@@ -47045,7 +47191,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/กรมวิชาการเกษตร",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/กรมส่งเสริมการเกษตร",
@@ -47164,7 +47310,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/กระทรวงเกษตรฯ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/กระทรวงคมนาคม",
@@ -47640,7 +47786,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การค้าชายแดน",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/การค้าดิจิทัล",
@@ -47929,6 +48075,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การนิคมอุตสาหกรรมแห่งประเทศไทย",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/การบริหารความเสี่ยง",
+      "title": "การบริหารความเสี่ยง",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/การบริหารความเสี่ยง",
       "degree": 1
     },
     {
@@ -48473,7 +48636,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตรและอาหาร",
-      "degree": 10
+      "degree": 12
     },
     {
       "id": "30_Entities/Sectors/เกษตรและอาหารแปรรูป",
@@ -49649,6 +49812,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/ไซเบอร์และบริการคลาวด์",
+      "title": "ไซเบอร์และบริการคลาวด์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ไซเบอร์และบริการคลาวด์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ฐานภาษี",
       "title": "ฐานภาษี",
       "kind": "entity",
@@ -50448,6 +50628,23 @@
       "degree": 11
     },
     {
+      "id": "30_Entities/Sectors/ธนาคารและการเงิน",
+      "title": "ธนาคารและการเงิน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ธนาคารและการเงิน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ธรรมาภิบาล",
       "title": "ธรรมาภิบาล",
       "kind": "entity",
@@ -50938,7 +51135,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ประกันภัย",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/ประกันภัยไซเบอร์",
@@ -51584,7 +51781,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ฟินเทค",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Sectors/ฟินเทคเพื่อสังคม",
@@ -52182,6 +52379,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/ภูมิสารสนเทศและดาวเทียม",
+      "title": "ภูมิสารสนเทศและดาวเทียม",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ภูมิสารสนเทศและดาวเทียม",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/มอเตอร์เวย์",
       "title": "มอเตอร์เวย์",
       "kind": "entity",
@@ -52556,6 +52770,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Sectors/ระบบตรวจสอบย้อนกลับ",
+      "title": "ระบบตรวจสอบย้อนกลับ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ระบบตรวจสอบย้อนกลับ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ระบบบริหารเอกสาร",
       "title": "ระบบบริหารเอกสาร",
       "kind": "entity",
@@ -52570,6 +52801,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ระบบบริหารเอกสาร",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ระบบบำบัดน้ำ",
+      "title": "ระบบบำบัดน้ำ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ระบบบำบัดน้ำ",
       "degree": 1
     },
     {
@@ -52896,6 +53144,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Sectors/แรงงานไทยในต่างประเทศ",
+      "title": "แรงงานไทยในต่างประเทศ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/แรงงานไทยในต่างประเทศ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/แรงงานนอกระบบ",
       "title": "แรงงานนอกระบบ",
       "kind": "entity",
@@ -53080,6 +53345,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โลจิสติกส์และคมนาคม",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/โลจิสติกส์และห้องเย็น",
+      "title": "โลจิสติกส์และห้องเย็น",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/โลจิสติกส์และห้องเย็น",
       "degree": 1
     },
     {
@@ -53777,7 +54059,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สิ่งแวดล้อม",
-      "degree": 39
+      "degree": 40
     },
     {
       "id": "30_Entities/Sectors/สิ่งแวดล้อมและการจัดการกากของเสีย",
@@ -53879,7 +54161,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สินค้าเกษตรนำเข้า",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/สินค้าเกษตรมูลค่าสูง",
@@ -54137,6 +54419,23 @@
       "degree": 3
     },
     {
+      "id": "30_Entities/Sectors/เสถียรภาพระบบการเงิน",
+      "title": "เสถียรภาพระบบการเงิน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/เสถียรภาพระบบการเงิน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/เส้นทางการเงิน",
       "title": "เส้นทางการเงิน",
       "kind": "entity",
@@ -54219,7 +54518,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ห้องปฏิบัติการ",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/ห้องปฏิบัติการและการตรวจวิเคราะห์",
@@ -54236,6 +54535,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ห้องปฏิบัติการและการตรวจวิเคราะห์",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ห้องปฏิบัติการและเครื่องมือวิเคราะห์",
+      "title": "ห้องปฏิบัติการและเครื่องมือวิเคราะห์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ห้องปฏิบัติการและเครื่องมือวิเคราะห์",
       "degree": 1
     },
     {
@@ -66187,7 +66503,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/gistda",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/global-minimum-tax",
@@ -67615,7 +67931,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/imf",
-      "degree": 27
+      "degree": 28
     },
     {
       "id": "30_Entities/Tags/imf-wbg",
@@ -68142,6 +68458,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/international-healthcare-week",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/international-insurance-symposium",
+      "title": "International Insurance Symposium",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/international-insurance-symposium",
       "degree": 1
     },
     {
@@ -71627,6 +71960,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/national-data-backbone",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/nbfis",
+      "title": "NBFIs",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/nbfis",
       "degree": 1
     },
     {
@@ -80467,7 +80817,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/world-bank",
-      "degree": 18
+      "degree": 19
     },
     {
       "id": "30_Entities/Tags/world-bank-imf",
@@ -81997,7 +82347,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมการกงสุล",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/กรมการขนส่งทางบก",
@@ -82575,7 +82925,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมประมง",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/กรมปศุสัตว์",
@@ -82592,7 +82942,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมปศุสัตว์",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/กรมป้องกันและบรรเทาสาธารณภัย",
@@ -82813,7 +83163,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมวิชาการเกษตร",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/กรมวิทยาศาสตร์การแพทย์",
@@ -83459,7 +83809,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงการต่างประเทศ",
-      "degree": 15
+      "degree": 17
     },
     {
       "id": "30_Entities/Tags/กระทรวงการท่องเที่ยว",
@@ -83578,7 +83928,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงเกษตรฯ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/กระทรวงคมนาคม",
@@ -87335,7 +87685,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แก๊งสแกมเมอร์",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/แก้น้ำท่วม",
@@ -89429,6 +89779,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/คนไทยถูกควบคุมตัว",
+      "title": "คนไทยถูกควบคุมตัว",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/คนไทยถูกควบคุมตัว",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/คนไทยถูกคุมขัง",
       "title": "คนไทยถูกคุมขัง",
       "kind": "entity",
@@ -90939,6 +91306,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ความเสี่ยง",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ความเสี่ยงทางเทคโนโลยี",
+      "title": "ความเสี่ยงทางเทคโนโลยี",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ความเสี่ยงทางเทคโนโลยี",
       "degree": 1
     },
     {
@@ -100153,7 +100537,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ธนาคารแห่งประเทศไทย",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/ธนาคารแห่งประเทศไทย-(ธปท.)",
@@ -108231,6 +108615,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/พระพิรุณ",
+      "title": "พระพิรุณ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/พระพิรุณ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/พระพุทธศาสนา",
       "title": "พระพุทธศาสนา",
       "kind": "entity",
@@ -112512,7 +112913,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เมียนมา",
-      "degree": 14
+      "degree": 17
     },
     {
       "id": "30_Entities/Tags/เมียวดี",
@@ -112631,7 +113032,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แม่น้ำกก",
-      "degree": 18
+      "degree": 19
     },
     {
       "id": "30_Entities/Tags/แม่น้ำกระบุรี",
@@ -114776,6 +115177,40 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/รัฐกะเหรี่ยง",
+      "title": "รัฐกะเหรี่ยง",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/รัฐกะเหรี่ยง",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/รัฐฉาน",
+      "title": "รัฐฉาน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/รัฐฉาน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/รัฐบาล",
       "title": "รัฐบาล",
       "kind": "entity",
@@ -114859,6 +115294,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/รัฐมนตรีแรงงานอาเซียน",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/รัฐมอญ",
+      "title": "รัฐมอญ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/รัฐมอญ",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/รัฐวิสาหกิจ",
@@ -115011,7 +115463,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รัสเซีย",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ราคา",
@@ -115998,6 +116450,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/แรงงานไทย",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/แรงงานไทยในต่างประเทศ",
+      "title": "แรงงานไทยในต่างประเทศ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/แรงงานไทยในต่างประเทศ",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/แรงงานนอกระบบ",
@@ -117360,6 +117829,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/ลุ่มน้ำสาละวิน",
+      "title": "ลุ่มน้ำสาละวิน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ลุ่มน้ำสาละวิน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ลูกจ้างเหมาค่าแรง",
       "title": "ลูกจ้างเหมาค่าแรง",
       "kind": "entity",
@@ -117595,7 +118081,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/โลหะหนัก",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/ไลน์แมน",
@@ -119264,6 +119750,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ศิริพงษ์",
+      "title": "ศิริพงษ์",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ศิริพงษ์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ศิริราช",
       "title": "ศิริราช",
       "kind": "entity",
@@ -120471,6 +120974,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/สถานทูตมอสโก",
+      "title": "สถานทูตมอสโก",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/สถานทูตมอสโก",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/สถานบริการ",
       "title": "สถานบริการ",
       "kind": "entity",
@@ -121250,6 +121770,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สภาความมั่นคง",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/สภาความมั่นคงแห่งชาติ",
+      "title": "สภาความมั่นคงแห่งชาติ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/สภาความมั่นคงแห่งชาติ",
       "degree": 1
     },
     {
@@ -123698,7 +124235,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สารหนู",
-      "degree": 25
+      "degree": 27
     },
     {
       "id": "30_Entities/Tags/สารหนูปนเปื้อน",
@@ -124361,7 +124898,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สินค้าเกษตรนำเข้า",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/สินค้าเกษตรมูลค่าสูง",
@@ -124837,7 +125374,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สีหศักดิ์",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/สีหศักดิ์-พวงเกตุแก้ว",
@@ -125316,6 +125853,23 @@
       "degree": 3
     },
     {
+      "id": "30_Entities/Tags/เสถียรภาพระบบการเงิน",
+      "title": "เสถียรภาพระบบการเงิน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เสถียรภาพระบบการเงิน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/เสถียรภาพรัฐบาล",
       "title": "เสถียรภาพรัฐบาล",
       "kind": "entity",
@@ -125772,6 +126326,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/หล่มเก่า",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/หลอกลวงงาน",
+      "title": "หลอกลวงงาน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/หลอกลวงงาน",
       "degree": 1
     },
     {
@@ -126265,6 +126836,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เหมืองรัฐฉาน",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/เหมืองแร่",
+      "title": "เหมืองแร่",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เหมืองแร่",
       "degree": 1
     },
     {
@@ -127081,7 +127669,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อว.",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/อวกาศ",
@@ -132776,7 +133364,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การต่างประเทศและความมั่นคง",
-      "degree": 6
+      "degree": 8
     },
     {
       "id": "30_Entities/Topics/การต่างประเทศและความมั่นคงชายแดน",
@@ -136193,7 +136781,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เกษตรและความมั่นคงทางอาหาร",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Topics/เกษตรและทรัพยากร",
@@ -147345,7 +147933,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการเงิน",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการเงินการคลัง",
@@ -148943,7 +149531,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/สิ่งแวดล้อมและภัยพิบัติ",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Topics/สิ่งแวดล้อมและมลพิษ",
@@ -153346,7 +153934,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงการต่างประเทศ",
-      "degree": 39
+      "degree": 41
     },
     {
       "id": "30_Entities/Units/กระทรวงการต่างประเทศ-ครม",
@@ -153601,7 +154189,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงเกษตรฯ",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Units/กระทรวงคมนาคม",
@@ -156457,7 +157045,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/ธนาคารแห่งประเทศไทย-(ธปท.)",
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "30_Entities/Units/ธนาคารออมสิน",
@@ -158225,7 +158813,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สำนักโฆษกรัฐบาล",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Units/สำนักโฆษกสำนักนายกรัฐมนตรี",
@@ -235654,6 +236242,356 @@
     {
       "source": "20_Posts/NCSA-aggregator-2026-12-09-cyber-risks-2027-ai-geopolitics",
       "target": "30_Entities/Sectors/ภาครัฐดิจิทัล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "target": "30_Entities/Units/กระทรวงเกษตรฯ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "target": "30_Entities/Topics/เกษตรและความมั่นคงทางอาหาร",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "target": "30_Entities/Tags/กระทรวงเกษตรฯ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "target": "30_Entities/Tags/สินค้าเกษตรนำเข้า",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "target": "30_Entities/Tags/เมียนมา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "target": "30_Entities/Tags/โลหะหนัก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "target": "30_Entities/Tags/สารหนู",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "target": "30_Entities/Tags/กรมวิชาการเกษตร",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "target": "30_Entities/Tags/กรมปศุสัตว์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "target": "30_Entities/Tags/กรมประมง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "target": "30_Entities/Tags/พระพิรุณ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "target": "30_Entities/Sectors/เกษตรและอาหาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "target": "30_Entities/Sectors/โลจิสติกส์และห้องเย็น",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "target": "30_Entities/Sectors/ห้องปฏิบัติการและเครื่องมือวิเคราะห์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "target": "30_Entities/Sectors/การค้าชายแดน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "target": "30_Entities/Sectors/ระบบตรวจสอบย้อนกลับ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "target": "30_Entities/Sectors/กระทรวงเกษตรฯ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "target": "30_Entities/Sectors/สินค้าเกษตรนำเข้า",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-10-myanmar-farm-imports-heavy-metal-tests",
+      "target": "30_Entities/Sectors/กรมวิชาการเกษตร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-10-myanmar-mines-kok-river-arsenic",
+      "target": "30_Entities/Units/สำนักโฆษกรัฐบาล",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-10-myanmar-mines-kok-river-arsenic",
+      "target": "30_Entities/Topics/สิ่งแวดล้อมและภัยพิบัติ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-10-myanmar-mines-kok-river-arsenic",
+      "target": "30_Entities/Tags/แม่น้ำกก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-10-myanmar-mines-kok-river-arsenic",
+      "target": "30_Entities/Tags/สารหนู",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-10-myanmar-mines-kok-river-arsenic",
+      "target": "30_Entities/Tags/เหมืองแร่",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-10-myanmar-mines-kok-river-arsenic",
+      "target": "30_Entities/Tags/รัฐฉาน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-10-myanmar-mines-kok-river-arsenic",
+      "target": "30_Entities/Tags/เมียนมา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-10-myanmar-mines-kok-river-arsenic",
+      "target": "30_Entities/Tags/gistda",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-10-myanmar-mines-kok-river-arsenic",
+      "target": "30_Entities/Tags/อว.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-10-myanmar-mines-kok-river-arsenic",
+      "target": "30_Entities/Tags/สภาความมั่นคงแห่งชาติ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-10-myanmar-mines-kok-river-arsenic",
+      "target": "30_Entities/Tags/ลุ่มน้ำสาละวิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-10-myanmar-mines-kok-river-arsenic",
+      "target": "30_Entities/Sectors/สิ่งแวดล้อม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-10-myanmar-mines-kok-river-arsenic",
+      "target": "30_Entities/Sectors/ภูมิสารสนเทศและดาวเทียม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-10-myanmar-mines-kok-river-arsenic",
+      "target": "30_Entities/Sectors/ห้องปฏิบัติการ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-10-myanmar-mines-kok-river-arsenic",
+      "target": "30_Entities/Sectors/ระบบบำบัดน้ำ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPOKESPERSON-aggregator-2026-12-10-myanmar-mines-kok-river-arsenic",
+      "target": "30_Entities/Sectors/เกษตรและอาหาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-10-827-thais-detained-myanmar",
+      "target": "30_Entities/Units/กระทรวงการต่างประเทศ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-10-827-thais-detained-myanmar",
+      "target": "30_Entities/Topics/การต่างประเทศและความมั่นคง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-10-827-thais-detained-myanmar",
+      "target": "30_Entities/Tags/กระทรวงการต่างประเทศ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-10-827-thais-detained-myanmar",
+      "target": "30_Entities/Tags/เมียนมา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-10-827-thais-detained-myanmar",
+      "target": "30_Entities/Tags/แก๊งสแกมเมอร์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-10-827-thais-detained-myanmar",
+      "target": "30_Entities/Tags/คนไทยถูกควบคุมตัว",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-10-827-thais-detained-myanmar",
+      "target": "30_Entities/Tags/รัฐมอญ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-10-827-thais-detained-myanmar",
+      "target": "30_Entities/Tags/รัฐกะเหรี่ยง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-10-827-thais-detained-myanmar",
+      "target": "30_Entities/Tags/ศิริพงษ์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-10-thais-recruited-russian-army",
+      "target": "30_Entities/Units/กระทรวงการต่างประเทศ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-10-thais-recruited-russian-army",
+      "target": "30_Entities/Topics/การต่างประเทศและความมั่นคง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-10-thais-recruited-russian-army",
+      "target": "30_Entities/Tags/กระทรวงการต่างประเทศ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-10-thais-recruited-russian-army",
+      "target": "30_Entities/Tags/รัสเซีย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-10-thais-recruited-russian-army",
+      "target": "30_Entities/Tags/แรงงานไทยในต่างประเทศ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-10-thais-recruited-russian-army",
+      "target": "30_Entities/Tags/หลอกลวงงาน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-10-thais-recruited-russian-army",
+      "target": "30_Entities/Tags/กรมการกงสุล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-10-thais-recruited-russian-army",
+      "target": "30_Entities/Tags/สีหศักดิ์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-10-thais-recruited-russian-army",
+      "target": "30_Entities/Tags/สถานทูตมอสโก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-10-thais-recruited-russian-army",
+      "target": "30_Entities/Sectors/แรงงานไทยในต่างประเทศ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-direct-2026-12-10-insurance-symposium-keynote",
+      "target": "30_Entities/Units/ธนาคารแห่งประเทศไทย-(ธปท.)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/BOT-direct-2026-12-10-insurance-symposium-keynote",
+      "target": "30_Entities/Topics/เศรษฐกิจและการเงิน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/BOT-direct-2026-12-10-insurance-symposium-keynote",
+      "target": "30_Entities/Tags/ธนาคารแห่งประเทศไทย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-direct-2026-12-10-insurance-symposium-keynote",
+      "target": "30_Entities/Tags/international-insurance-symposium",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-direct-2026-12-10-insurance-symposium-keynote",
+      "target": "30_Entities/Tags/nbfis",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-direct-2026-12-10-insurance-symposium-keynote",
+      "target": "30_Entities/Tags/เสถียรภาพระบบการเงิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-direct-2026-12-10-insurance-symposium-keynote",
+      "target": "30_Entities/Tags/imf",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-direct-2026-12-10-insurance-symposium-keynote",
+      "target": "30_Entities/Tags/world-bank",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-direct-2026-12-10-insurance-symposium-keynote",
+      "target": "30_Entities/Tags/ความเสี่ยงทางเทคโนโลยี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-direct-2026-12-10-insurance-symposium-keynote",
+      "target": "30_Entities/Sectors/ธนาคารและการเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-direct-2026-12-10-insurance-symposium-keynote",
+      "target": "30_Entities/Sectors/ประกันภัย",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-direct-2026-12-10-insurance-symposium-keynote",
+      "target": "30_Entities/Sectors/ไซเบอร์และบริการคลาวด์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-direct-2026-12-10-insurance-symposium-keynote",
+      "target": "30_Entities/Sectors/ฟินเทค",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-direct-2026-12-10-insurance-symposium-keynote",
+      "target": "30_Entities/Sectors/การบริหารความเสี่ยง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-direct-2026-12-10-insurance-symposium-keynote",
+      "target": "30_Entities/Sectors/international-insurance-symposium",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-direct-2026-12-10-insurance-symposium-keynote",
+      "target": "30_Entities/Sectors/เสถียรภาพระบบการเงิน",
       "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
