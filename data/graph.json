@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-10T13:00:06.351Z",
+  "generated_at": "2026-12-11T11:00:08.211Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 8793,
-    "edges": 15127,
+    "nodes": 8830,
+    "edges": 15205,
     "unresolved": 0,
     "by_kind": {
-      "case": 1997,
-      "entity": 6796
+      "case": 2002,
+      "entity": 6828
     },
     "by_entity_group": {
-      "ภาคส่วน": 577,
-      "แท็ก": 4405,
-      "หมวด": 1192,
-      "หน่วย": 622
+      "ภาคส่วน": 592,
+      "แท็ก": 4419,
+      "หมวด": 1194,
+      "หน่วย": 623
     },
     "by_label": {
-      "เผยแพร่โดย": 1970,
-      "อยู่ในหมวด": 1984,
-      "แท็ก": 9606,
-      "เกี่ยวข้องกับภาคส่วน": 1567
+      "เผยแพร่โดย": 1975,
+      "อยู่ในหมวด": 1989,
+      "แท็ก": 9650,
+      "เกี่ยวข้องกับภาคส่วน": 1591
     }
   },
   "unresolved_samples": [],
@@ -10335,6 +10335,32 @@
       "degree": 7
     },
     {
+      "id": "20_Posts/DLT-aggregator-2026-12-11-foreign-trucks-gps-2027",
+      "title": "กรมการขนส่งทางบกคุมเข้มรถบรรทุกต่างชาติ บังคับติด GPS ตั้งแต่ 1 ม.ค. 2570 เล็งใช้ AI อ่านป้ายทะเบียนและจำกัดเส้นทาง",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-11",
+      "case_id": "DLT-aggregator-2026-12-11-foreign-trucks-gps-2027",
+      "crime_type": "คมนาคมและโลจิสติกส์",
+      "bureau": "กรมการขนส่งทางบก",
+      "area": "",
+      "status": "",
+      "tags": [
+        "รถบรรทุกต่างชาติ",
+        "GPS",
+        "กรมการขนส่งทางบก",
+        "โลจิสติกส์",
+        "GMS",
+        "ขนส่งข้ามพรมแดน",
+        "อาเซียน",
+        "กระทรวงคมนาคม"
+      ],
+      "excerpt": "กรมการขนส่งทางบก (ขบ.) กระทรวงคมนาคม ออกประกาศกำหนดให้รถเพื่อการพาณิชย์ต่างชาติบางประเภทที่ปฏิบัติการในประเทศไทยต้องติดตั้งอุปกรณ์ติดตามตำแหน่ง GPS โดยมีผลบังคับตั้งแต่วันที่ 1 มกราคม 2570 เป้าหมายที่รัฐระบุไว้คือการสกัด",
+      "path": "20_Posts/DLT-aggregator-2026-12-11-foreign-trucks-gps-2027",
+      "degree": 15
+    },
+    {
       "id": "20_Posts/dlt-interprovincial-busfare-hike-20260915",
       "title": "ดีเซลแพงพ่นพิษ เช็กด่วน 15 ก.ย.นี้ รถโดยสารข้ามจังหวัดปรับขึ้นค่าตั๋ว 3 สตางค์/กม.",
       "kind": "case",
@@ -18635,6 +18661,60 @@
       "degree": 12
     },
     {
+      "id": "20_Posts/MDES-aggregator-2026-12-11-chaichanok-th-ai-passport",
+      "title": "รมว.ดิจิทัลฯ ชัยชนก ชี้แจงโครงการ TH-AI Passport 1.6 พันล้านบาทโปร่งใส ฝ่ายค้านโยงประมูลถูกชี้นำ ส่งเรื่อง ป.ป.ช.",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-11",
+      "case_id": "MDES-aggregator-2026-12-11-chaichanok-th-ai-passport",
+      "crime_type": "ดิจิทัลและเทคโนโลยี",
+      "bureau": "กระทรวงดิจิทัลฯ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "TH-AI Passport",
+        "ชัยชนก ชิดชอบ",
+        "กระทรวงดิจิทัลฯ",
+        "การจัดซื้อจัดจ้าง",
+        "ป.ป.ช.",
+        "ทักษะ AI",
+        "การพนันออนไลน์",
+        "แก๊งสแกมเมอร์",
+        "กองทุนดีอี"
+      ],
+      "excerpt": "นายชัยชนก ชิดชอบ รัฐมนตรีว่าการกระทรวงดิจิทัลเพื่อเศรษฐกิจและสังคม ชี้แจงในวันสุดท้ายของการอภิปรายไม่ไว้วางใจที่สภาผู้แทนราษฎรเมื่อวันที่ 10 ธันวาคม 2569 ปฏิเสธข้อกล่าวหาของ ส.ส. ฝ่ายค้านทั้งหมด และยืนยันว่าโครงการ TH-AI",
+      "path": "20_Posts/MDES-aggregator-2026-12-11-chaichanok-th-ai-passport",
+      "degree": 17
+    },
+    {
+      "id": "20_Posts/MDES-aggregator-2026-12-11-data-centre-seven-tier-rules",
+      "title": "ครม. เห็นชอบร่างหลักเกณฑ์ดาต้าเซนเตอร์ 7 ระดับตามความต้องการไฟฟ้า พร้อมจุดบริการเดียวคัดกรองการลงทุน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-11",
+      "case_id": "MDES-aggregator-2026-12-11-data-centre-seven-tier-rules",
+      "crime_type": "ดิจิทัลและเทคโนโลยี",
+      "bureau": "กระทรวงดิจิทัลฯ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ดาต้าเซนเตอร์",
+        "Data Center",
+        "ศูนย์ข้อมูล",
+        "ครม.",
+        "กระทรวงดิจิทัลฯ",
+        "DC-OSS",
+        "การลงทุน",
+        "ไฟฟ้า",
+        "BOI"
+      ],
+      "excerpt": "คณะรัฐมนตรีมีมติเมื่อวันที่ 8 ธันวาคม 2569 เห็นชอบร่างระเบียบสำนักนายกรัฐมนตรีฉบับแก้ไข ว่าด้วยคณะกรรมการนโยบายศูนย์ข้อมูล (Data Center Policy Committee) ซึ่งกำหนดให้จัดกลุ่มศูนย์ข้อมูลเป็น 7 ระดับตามความต้องการใช้ไฟฟ้าร",
+      "path": "20_Posts/MDES-aggregator-2026-12-11-data-centre-seven-tier-rules",
+      "degree": 16
+    },
+    {
       "id": "20_Posts/mdes-ai-education-depa-mou-20260913",
       "title": "รมว.ดีอี ติดตามการส่งเสริมการใช้งาน AI ด้านการศึกษา ร่วม MOU ดีป้า- รร.เตรียมอุดมศึกษาภาคใต้",
       "kind": "case",
@@ -23471,6 +23551,34 @@
       "excerpt": "เมื่อวันที่ 1 ธันวาคม 2569 ที่ทำเนียบรัฐบาล นางศุภจี สุธรรมพันธุ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงพาณิชย์ เปิดเผยแนวทางรับมือการไต่สวนของสหรัฐอเมริกาตามมาตรา 301 กรณีกำลังการผลิตส่วนเกินเชิงโครงสร้าง โดยไทยจะยื่นเ",
       "path": "20_Posts/MOC-aggregator-2026-12-01-moc-section301-rebuttal-jan5-exempt-16-categories-dec1",
       "degree": 13
+    },
+    {
+      "id": "20_Posts/MOC-aggregator-2026-12-11-commerce-minister-cost-measures",
+      "title": "รองนายกฯ ศุภจี แจงมาตรการลดภาระค่าครองชีพ หนุนเกษตรกร SME และขยายตลาดส่งออก พร้อมเจรจาแพลตฟอร์มลดค่าคอมมิชชัน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-11",
+      "case_id": "MOC-aggregator-2026-12-11-commerce-minister-cost-measures",
+      "crime_type": "เศรษฐกิจและการค้า",
+      "bureau": "กระทรวงพาณิชย์",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กระทรวงพาณิชย์",
+        "ศุภจี สุธรรมพันธุ์",
+        "แพลตฟอร์มอีคอมเมิร์ซ",
+        "ค่าคอมมิชชัน",
+        "ธงฟ้า",
+        "ธงเขียว",
+        "ธงแดง",
+        "ส่งออกข้าว",
+        "FTA",
+        "WTO"
+      ],
+      "excerpt": "นางศุภจี สุธรรมพันธุ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงพาณิชย์ ย้ำยุทธศาสตร์เศรษฐกิจเชิงรวมเพื่อช่วยเหลือผู้บริโภค เกษตรกร และ SME ท่ามกลางความตึงเครียดทางภูมิรัฐศาสตร์ มาตรการภาษีของสหรัฐฯ ภัยธรรมชาติ และปัญหาเชิง",
+      "path": "20_Posts/MOC-aggregator-2026-12-11-commerce-minister-cost-measures",
+      "degree": 16
     },
     {
       "id": "20_Posts/moc-dft-nation-40067892-20260626",
@@ -33387,6 +33495,32 @@
       "excerpt": "วันที่ 19 กันยายน 2569 นายเอกภพ เพียรพิเศษ โฆษกประจำสำนักนายกรัฐมนตรี เปิดเผยกำหนดการนายอนุทิน ชาญวีรกูล นายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงมหาดไทย เดินทางเข้าร่วมการประชุมสมัชชาสหประชาชาติ สมัยสามัญ ครั้งที่ 81 (UNGA81",
       "path": "20_Posts/PM-thairath.co.th-2026-09-20-pm-unga81-japan-uk-itinerary",
       "degree": 6
+    },
+    {
+      "id": "20_Posts/PMO-aggregator-2026-12-11-anutin-closes-censure-debate",
+      "title": "นายกฯ อนุทินปิดอภิปรายไม่ไว้วางใจ ปฏิเสธข้อกล่าวหา \"ระบอบสีน้ำเงิน\" รับพร้อมแก้ไขข้อผิดพลาด ก่อนสภาลงมติ 11 ธ.ค.",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-11",
+      "case_id": "PMO-aggregator-2026-12-11-anutin-closes-censure-debate",
+      "crime_type": "การเมืองและนโยบายรัฐบาล",
+      "bureau": "นายกรัฐมนตรี",
+      "area": "",
+      "status": "",
+      "tags": [
+        "อภิปรายไม่ไว้วางใจ",
+        "อนุทิน",
+        "ระบอบสีน้ำเงิน",
+        "สภาผู้แทนราษฎร",
+        "ภาษีสรรพสามิตน้ำมัน",
+        "OECD",
+        "ส่งออก",
+        "ภูมิใจไทย"
+      ],
+      "excerpt": "นายอนุทิน ชาญวีรกูล นายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงมหาดไทย แถลงปิดการอภิปรายไม่ไว้วางใจในวันที่สี่และวันสุดท้ายของการอภิปรายที่สภาผู้แทนราษฎร เมื่อวันที่ 10 ธันวาคม 2569 ก่อนที่ ส.ส. จะลงมติรายบุคคลสำหรับนายกรัฐมนตร",
+      "path": "20_Posts/PMO-aggregator-2026-12-11-anutin-closes-censure-debate",
+      "degree": 14
     },
     {
       "id": "20_Posts/PMO-bangkokbiznews-2026-09-22-cabinet-reshuffle-8-ministries",
@@ -47327,7 +47461,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/กระทรวงคมนาคม",
-      "degree": 16
+      "degree": 17
     },
     {
       "id": "30_Entities/Sectors/กระทรวงดิจิทัล",
@@ -47395,7 +47529,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/กระทรวงดิจิทัลฯ",
-      "degree": 6
+      "degree": 8
     },
     {
       "id": "30_Entities/Sectors/กระทรวงพลังงาน",
@@ -47670,6 +47804,23 @@
       "degree": 15
     },
     {
+      "id": "30_Entities/Sectors/การก่อสร้างและวิศวกรรม",
+      "title": "การก่อสร้างและวิศวกรรม",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/การก่อสร้างและวิศวกรรม",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/การกำกับดูแลดิจิทัล",
       "title": "การกำกับดูแลดิจิทัล",
       "kind": "entity",
@@ -47857,6 +48008,23 @@
       "degree": 21
     },
     {
+      "id": "30_Entities/Sectors/การค้าและการส่งออก",
+      "title": "การค้าและการส่งออก",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/การค้าและการส่งออก",
+      "degree": 2
+    },
+    {
       "id": "30_Entities/Sectors/การเงิน",
       "title": "การเงิน",
       "kind": "entity",
@@ -47991,6 +48159,40 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/การจัดการน้ำ",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Sectors/การจัดซื้อจัดจ้าง",
+      "title": "การจัดซื้อจัดจ้าง",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/การจัดซื้อจัดจ้าง",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/การจัดซื้อจัดจ้างภาครัฐ",
+      "title": "การจัดซื้อจัดจ้างภาครัฐ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/การจัดซื้อจัดจ้างภาครัฐ",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/การต่างประเทศ",
@@ -48316,6 +48518,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/การศึกษาและพัฒนาทักษะ",
+      "title": "การศึกษาและพัฒนาทักษะ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/การศึกษาและพัฒนาทักษะ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/การส่งออก",
       "title": "การส่งออก",
       "kind": "entity",
@@ -48636,7 +48855,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตรและอาหาร",
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "30_Entities/Sectors/เกษตรและอาหารแปรรูป",
@@ -49163,7 +49382,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ความมั่นคงไซเบอร์",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/ความมั่นคงดิจิทัล",
@@ -49965,6 +50184,40 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Sectors/ดิจิทัลและ-ai",
+      "title": "ดิจิทัลและ AI",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ดิจิทัลและ-ai",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ดิจิทัลและคลาวด์",
+      "title": "ดิจิทัลและคลาวด์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ดิจิทัลและคลาวด์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ดิจิทัลวอลเล็ต",
       "title": "ดิจิทัลวอลเล็ต",
       "kind": "entity",
@@ -50728,6 +50981,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/นโยบายดิจิทัล",
       "degree": 3
+    },
+    {
+      "id": "30_Entities/Sectors/นโยบายรัฐและการเมือง",
+      "title": "นโยบายรัฐและการเมือง",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/นโยบายรัฐและการเมือง",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/นโยบายสังคม",
@@ -51611,7 +51881,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงาน",
-      "degree": 37
+      "degree": 38
     },
     {
       "id": "30_Entities/Sectors/พลังงานชีวภาพ",
@@ -51628,7 +51898,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงานชีวภาพ",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Sectors/พลังงานทดแทน",
@@ -51663,6 +51933,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงานนิวเคลียร์",
       "degree": 3
+    },
+    {
+      "id": "30_Entities/Sectors/พลังงานและไฟฟ้า",
+      "title": "พลังงานและไฟฟ้า",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/พลังงานและไฟฟ้า",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/พลังงานสะอาด",
@@ -52328,6 +52615,23 @@
       "degree": 7
     },
     {
+      "id": "30_Entities/Sectors/ภาษีสรรพสามิตน้ำมัน",
+      "title": "ภาษีสรรพสามิตน้ำมัน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ภาษีสรรพสามิตน้ำมัน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ภาษีสหรัฐ",
       "title": "ภาษีสหรัฐ",
       "kind": "entity",
@@ -52668,6 +52972,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/ระบบ-gps-และ-iot",
+      "title": "ระบบ GPS และ IoT",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ระบบ-gps-และ-iot",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ระบบการเงินโปร่งใส",
       "title": "ระบบการเงินโปร่งใส",
       "kind": "entity",
@@ -52750,6 +53071,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ระบบชำระเงิน",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ระบบตรวจจับป้ายทะเบียน-ai",
+      "title": "ระบบตรวจจับป้ายทะเบียน AI",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ระบบตรวจจับป้ายทะเบียน-ai",
       "degree": 1
     },
     {
@@ -53331,6 +53669,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/โลจิสติกส์และขนส่ง",
+      "title": "โลจิสติกส์และขนส่ง",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/โลจิสติกส์และขนส่ง",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/โลจิสติกส์และคมนาคม",
       "title": "โลจิสติกส์และคมนาคม",
       "kind": "entity",
@@ -53601,6 +53956,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/ศุลกากร",
       "degree": 4
+    },
+    {
+      "id": "30_Entities/Sectors/ศุลกากรและการค้าชายแดน",
+      "title": "ศุลกากรและการค้าชายแดน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ศุลกากรและการค้าชายแดน",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/ศูนย์ดิจิทัลชุมชน",
@@ -54742,6 +55114,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/อสังหาริมทรัพย์อุตสาหกรรม",
+      "title": "อสังหาริมทรัพย์อุตสาหกรรม",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/อสังหาริมทรัพย์อุตสาหกรรม",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/อัญมณี",
       "title": "อัญมณี",
       "kind": "entity",
@@ -54875,7 +55264,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อีคอมเมิร์ซ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/อีเวนต์และการจัดการฝูงชน",
@@ -59414,7 +59803,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/boi",
-      "degree": 36
+      "degree": 37
     },
     {
       "id": "30_Entities/Tags/boi-fast-pass",
@@ -61692,7 +62081,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/data-center",
-      "degree": 22
+      "degree": 23
     },
     {
       "id": "30_Entities/Tags/data-centre",
@@ -61829,6 +62218,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/dbd",
       "degree": 5
+    },
+    {
+      "id": "30_Entities/Tags/dc-oss",
+      "title": "DC-OSS",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/dc-oss",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/dcio",
@@ -65823,7 +66229,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/fta",
-      "degree": 20
+      "degree": 21
     },
     {
       "id": "30_Entities/Tags/fta-ไทย-eu",
@@ -66557,6 +66963,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/gms",
+      "title": "GMS",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/gms",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/go-cloud-first",
       "title": "Go Cloud First",
       "kind": "entity",
@@ -66826,6 +67249,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/gppc",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/gps",
+      "title": "GPS",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/gps",
       "degree": 1
     },
     {
@@ -72538,7 +72978,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/oecd",
-      "degree": 15
+      "degree": 16
     },
     {
       "id": "30_Entities/Tags/offences",
@@ -77910,7 +78350,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/th-ai-passport",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "30_Entities/Tags/thai-ai-pass",
@@ -81038,7 +81478,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/wto",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/xgs-pon",
@@ -82364,7 +82804,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมการขนส่งทางบก",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/กรมการขนส่งทางราง",
@@ -83945,7 +84385,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงคมนาคม",
-      "degree": 16
+      "degree": 17
     },
     {
       "id": "30_Entities/Tags/กระทรวงดิจิทัล",
@@ -84013,7 +84453,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงดิจิทัลฯ",
-      "degree": 6
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/กระทรวงดีอี",
@@ -84098,7 +84538,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงพาณิชย์",
-      "degree": 31
+      "degree": 32
     },
     {
       "id": "30_Entities/Tags/กระทรวงมหาดไทย",
@@ -84931,7 +85371,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กองทุนดีอี",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/กองทุนท่องเที่ยว",
@@ -85784,6 +86224,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/การจัดซื้อจัดจ้าง",
+      "title": "การจัดซื้อจัดจ้าง",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/การจัดซื้อจัดจ้าง",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/การจ้างงาน",
       "title": "การจ้างงาน",
       "kind": "entity",
@@ -86444,7 +86901,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/การพนันออนไลน์",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/การพลัดถิ่น",
@@ -86699,7 +87156,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/การลงทุน",
-      "degree": 24
+      "degree": 25
     },
     {
       "id": "30_Entities/Tags/การลงทุน-ai",
@@ -87685,7 +88142,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แก๊งสแกมเมอร์",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/แก้น้ำท่วม",
@@ -87923,6 +88380,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ขนส่ง",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ขนส่งข้ามพรมแดน",
+      "title": "ขนส่งข้ามพรมแดน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ขนส่งข้ามพรมแดน",
       "degree": 1
     },
     {
@@ -90014,7 +90488,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ครม.",
-      "degree": 75
+      "degree": 76
     },
     {
       "id": "30_Entities/Tags/ครม.-8-ธ.ค.",
@@ -91460,6 +91934,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/ค่าครองชีพ",
       "degree": 13
+    },
+    {
+      "id": "30_Entities/Tags/ค่าคอมมิชชัน",
+      "title": "ค่าคอมมิชชัน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ค่าคอมมิชชัน",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/ค่าเงินบาท",
@@ -94828,6 +95319,23 @@
       "degree": 3
     },
     {
+      "id": "30_Entities/Tags/ชัยชนก-ชิดชอบ",
+      "title": "ชัยชนก ชิดชอบ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ชัยชนก-ชิดชอบ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ชัยชนะ-เดชเดโช",
       "title": "ชัยชนะ เดชเดโช",
       "kind": "entity",
@@ -96304,6 +96812,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ดัชนีรายได้เกษตรกร",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ดาต้าเซนเตอร์",
+      "title": "ดาต้าเซนเตอร์",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ดาต้าเซนเตอร์",
       "degree": 1
     },
     {
@@ -98687,6 +99212,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ทักษะ-ai",
+      "title": "ทักษะ AI",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ทักษะ-ai",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ทักษะดิจิทัล",
       "title": "ทักษะดิจิทัล",
       "kind": "entity",
@@ -100336,6 +100878,40 @@
       "degree": 3
     },
     {
+      "id": "30_Entities/Tags/ธงเขียว",
+      "title": "ธงเขียว",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ธงเขียว",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ธงแดง",
+      "title": "ธงแดง",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ธงแดง",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ธงฟ้า",
       "title": "ธงฟ้า",
       "kind": "entity",
@@ -100350,7 +100926,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ธงฟ้า",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/ธนบัตร-100-บาท",
@@ -104362,7 +104938,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ป.ป.ช.",
-      "degree": 23
+      "degree": 24
     },
     {
       "id": "30_Entities/Tags/ป.ป.ท.",
@@ -110006,7 +110582,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แพลตฟอร์มอีคอมเมิร์ซ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/โพแทช",
@@ -110329,7 +110905,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ไฟฟ้า",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/ไฟสาธารณะ",
@@ -111233,6 +111809,23 @@
       "degree": 7
     },
     {
+      "id": "30_Entities/Tags/ภาษีสรรพสามิตน้ำมัน",
+      "title": "ภาษีสรรพสามิตน้ำมัน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ภาษีสรรพสามิตน้ำมัน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ภาษีสหรัฐ",
       "title": "ภาษีสหรัฐ",
       "kind": "entity",
@@ -111349,7 +111942,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ภูมิใจไทย",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/ภูมิภาค",
@@ -114225,6 +114818,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/รถบรรทุกต่างชาติ",
+      "title": "รถบรรทุกต่างชาติ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/รถบรรทุกต่างชาติ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/รถไฟ",
       "title": "รถไฟ",
       "kind": "entity",
@@ -115039,6 +115649,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/ระบบสุขภาพ",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/ระบอบสีน้ำเงิน",
+      "title": "ระบอบสีน้ำเงิน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ระบอบสีน้ำเงิน",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/ระบายน้ำ",
@@ -118047,7 +118674,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/โลจิสติกส์",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/โลมาอิรวดี",
@@ -119849,7 +120476,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ศุภจี-สุธรรมพันธุ์",
-      "degree": 16
+      "degree": 17
     },
     {
       "id": "30_Entities/Tags/ศุภมาส",
@@ -119934,7 +120561,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ศูนย์ข้อมูล",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ศูนย์ข้อมูลน้ำแห่งชาติ",
@@ -120716,7 +121343,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ส่งออก",
-      "degree": 39
+      "degree": 40
     },
     {
       "id": "30_Entities/Tags/ส่งออกข้าว",
@@ -120733,7 +121360,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ส่งออกข้าว",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ส่งออกเดือนตุลาคม",
@@ -121872,7 +122499,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สภาผู้แทนราษฎร",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Tags/สภาพคล่อง",
@@ -127210,7 +127837,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อนุทิน",
-      "degree": 42
+      "degree": 43
     },
     {
       "id": "30_Entities/Tags/อนุทิน-ชาญวีรกูล",
@@ -127448,7 +128075,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อภิปรายไม่ไว้วางใจ",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/อภิสิทธิ์-เวชชาชีวะ",
@@ -128400,7 +129027,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อาเซียน",
-      "degree": 23
+      "degree": 24
     },
     {
       "id": "30_Entities/Tags/อาเซียน-ฮ่องกง",
@@ -135169,6 +135796,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Topics/การเมืองและนโยบายรัฐบาล",
+      "title": "การเมืองและนโยบายรัฐบาล",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/การเมืองและนโยบายรัฐบาล",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Topics/การเมืองและนโยบายเศรษฐกิจ",
       "title": "การเมืองและนโยบายเศรษฐกิจ",
       "kind": "entity",
@@ -137461,6 +138105,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/คมนาคมและระบบขนส่งมวลชนทางราง-(รถไฟฟ้าสายสีเขียว)",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/คมนาคมและโลจิสติกส์",
+      "title": "คมนาคมและโลจิสติกส์",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/คมนาคมและโลจิสติกส์",
       "degree": 1
     },
     {
@@ -140232,7 +140893,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/ดิจิทัลและเทคโนโลยี",
-      "degree": 24
+      "degree": 26
     },
     {
       "id": "30_Entities/Topics/ดิจิทัลและนวัตกรรม",
@@ -147882,7 +148543,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการค้า",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการค้าปลีก",
@@ -152098,7 +152759,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมการขนส่งทางบก",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Units/กรมการขนส่งทางบก-(dlt)",
@@ -154359,7 +155020,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงดิจิทัลฯ",
-      "degree": 19
+      "degree": 21
     },
     {
       "id": "30_Entities/Units/กระทรวงทรัพยากรธรรมชาติและสิ่งแวดล้อม",
@@ -154529,7 +155190,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงพาณิชย์",
-      "degree": 62
+      "degree": 63
     },
     {
       "id": "30_Entities/Units/กระทรวงพาณิชย์-(กรมการค้าต่างประเทศ)",
@@ -157130,6 +157791,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/ธอส-ghbank",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Units/นายกรัฐมนตรี",
+      "title": "นายกรัฐมนตรี",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/นายกรัฐมนตรี",
       "degree": 1
     },
     {
@@ -236592,6 +237270,396 @@
     {
       "source": "20_Posts/BOT-direct-2026-12-10-insurance-symposium-keynote",
       "target": "30_Entities/Sectors/เสถียรภาพระบบการเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-data-centre-seven-tier-rules",
+      "target": "30_Entities/Units/กระทรวงดิจิทัลฯ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-data-centre-seven-tier-rules",
+      "target": "30_Entities/Topics/ดิจิทัลและเทคโนโลยี",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-data-centre-seven-tier-rules",
+      "target": "30_Entities/Tags/ดาต้าเซนเตอร์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-data-centre-seven-tier-rules",
+      "target": "30_Entities/Tags/data-center",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-data-centre-seven-tier-rules",
+      "target": "30_Entities/Tags/ศูนย์ข้อมูล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-data-centre-seven-tier-rules",
+      "target": "30_Entities/Tags/ครม.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-data-centre-seven-tier-rules",
+      "target": "30_Entities/Tags/กระทรวงดิจิทัลฯ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-data-centre-seven-tier-rules",
+      "target": "30_Entities/Tags/dc-oss",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-data-centre-seven-tier-rules",
+      "target": "30_Entities/Tags/การลงทุน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-data-centre-seven-tier-rules",
+      "target": "30_Entities/Tags/ไฟฟ้า",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-data-centre-seven-tier-rules",
+      "target": "30_Entities/Tags/boi",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-data-centre-seven-tier-rules",
+      "target": "30_Entities/Sectors/ดิจิทัลและคลาวด์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-data-centre-seven-tier-rules",
+      "target": "30_Entities/Sectors/พลังงานและไฟฟ้า",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-data-centre-seven-tier-rules",
+      "target": "30_Entities/Sectors/อสังหาริมทรัพย์อุตสาหกรรม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-data-centre-seven-tier-rules",
+      "target": "30_Entities/Sectors/การก่อสร้างและวิศวกรรม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-data-centre-seven-tier-rules",
+      "target": "30_Entities/Sectors/กระทรวงดิจิทัลฯ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-11-foreign-trucks-gps-2027",
+      "target": "30_Entities/Units/กรมการขนส่งทางบก",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-11-foreign-trucks-gps-2027",
+      "target": "30_Entities/Topics/คมนาคมและโลจิสติกส์",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-11-foreign-trucks-gps-2027",
+      "target": "30_Entities/Tags/รถบรรทุกต่างชาติ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-11-foreign-trucks-gps-2027",
+      "target": "30_Entities/Tags/gps",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-11-foreign-trucks-gps-2027",
+      "target": "30_Entities/Tags/กรมการขนส่งทางบก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-11-foreign-trucks-gps-2027",
+      "target": "30_Entities/Tags/โลจิสติกส์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-11-foreign-trucks-gps-2027",
+      "target": "30_Entities/Tags/gms",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-11-foreign-trucks-gps-2027",
+      "target": "30_Entities/Tags/ขนส่งข้ามพรมแดน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-11-foreign-trucks-gps-2027",
+      "target": "30_Entities/Tags/อาเซียน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-11-foreign-trucks-gps-2027",
+      "target": "30_Entities/Tags/กระทรวงคมนาคม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-11-foreign-trucks-gps-2027",
+      "target": "30_Entities/Sectors/โลจิสติกส์และขนส่ง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-11-foreign-trucks-gps-2027",
+      "target": "30_Entities/Sectors/ระบบ-gps-และ-iot",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-11-foreign-trucks-gps-2027",
+      "target": "30_Entities/Sectors/ระบบตรวจจับป้ายทะเบียน-ai",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-11-foreign-trucks-gps-2027",
+      "target": "30_Entities/Sectors/ศุลกากรและการค้าชายแดน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-11-foreign-trucks-gps-2027",
+      "target": "30_Entities/Sectors/กระทรวงคมนาคม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-11-anutin-closes-censure-debate",
+      "target": "30_Entities/Units/นายกรัฐมนตรี",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-11-anutin-closes-censure-debate",
+      "target": "30_Entities/Topics/การเมืองและนโยบายรัฐบาล",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-11-anutin-closes-censure-debate",
+      "target": "30_Entities/Tags/อภิปรายไม่ไว้วางใจ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-11-anutin-closes-censure-debate",
+      "target": "30_Entities/Tags/อนุทิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-11-anutin-closes-censure-debate",
+      "target": "30_Entities/Tags/ระบอบสีน้ำเงิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-11-anutin-closes-censure-debate",
+      "target": "30_Entities/Tags/สภาผู้แทนราษฎร",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-11-anutin-closes-censure-debate",
+      "target": "30_Entities/Tags/ภาษีสรรพสามิตน้ำมัน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-11-anutin-closes-censure-debate",
+      "target": "30_Entities/Tags/oecd",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-11-anutin-closes-censure-debate",
+      "target": "30_Entities/Tags/ส่งออก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-11-anutin-closes-censure-debate",
+      "target": "30_Entities/Tags/ภูมิใจไทย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-11-anutin-closes-censure-debate",
+      "target": "30_Entities/Sectors/นโยบายรัฐและการเมือง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-11-anutin-closes-censure-debate",
+      "target": "30_Entities/Sectors/พลังงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-11-anutin-closes-censure-debate",
+      "target": "30_Entities/Sectors/การค้าและการส่งออก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-11-anutin-closes-censure-debate",
+      "target": "30_Entities/Sectors/ภาษีสรรพสามิตน้ำมัน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-chaichanok-th-ai-passport",
+      "target": "30_Entities/Units/กระทรวงดิจิทัลฯ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-chaichanok-th-ai-passport",
+      "target": "30_Entities/Topics/ดิจิทัลและเทคโนโลยี",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-chaichanok-th-ai-passport",
+      "target": "30_Entities/Tags/th-ai-passport",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-chaichanok-th-ai-passport",
+      "target": "30_Entities/Tags/ชัยชนก-ชิดชอบ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-chaichanok-th-ai-passport",
+      "target": "30_Entities/Tags/กระทรวงดิจิทัลฯ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-chaichanok-th-ai-passport",
+      "target": "30_Entities/Tags/การจัดซื้อจัดจ้าง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-chaichanok-th-ai-passport",
+      "target": "30_Entities/Tags/ป.ป.ช.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-chaichanok-th-ai-passport",
+      "target": "30_Entities/Tags/ทักษะ-ai",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-chaichanok-th-ai-passport",
+      "target": "30_Entities/Tags/การพนันออนไลน์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-chaichanok-th-ai-passport",
+      "target": "30_Entities/Tags/แก๊งสแกมเมอร์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-chaichanok-th-ai-passport",
+      "target": "30_Entities/Tags/กองทุนดีอี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-chaichanok-th-ai-passport",
+      "target": "30_Entities/Sectors/ดิจิทัลและ-ai",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-chaichanok-th-ai-passport",
+      "target": "30_Entities/Sectors/การศึกษาและพัฒนาทักษะ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-chaichanok-th-ai-passport",
+      "target": "30_Entities/Sectors/ความมั่นคงไซเบอร์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-chaichanok-th-ai-passport",
+      "target": "30_Entities/Sectors/การจัดซื้อจัดจ้างภาครัฐ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-chaichanok-th-ai-passport",
+      "target": "30_Entities/Sectors/กระทรวงดิจิทัลฯ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-aggregator-2026-12-11-chaichanok-th-ai-passport",
+      "target": "30_Entities/Sectors/การจัดซื้อจัดจ้าง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-11-commerce-minister-cost-measures",
+      "target": "30_Entities/Units/กระทรวงพาณิชย์",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-11-commerce-minister-cost-measures",
+      "target": "30_Entities/Topics/เศรษฐกิจและการค้า",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-11-commerce-minister-cost-measures",
+      "target": "30_Entities/Tags/กระทรวงพาณิชย์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-11-commerce-minister-cost-measures",
+      "target": "30_Entities/Tags/ศุภจี-สุธรรมพันธุ์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-11-commerce-minister-cost-measures",
+      "target": "30_Entities/Tags/แพลตฟอร์มอีคอมเมิร์ซ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-11-commerce-minister-cost-measures",
+      "target": "30_Entities/Tags/ค่าคอมมิชชัน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-11-commerce-minister-cost-measures",
+      "target": "30_Entities/Tags/ธงฟ้า",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-11-commerce-minister-cost-measures",
+      "target": "30_Entities/Tags/ธงเขียว",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-11-commerce-minister-cost-measures",
+      "target": "30_Entities/Tags/ธงแดง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-11-commerce-minister-cost-measures",
+      "target": "30_Entities/Tags/ส่งออกข้าว",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-11-commerce-minister-cost-measures",
+      "target": "30_Entities/Tags/fta",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-11-commerce-minister-cost-measures",
+      "target": "30_Entities/Tags/wto",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-11-commerce-minister-cost-measures",
+      "target": "30_Entities/Sectors/อีคอมเมิร์ซ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-11-commerce-minister-cost-measures",
+      "target": "30_Entities/Sectors/เกษตรและอาหาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-11-commerce-minister-cost-measures",
+      "target": "30_Entities/Sectors/การค้าและการส่งออก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-11-commerce-minister-cost-measures",
+      "target": "30_Entities/Sectors/พลังงานชีวภาพ",
       "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
