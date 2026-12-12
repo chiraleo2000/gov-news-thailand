@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-11T13:00:04.498Z",
+  "generated_at": "2026-12-12T11:00:04.394Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 8830,
-    "edges": 15205,
+    "nodes": 8852,
+    "edges": 15259,
     "unresolved": 0,
     "by_kind": {
-      "case": 2002,
-      "entity": 6828
+      "case": 2007,
+      "entity": 6845
     },
     "by_entity_group": {
-      "ภาคส่วน": 592,
-      "แท็ก": 4419,
-      "หมวด": 1194,
-      "หน่วย": 623
+      "ภาคส่วน": 596,
+      "แท็ก": 4430,
+      "หมวด": 1195,
+      "หน่วย": 624
     },
     "by_label": {
-      "เผยแพร่โดย": 1975,
-      "อยู่ในหมวด": 1989,
-      "แท็ก": 9650,
-      "เกี่ยวข้องกับภาคส่วน": 1591
+      "เผยแพร่โดย": 1980,
+      "อยู่ในหมวด": 1994,
+      "แท็ก": 9682,
+      "เกี่ยวข้องกับภาคส่วน": 1603
     }
   },
   "unresolved_samples": [],
@@ -5452,6 +5452,31 @@
       "excerpt": "นายนฤตม์ เทอดสถีรศักดิ์ เลขาธิการคณะกรรมการส่งเสริมการลงทุน (บีโอไอ) เปิดเผยผลการประชุมคณะกรรมการส่งเสริมการลงทุนเมื่อวันที่ 27 พฤศจิกายน 2569 ซึ่งมีนายเอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการคล",
       "path": "20_Posts/BOI-aggregator-2026-11-27-boi-board-2570-investment-measures-potash-nov27",
       "degree": 15
+    },
+    {
+      "id": "20_Posts/BOI-aggregator-2026-12-12-mg-ev-production-obligation",
+      "title": "เอ็มจีผลิตรถ EV ในไทยครบเกิน 5 หมื่นคันตามเงื่อนไขมาตรการ EV3.0 และ EV3.5",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-12",
+      "case_id": "BOI-aggregator-2026-12-12-mg-ev-production-obligation",
+      "crime_type": "อุตสาหกรรมและยานยนต์",
+      "bureau": "สำนักงานคณะกรรมการส่งเสริมการลงทุน (BOI)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "EV3.0",
+        "EV3.5",
+        "รถยนต์ไฟฟ้า",
+        "MG",
+        "SAIC Motor-CP",
+        "ชิ้นส่วนในประเทศ",
+        "แบตเตอรี่"
+      ],
+      "excerpt": "บริษัท เอสเอไอซี มอเตอร์-ซีพี จำกัด ผู้ร่วมทุนผลิตรถยนต์เอ็มจีในประเทศไทย แจ้งเมื่อวันที่ 12 ธันวาคม 2569 ว่าบริษัทผลิตรถยนต์ไฟฟ้าในประเทศครบตามภาระข้อผูกพันรวมภายใต้มาตรการส่งเสริมรถยนต์ไฟฟ้า EV3.0 และ EV3.5 ของรัฐบาลแล",
+      "path": "20_Posts/BOI-aggregator-2026-12-12-mg-ev-production-obligation",
+      "degree": 12
     },
     {
       "id": "20_Posts/boi-ev-investment-137bn-20260703",
@@ -12104,6 +12129,30 @@
       "excerpt": "เมื่อวันที่ 3 ธันวาคม 2569 นายอรรถนันท์ พรหมพันธ์ รัฐมนตรีว่าการกระทรวงพลังงาน กล่าวในงานเสวนา Dare to Do: Energy Transition ที่เครือเนชั่นจัดขึ้น โดยระบุว่าความขัดแย้งทางภูมิรัฐศาสตร์และมาตรการการค้าระหว่างประเทศ เช่น ก",
       "path": "20_Posts/ENERGY-aggregator-2026-12-04-energy-five-priorities-transition",
       "degree": 13
+    },
+    {
+      "id": "20_Posts/ENERGY-aggregator-2026-12-12-diesel-cut-070",
+      "title": "กองทุนน้ำมันฯ ลดราคาดีเซลหมุนเร็วและ B20 ลิตรละ 0.70 บาท มีผล 12 ธันวาคม",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-12",
+      "case_id": "ENERGY-aggregator-2026-12-12-diesel-cut-070",
+      "crime_type": "พลังงาน",
+      "bureau": "กองทุนน้ำมันเชื้อเพลิง",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ราคาน้ำมัน",
+        "ดีเซล",
+        "B20",
+        "กองทุนน้ำมันเชื้อเพลิง",
+        "ค่าครองชีพ",
+        "ปตท."
+      ],
+      "excerpt": "คณะกรรมการบริหารกองทุนน้ำมันเชื้อเพลิงมีมติเมื่อวันที่ 11 ธันวาคม 2569 ให้ลดราคาขายปลีกน้ำมันดีเซลหมุนเร็วธรรมดาและดีเซล B20 ลงลิตรละ 0.70 บาท โดยมีผลตั้งแต่เวลา 05.00 น. ของวันที่ 12 ธันวาคม 2569 เหตุผลหลักคือราคาน้ำมัน",
+      "path": "20_Posts/ENERGY-aggregator-2026-12-12-diesel-cut-070",
+      "degree": 11
     },
     {
       "id": "20_Posts/ENERGY-bangkokbiznews.com-2026-09-16-diesel-price-cut-4baht",
@@ -33027,6 +33076,30 @@
       "degree": 13
     },
     {
+      "id": "20_Posts/PCD-aggregator-2026-12-12-mae-klong-heavy-metals",
+      "title": "กรมควบคุมมลพิษแจงโลหะหนักในแม่น้ำแม่กลองและปลาทูแม่กลองอยู่ในเกณฑ์มาตรฐาน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-12",
+      "case_id": "PCD-aggregator-2026-12-12-mae-klong-heavy-metals",
+      "crime_type": "สิ่งแวดล้อม",
+      "bureau": "กรมควบคุมมลพิษ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กรมควบคุมมลพิษ",
+        "แม่น้ำแม่กลอง",
+        "โลหะหนัก",
+        "ปลาทู",
+        "คุณภาพน้ำ",
+        "ราชบุรี"
+      ],
+      "excerpt": "กรมควบคุมมลพิษ (คพ.) ซึ่งมีนายสุรินทร์ วรกิจโภคาทร เป็นอธิบดี แถลงเมื่อวันที่ 11 ธันวาคม 2569 ว่า ผลการตรวจวัดโลหะหนักในแม่น้ำแม่กลองอยู่ในเกณฑ์มาตรฐานคุณภาพน้ำในแหล่งน้ำผิวดิน หลังจากประชาชนในพื้นที่กังวลว่าการปนเปื้อนโ",
+      "path": "20_Posts/PCD-aggregator-2026-12-12-mae-klong-heavy-metals",
+      "degree": 8
+    },
+    {
       "id": "20_Posts/PCD-nationthailand.com-2026-09-07-rama9-datacentre-oil-contamination",
       "title": "Oil-contaminated waste treatment monitored at Rama 9 data centre",
       "kind": "case",
@@ -33521,6 +33594,30 @@
       "excerpt": "นายอนุทิน ชาญวีรกูล นายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงมหาดไทย แถลงปิดการอภิปรายไม่ไว้วางใจในวันที่สี่และวันสุดท้ายของการอภิปรายที่สภาผู้แทนราษฎร เมื่อวันที่ 10 ธันวาคม 2569 ก่อนที่ ส.ส. จะลงมติรายบุคคลสำหรับนายกรัฐมนตร",
       "path": "20_Posts/PMO-aggregator-2026-12-11-anutin-closes-censure-debate",
       "degree": 14
+    },
+    {
+      "id": "20_Posts/PMO-aggregator-2026-12-12-anutin-survives-censure-utn-quits",
+      "title": "อนุทินผ่านศึกซักฟอก 346 ต่อ 148 เสียง ขณะที่รวมไทยสร้างชาติประกาศถอนตัวจากรัฐบาลผสม",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-12",
+      "case_id": "PMO-aggregator-2026-12-12-anutin-survives-censure-utn-quits",
+      "crime_type": "การเมืองและนโยบายรัฐบาล",
+      "bureau": "นายกรัฐมนตรี",
+      "area": "",
+      "status": "",
+      "tags": [
+        "อภิปรายไม่ไว้วางใจ",
+        "อนุทิน",
+        "รัฐบาลผสม",
+        "รวมไทยสร้างชาติ",
+        "พลังงาน",
+        "สภาผู้แทนราษฎร"
+      ],
+      "excerpt": "สภาผู้แทนราษฎรลงมติไว้วางใจนายกรัฐมนตรีอนุทิน ชาญวีรกูล ซึ่งดำรงตำแหน่งรัฐมนตรีว่าการกระทรวงมหาดไทยด้วย เมื่อวันที่ 11 ธันวาคม 2569 ด้วยคะแนนเห็นชอบ 346 เสียง ไม่เห็นชอบ 148 เสียง และงดออกเสียง 5 เสียง ภายใต้การเป็นประธา",
+      "path": "20_Posts/PMO-aggregator-2026-12-12-anutin-survives-censure-utn-quits",
+      "degree": 10
     },
     {
       "id": "20_Posts/PMO-bangkokbiznews-2026-09-22-cabinet-reshuffle-8-ministries",
@@ -36908,6 +37005,31 @@
       "excerpt": "กรมสรรพากรเปิดเผยตัวเลขผู้ยื่นแบบแสดงรายการภาษีเงินได้บุคคลธรรมดา (ภ.ง.ด.90/91) ประจำปีภาษี 2568 มีผู้ยื่นแบบรวมทั้งสิ้น 12.57 ล้านราย เพิ่มขึ้นจากปีก่อนที่มีผู้ยื่น 11.9 ล้านราย สะท้อนการขยายฐานผู้เสียภาษีอย่างต่อเนื่อง",
       "path": "20_Posts/tax-base-personal-12-57m",
       "degree": 10
+    },
+    {
+      "id": "20_Posts/TCC-aggregator-2026-12-12-thai-chamber-steady-policy",
+      "title": "หอการค้าไทยขอรัฐรักษาความต่อเนื่องนโยบายเศรษฐกิจหลังซักฟอก เตรียมเสนอ Quick Wins 14 ธ.ค.",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-12",
+      "case_id": "TCC-aggregator-2026-12-12-thai-chamber-steady-policy",
+      "crime_type": "เศรษฐกิจและการค้า",
+      "bureau": "สภาหอการค้าแห่งประเทศไทย",
+      "area": "",
+      "status": "",
+      "tags": [
+        "หอการค้าไทย",
+        "กกร.",
+        "Quick Wins",
+        "Reinvent Thailand",
+        "ค่าครองชีพ",
+        "OECD",
+        "เกษตรกร"
+      ],
+      "excerpt": "ดร.โพธิ์ อร่ามวัฒนานนท์ ประธานสภาหอการค้าแห่งประเทศไทยและคณะกรรมการร่วมภาคเอกชน 3 สถาบัน แถลงเมื่อวันที่ 11 ธันวาคม 2569 หลังจากนายกรัฐมนตรีอนุทิน ชาญวีรกูล และรัฐมนตรีอีก 17 คนผ่านการลงมติไว้วางใจ ซึ่งคะแนนสนับสนุนรัฐบา",
+      "path": "20_Posts/TCC-aggregator-2026-12-12-thai-chamber-steady-policy",
+      "degree": 13
     },
     {
       "id": "20_Posts/TCEB-aggregator-2026-11-22-tceb-the-world-ends-bangkok-international-design-expo-nov25-29-30-brands",
@@ -46713,7 +46835,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/sme",
-      "degree": 34
+      "degree": 35
     },
     {
       "id": "30_Entities/Sectors/sme_support",
@@ -48484,6 +48606,23 @@
       "degree": 5
     },
     {
+      "id": "30_Entities/Sectors/การลงทุนและตลาดทุน",
+      "title": "การลงทุนและตลาดทุน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/การลงทุนและตลาดทุน",
+      "degree": 2
+    },
+    {
       "id": "30_Entities/Sectors/การศึกษา",
       "title": "การศึกษา",
       "kind": "entity",
@@ -48634,7 +48773,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตร",
-      "degree": 41
+      "degree": 43
     },
     {
       "id": "30_Entities/Sectors/เกษตร-ปศุสัตว์",
@@ -48685,7 +48824,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตรกร",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Sectors/เกษตรกรไทย",
@@ -48940,7 +49079,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Sectors/ขนส่งสาธารณะ",
@@ -49926,6 +50065,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ช่องโหว่ภาษี",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ชิ้นส่วนยานยนต์",
+      "title": "ชิ้นส่วนยานยนต์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ชิ้นส่วนยานยนต์",
       "degree": 1
     },
     {
@@ -51340,6 +51496,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/แบตเตอรี่",
+      "title": "แบตเตอรี่",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/แบตเตอรี่",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ใบรับรองดิจิทัล",
       "title": "ใบรับรองดิจิทัล",
       "kind": "entity",
@@ -51881,7 +52054,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงาน",
-      "degree": 38
+      "degree": 40
     },
     {
       "id": "30_Entities/Sectors/พลังงานชีวภาพ",
@@ -52902,6 +53075,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/ยานยนต์",
       "degree": 11
+    },
+    {
+      "id": "30_Entities/Sectors/ยานยนต์ไฟฟ้า",
+      "title": "ยานยนต์ไฟฟ้า",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ยานยนต์ไฟฟ้า",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/ยานยนต์ไฟฟ้าและชิ้นส่วน",
@@ -58817,7 +59007,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/b20",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Tags/back-to-school",
@@ -65212,6 +65402,40 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ev3.0",
+      "title": "EV3.0",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ev3.0",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ev3.5",
+      "title": "EV3.5",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ev3.5",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/exat",
       "title": "EXAT",
       "kind": "entity",
@@ -71485,6 +71709,23 @@
       "degree": 8
     },
     {
+      "id": "30_Entities/Tags/mg",
+      "title": "MG",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/mg",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/mhesi",
       "title": "MHESI",
       "kind": "entity",
@@ -72978,7 +73219,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/oecd",
-      "degree": 16
+      "degree": 17
     },
     {
       "id": "30_Entities/Tags/offences",
@@ -75004,6 +75245,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/quick-wins",
+      "title": "Quick Wins",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/quick-wins",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/r&d-investment",
       "title": "R&D investment",
       "kind": "entity",
@@ -75392,7 +75650,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/reinvent-thailand",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/remittances",
@@ -75835,6 +76093,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/s&p",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/saic-motor-cp",
+      "title": "SAIC Motor-CP",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/saic-motor-cp",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/sandbox",
@@ -81903,7 +82178,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กกร.",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/กกอ.",
@@ -83025,7 +83300,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมควบคุมมลพิษ",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/กรมควบคุมโรค",
@@ -85422,7 +85697,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กองทุนน้ำมันเชื้อเพลิง",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/กองทุนประกันความเสี่ยงลูกจ้าง",
@@ -87853,7 +88128,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เกษตรกร",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/เกษตรกรไทย",
@@ -91933,7 +92208,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ค่าครองชีพ",
-      "degree": 13
+      "degree": 15
     },
     {
       "id": "30_Entities/Tags/ค่าคอมมิชชัน",
@@ -92630,7 +92905,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/คุณภาพน้ำ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/คุณภาพน้ำบริโภค",
@@ -95608,6 +95883,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ชิ้นส่วนในประเทศ",
+      "title": "ชิ้นส่วนในประเทศ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ชิ้นส่วนในประเทศ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ชิ้นส่วนยานยนต์",
       "title": "ชิ้นส่วนยานยนต์",
       "kind": "entity",
@@ -97152,7 +97444,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ดีเซล",
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "30_Entities/Tags/ดีเซล-b7",
@@ -104720,6 +105012,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/แบตเตอรี่",
+      "title": "แบตเตอรี่",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/แบตเตอรี่",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/แบตเตอรี่ลิเธียม",
       "title": "แบตเตอรี่ลิเธียม",
       "kind": "entity",
@@ -105210,7 +105519,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ปตท.",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/ปทุมธานี",
@@ -106417,6 +106726,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ปลากระชัง",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ปลาทู",
+      "title": "ปลาทู",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ปลาทู",
       "degree": 1
     },
     {
@@ -109477,7 +109803,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/พลังงาน",
-      "degree": 28
+      "degree": 29
     },
     {
       "id": "30_Entities/Tags/พลังงานชีวภาพ",
@@ -113696,6 +114022,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/แม่น้ำแม่กลอง",
+      "title": "แม่น้ำแม่กลอง",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/แม่น้ำแม่กลอง",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/แม่น้ำยม",
       "title": "แม่น้ำยม",
       "kind": "entity",
@@ -115087,7 +115430,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รถยนต์ไฟฟ้า",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/รถส่วนกลาง",
@@ -115274,6 +115617,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ร่วมจ่าย",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/รวมไทยสร้างชาติ",
+      "title": "รวมไทยสร้างชาติ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/รวมไทยสร้างชาติ",
       "degree": 1
     },
     {
@@ -115872,6 +116232,23 @@
       "degree": 9
     },
     {
+      "id": "30_Entities/Tags/รัฐบาลผสม",
+      "title": "รัฐบาลผสม",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/รัฐบาลผสม",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/รัฐบาลอนุทิน",
       "title": "รัฐบาลอนุทิน",
       "kind": "entity",
@@ -116175,7 +116552,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ราคาน้ำมัน",
-      "degree": 21
+      "degree": 22
     },
     {
       "id": "30_Entities/Tags/ราคาน้ำมันอากาศยาน",
@@ -116515,7 +116892,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ราชบุรี",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ราชวงศ์",
@@ -118708,7 +119085,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/โลหะหนัก",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/ไลน์แมน",
@@ -122499,7 +122876,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สภาผู้แทนราษฎร",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Tags/สภาพคล่อง",
@@ -127157,7 +127534,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/หอการค้าไทย",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/ห้องปฏิบัติการ",
@@ -127837,7 +128214,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อนุทิน",
-      "degree": 43
+      "degree": 44
     },
     {
       "id": "30_Entities/Tags/อนุทิน-ชาญวีรกูล",
@@ -128075,7 +128452,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อภิปรายไม่ไว้วางใจ",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/อภิสิทธิ์-เวชชาชีวะ",
@@ -135810,7 +136187,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การเมืองและนโยบายรัฐบาล",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Topics/การเมืองและนโยบายเศรษฐกิจ",
@@ -144446,7 +144823,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/พลังงาน",
-      "degree": 28
+      "degree": 29
     },
     {
       "id": "30_Entities/Topics/พลังงาน-กฎหมาย",
@@ -148543,7 +148920,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการค้า",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการค้าปลีก",
@@ -149903,7 +150280,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/สิ่งแวดล้อม",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Topics/สิ่งแวดล้อม-กฎหมาย",
@@ -150889,6 +151266,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/อุตสาหกรรมและมาตรฐาน",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/อุตสาหกรรมและยานยนต์",
+      "title": "อุตสาหกรรมและยานยนต์",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/อุตสาหกรรมและยานยนต์",
       "degree": 1
     },
     {
@@ -153167,7 +153561,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมควบคุมมลพิษ",
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "30_Entities/Units/กรมควบคุมมลพิษ-(ร่วมกับสำนักงานเขตห้วยขวางและกรมธุรกิจพลังงาน)",
@@ -156159,7 +156553,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กองทุนน้ำมันเชื้อเพลิง",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Units/กองทุนบำเหน็จบำนาญข้าราชการ-(กบข.)",
@@ -157808,7 +158202,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/นายกรัฐมนตรี",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Units/บรรษัทประกันสินเชื่ออุตสาหกรรมขนาดย่อม-(บสย.)",
@@ -159273,6 +159667,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Units/สภาหอการค้าแห่งประเทศไทย",
+      "title": "สภาหอการค้าแห่งประเทศไทย",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/สภาหอการค้าแห่งประเทศไทย",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Units/สภาอุตสาหกรรมแห่งประเทศไทย-(fti)",
       "title": "สภาอุตสาหกรรมแห่งประเทศไทย (FTI)",
       "kind": "entity",
@@ -160205,7 +160616,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สำนักงานคณะกรรมการส่งเสริมการลงทุน-(boi)",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Units/สำนักงานคณะกรรมการส่งเสริมการลงทุน-(บีโอไอ)",
@@ -237660,6 +238071,276 @@
     {
       "source": "20_Posts/MOC-aggregator-2026-12-11-commerce-minister-cost-measures",
       "target": "30_Entities/Sectors/พลังงานชีวภาพ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-12-anutin-survives-censure-utn-quits",
+      "target": "30_Entities/Units/นายกรัฐมนตรี",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-12-anutin-survives-censure-utn-quits",
+      "target": "30_Entities/Topics/การเมืองและนโยบายรัฐบาล",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-12-anutin-survives-censure-utn-quits",
+      "target": "30_Entities/Tags/อภิปรายไม่ไว้วางใจ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-12-anutin-survives-censure-utn-quits",
+      "target": "30_Entities/Tags/อนุทิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-12-anutin-survives-censure-utn-quits",
+      "target": "30_Entities/Tags/รัฐบาลผสม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-12-anutin-survives-censure-utn-quits",
+      "target": "30_Entities/Tags/รวมไทยสร้างชาติ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-12-anutin-survives-censure-utn-quits",
+      "target": "30_Entities/Tags/พลังงาน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-12-anutin-survives-censure-utn-quits",
+      "target": "30_Entities/Tags/สภาผู้แทนราษฎร",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-12-anutin-survives-censure-utn-quits",
+      "target": "30_Entities/Sectors/พลังงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-12-anutin-survives-censure-utn-quits",
+      "target": "30_Entities/Sectors/การลงทุนและตลาดทุน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-12-diesel-cut-070",
+      "target": "30_Entities/Units/กองทุนน้ำมันเชื้อเพลิง",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-12-diesel-cut-070",
+      "target": "30_Entities/Topics/พลังงาน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-12-diesel-cut-070",
+      "target": "30_Entities/Tags/ราคาน้ำมัน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-12-diesel-cut-070",
+      "target": "30_Entities/Tags/ดีเซล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-12-diesel-cut-070",
+      "target": "30_Entities/Tags/b20",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-12-diesel-cut-070",
+      "target": "30_Entities/Tags/กองทุนน้ำมันเชื้อเพลิง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-12-diesel-cut-070",
+      "target": "30_Entities/Tags/ค่าครองชีพ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-12-diesel-cut-070",
+      "target": "30_Entities/Tags/ปตท.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-12-diesel-cut-070",
+      "target": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-12-diesel-cut-070",
+      "target": "30_Entities/Sectors/เกษตร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/ENERGY-aggregator-2026-12-12-diesel-cut-070",
+      "target": "30_Entities/Sectors/พลังงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TCC-aggregator-2026-12-12-thai-chamber-steady-policy",
+      "target": "30_Entities/Units/สภาหอการค้าแห่งประเทศไทย",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/TCC-aggregator-2026-12-12-thai-chamber-steady-policy",
+      "target": "30_Entities/Topics/เศรษฐกิจและการค้า",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/TCC-aggregator-2026-12-12-thai-chamber-steady-policy",
+      "target": "30_Entities/Tags/หอการค้าไทย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TCC-aggregator-2026-12-12-thai-chamber-steady-policy",
+      "target": "30_Entities/Tags/กกร.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TCC-aggregator-2026-12-12-thai-chamber-steady-policy",
+      "target": "30_Entities/Tags/quick-wins",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TCC-aggregator-2026-12-12-thai-chamber-steady-policy",
+      "target": "30_Entities/Tags/reinvent-thailand",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TCC-aggregator-2026-12-12-thai-chamber-steady-policy",
+      "target": "30_Entities/Tags/ค่าครองชีพ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TCC-aggregator-2026-12-12-thai-chamber-steady-policy",
+      "target": "30_Entities/Tags/oecd",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TCC-aggregator-2026-12-12-thai-chamber-steady-policy",
+      "target": "30_Entities/Tags/เกษตรกร",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TCC-aggregator-2026-12-12-thai-chamber-steady-policy",
+      "target": "30_Entities/Sectors/เกษตร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TCC-aggregator-2026-12-12-thai-chamber-steady-policy",
+      "target": "30_Entities/Sectors/sme",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TCC-aggregator-2026-12-12-thai-chamber-steady-policy",
+      "target": "30_Entities/Sectors/การลงทุนและตลาดทุน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TCC-aggregator-2026-12-12-thai-chamber-steady-policy",
+      "target": "30_Entities/Sectors/เกษตรกร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PCD-aggregator-2026-12-12-mae-klong-heavy-metals",
+      "target": "30_Entities/Units/กรมควบคุมมลพิษ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/PCD-aggregator-2026-12-12-mae-klong-heavy-metals",
+      "target": "30_Entities/Topics/สิ่งแวดล้อม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/PCD-aggregator-2026-12-12-mae-klong-heavy-metals",
+      "target": "30_Entities/Tags/กรมควบคุมมลพิษ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PCD-aggregator-2026-12-12-mae-klong-heavy-metals",
+      "target": "30_Entities/Tags/แม่น้ำแม่กลอง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PCD-aggregator-2026-12-12-mae-klong-heavy-metals",
+      "target": "30_Entities/Tags/โลหะหนัก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PCD-aggregator-2026-12-12-mae-klong-heavy-metals",
+      "target": "30_Entities/Tags/ปลาทู",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PCD-aggregator-2026-12-12-mae-klong-heavy-metals",
+      "target": "30_Entities/Tags/คุณภาพน้ำ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PCD-aggregator-2026-12-12-mae-klong-heavy-metals",
+      "target": "30_Entities/Tags/ราชบุรี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOI-aggregator-2026-12-12-mg-ev-production-obligation",
+      "target": "30_Entities/Units/สำนักงานคณะกรรมการส่งเสริมการลงทุน-(boi)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/BOI-aggregator-2026-12-12-mg-ev-production-obligation",
+      "target": "30_Entities/Topics/อุตสาหกรรมและยานยนต์",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/BOI-aggregator-2026-12-12-mg-ev-production-obligation",
+      "target": "30_Entities/Tags/ev3.0",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOI-aggregator-2026-12-12-mg-ev-production-obligation",
+      "target": "30_Entities/Tags/ev3.5",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOI-aggregator-2026-12-12-mg-ev-production-obligation",
+      "target": "30_Entities/Tags/รถยนต์ไฟฟ้า",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOI-aggregator-2026-12-12-mg-ev-production-obligation",
+      "target": "30_Entities/Tags/mg",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOI-aggregator-2026-12-12-mg-ev-production-obligation",
+      "target": "30_Entities/Tags/saic-motor-cp",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOI-aggregator-2026-12-12-mg-ev-production-obligation",
+      "target": "30_Entities/Tags/ชิ้นส่วนในประเทศ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOI-aggregator-2026-12-12-mg-ev-production-obligation",
+      "target": "30_Entities/Tags/แบตเตอรี่",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOI-aggregator-2026-12-12-mg-ev-production-obligation",
+      "target": "30_Entities/Sectors/ยานยนต์ไฟฟ้า",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOI-aggregator-2026-12-12-mg-ev-production-obligation",
+      "target": "30_Entities/Sectors/ชิ้นส่วนยานยนต์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOI-aggregator-2026-12-12-mg-ev-production-obligation",
+      "target": "30_Entities/Sectors/แบตเตอรี่",
       "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
