@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-12T13:00:06.646Z",
+  "generated_at": "2026-12-13T11:00:04.610Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 8852,
-    "edges": 15259,
+    "nodes": 8870,
+    "edges": 15299,
     "unresolved": 0,
     "by_kind": {
-      "case": 2007,
-      "entity": 6845
+      "case": 2011,
+      "entity": 6859
     },
     "by_entity_group": {
-      "ภาคส่วน": 596,
-      "แท็ก": 4430,
+      "ภาคส่วน": 600,
+      "แท็ก": 4437,
       "หมวด": 1195,
-      "หน่วย": 624
+      "หน่วย": 627
     },
     "by_label": {
-      "เผยแพร่โดย": 1980,
-      "อยู่ในหมวด": 1994,
-      "แท็ก": 9682,
-      "เกี่ยวข้องกับภาคส่วน": 1603
+      "เผยแพร่โดย": 1984,
+      "อยู่ในหมวด": 1998,
+      "แท็ก": 9705,
+      "เกี่ยวข้องกับภาคส่วน": 1612
     }
   },
   "unresolved_samples": [],
@@ -5240,6 +5240,29 @@
       "excerpt": "สถานเอกอัครราชทูตยูเครนประจำประเทศไทยจัดงาน Ukrainian Fashion Days เป็นครั้งแรกในกรุงเทพมหานครเมื่อวันที่ 8 ธันวาคม 2569 โดยได้รับการสนับสนุนจากกรุงเทพมหานคร หรือ กทม. มีนายชัชชาติ สิทธิพันธุ์ ผู้ว่าราชการกรุงเทพมหานคร เ",
       "path": "20_Posts/BMA-aggregator-2026-12-08-ukrainian-fashion-days-bangkok",
       "degree": 7
+    },
+    {
+      "id": "20_Posts/BMA-aggregator-2026-12-13-bangkok-wfh-dec-14-15",
+      "title": "กทม. ขอหน่วยงานรัฐและเอกชนพิจารณาทำงานที่บ้าน 14–15 ธ.ค. รับมือฝุ่น PM2.5 ที่คาดว่าจะสูงขึ้นวันที่ 16 ธ.ค.",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-13",
+      "case_id": "BMA-aggregator-2026-12-13-bangkok-wfh-dec-14-15",
+      "crime_type": "สิ่งแวดล้อม",
+      "bureau": "สำนักงานปลัดกรุงเทพมหานคร",
+      "area": "",
+      "status": "",
+      "tags": [
+        "PM2.5",
+        "ฝุ่นละออง",
+        "ทำงานที่บ้าน",
+        "กรุงเทพมหานคร",
+        "ชัชชาติ"
+      ],
+      "excerpt": "กรุงเทพมหานคร (กทม.) ออกประกาศขอความร่วมมือให้หน่วยงานภาครัฐ บริษัทเอกชน และสถานศึกษา พิจารณาจัดให้บุคลากรทำงานที่บ้านในวันที่ 14 และ 15 ธันวาคม 2569 เพื่อลดปริมาณการจราจรและการปล่อยมลพิษทางอากาศ ก่อนที่ค่าฝุ่นละอองขนาดเ",
+      "path": "20_Posts/BMA-aggregator-2026-12-13-bangkok-wfh-dec-14-15",
+      "degree": 9
     },
     {
       "id": "20_Posts/BMA-nationthailand-2026-10-07-bangkok-100bn-flood-defence-plan",
@@ -28032,6 +28055,30 @@
       "degree": 11
     },
     {
+      "id": "20_Posts/MOT-aggregator-2026-12-13-nongkhai-vientiane-rail-bridge",
+      "title": "รฟท. ส่งแบบสะพานรถไฟข้ามโขงหนองคาย–เวียงจันทน์ให้ลาวพิจารณา หนุนเชื่อมรถไฟลาว–จีน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-13",
+      "case_id": "MOT-aggregator-2026-12-13-nongkhai-vientiane-rail-bridge",
+      "crime_type": "คมนาคมและโลจิสติกส์",
+      "bureau": "การรถไฟแห่งประเทศไทย",
+      "area": "",
+      "status": "",
+      "tags": [
+        "รถไฟ",
+        "สะพานข้ามโขง",
+        "หนองคาย",
+        "เวียงจันทน์",
+        "ไทย-ลาว-จีน",
+        "โลจิสติกส์"
+      ],
+      "excerpt": "การรถไฟแห่งประเทศไทย (รฟท.) ดำเนินการออกแบบรายละเอียดสะพานรถไฟแห่งใหม่ข้ามแม่น้ำโขงระหว่างจังหวัดหนองคายกับนครหลวงเวียงจันทน์เสร็จเรียบร้อย และส่งเอกสารทางเทคนิคให้หน่วยงานของ สปป.ลาว พิจารณาประเมินความเป็นไปได้ทั้งด้านว",
+      "path": "20_Posts/MOT-aggregator-2026-12-13-nongkhai-vientiane-rail-bridge",
+      "degree": 10
+    },
+    {
       "id": "20_Posts/MOT-dlt.go.th-2026-08-18-dlt-traffic-ticket-tax-renewal-policy-august-2026",
       "title": "สตช. จับมือกรมการขนส่งทางบก เชื่อมข้อมูลใบสั่งจราจรรูปแบบใหม่ ค้างชำระไม่ได้ป้ายภาษี เริ่มบังคับใช้ 1 สิงหาคม 2569",
       "kind": "case",
@@ -28759,6 +28806,30 @@
       "excerpt": "การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย หรือ รฟม. ประกาศเมื่อวันที่ 8 ธันวาคม 2569 ร่วมกับบริษัททางด่วนและรถไฟฟ้ากรุงเทพ จำกัด (มหาชน) บริษัทรถไฟฟ้า กรุงเทพฯ โมโนเรลฝั่งตะวันออก และบริษัทรถไฟฟ้าโมโนเรลฝั่งเหนือ ว่าจะเปิดให้ประ",
       "path": "20_Posts/MRTA-aggregator-2026-12-08-mrt-free-rides-dec16-royal-cremation",
       "degree": 13
+    },
+    {
+      "id": "20_Posts/MSDHS-aggregator-2026-12-13-clean-air-rooms-expand",
+      "title": "รัฐบาลขยายห้องปลอดฝุ่นแบบบูรณาการ ปกป้องเด็กและผู้สูงอายุ นำร่องศูนย์สวัสดิการที่เชียงใหม่และลำปาง",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-13",
+      "case_id": "MSDHS-aggregator-2026-12-13-clean-air-rooms-expand",
+      "crime_type": "สิ่งแวดล้อม",
+      "bureau": "โฆษกรัฐบาล",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ห้องปลอดฝุ่น",
+        "PM2.5",
+        "กลุ่มเปราะบาง",
+        "พม.",
+        "อว.",
+        "เชียงใหม่"
+      ],
+      "excerpt": "กัปตันภัทรรัศมิ์ ทองสลวยกร รองโฆษกรัฐบาล แถลงเมื่อวันที่ 12 ธันวาคม 2569 ว่ารัฐบาลกำลังขยายโครงการห้องปลอดฝุ่นแบบบูรณาการ เพื่อคุ้มครองกลุ่มเปราะบาง โดยเฉพาะเด็กและผู้สูงอายุ จากผลกระทบของฝุ่นละอองขนาดเล็ก PM2.5 โครงการน",
+      "path": "20_Posts/MSDHS-aggregator-2026-12-13-clean-air-rooms-expand",
+      "degree": 10
     },
     {
       "id": "20_Posts/msdhs-child-youth-plan3-approved-20260630",
@@ -33618,6 +33689,30 @@
       "excerpt": "สภาผู้แทนราษฎรลงมติไว้วางใจนายกรัฐมนตรีอนุทิน ชาญวีรกูล ซึ่งดำรงตำแหน่งรัฐมนตรีว่าการกระทรวงมหาดไทยด้วย เมื่อวันที่ 11 ธันวาคม 2569 ด้วยคะแนนเห็นชอบ 346 เสียง ไม่เห็นชอบ 148 เสียง และงดออกเสียง 5 เสียง ภายใต้การเป็นประธา",
       "path": "20_Posts/PMO-aggregator-2026-12-12-anutin-survives-censure-utn-quits",
       "degree": 10
+    },
+    {
+      "id": "20_Posts/PMO-aggregator-2026-12-13-myanmar-mineral-import-ban",
+      "title": "ไทยคุมเข้มนำเข้าแร่และสินค้าเกษตรจากเมียนมา ใช้ภาพดาวเทียม THEOS-2 พบพื้นที่ต้องสงสัย 60 แห่ง ยืนยันเป็นเหมือง 32 แห่ง",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-13",
+      "case_id": "PMO-aggregator-2026-12-13-myanmar-mineral-import-ban",
+      "crime_type": "สิ่งแวดล้อม",
+      "bureau": "รองนายกรัฐมนตรี (ยอดยุทธ วงศ์สวัสดิ์)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "มลพิษข้ามพรมแดน",
+        "แร่",
+        "เมียนมา",
+        "สารหนู",
+        "THEOS-2",
+        "นำเข้า"
+      ],
+      "excerpt": "นายยอดยุทธ วงศ์สวัสดิ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม เป็นประธานการประชุมเรื่องมลพิษข้ามพรมแดนในภาคเหนือของไทยเมื่อวันที่ 11 ธันวาคม 2569 ผู้เข้าร่วมประกอบด้วยนายเจษฎ์ ไท",
+      "path": "20_Posts/PMO-aggregator-2026-12-13-myanmar-mineral-import-ban",
+      "degree": 11
     },
     {
       "id": "20_Posts/PMO-bangkokbiznews-2026-09-22-cabinet-reshuffle-8-ministries",
@@ -48994,7 +49089,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตรและอาหาร",
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "30_Entities/Sectors/เกษตรและอาหารแปรรูป",
@@ -49368,6 +49463,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/คมนาคมระบบราง",
+      "degree": 2
+    },
+    {
+      "id": "30_Entities/Sectors/คมนาคมและโลจิสติกส์",
+      "title": "คมนาคมและโลจิสติกส์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/คมนาคมและโลจิสติกส์",
       "degree": 2
     },
     {
@@ -51187,6 +51299,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/นโยบายสาธารณะ",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/นวัตกรรมและเทคโนโลยี",
+      "title": "นวัตกรรมและเทคโนโลยี",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/นวัตกรรมและเทคโนโลยี",
       "degree": 1
     },
     {
@@ -54250,6 +54379,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Sectors/เศรษฐกิจและการค้า",
+      "title": "เศรษฐกิจและการค้า",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/เศรษฐกิจและการค้า",
+      "degree": 2
+    },
+    {
       "id": "30_Entities/Sectors/เศรษฐกิจสร้างสรรค์",
       "title": "เศรษฐกิจสร้างสรรค์",
       "kind": "entity",
@@ -54570,7 +54716,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สาธารณสุข",
-      "degree": 16
+      "degree": 18
     },
     {
       "id": "30_Entities/Sectors/สาธารณสุขดิจิทัล",
@@ -55676,6 +55822,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/อุตสาหกรรมรีไซเคิล",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Sectors/อุตสาหกรรมและยานยนต์",
+      "title": "อุตสาหกรรมและยานยนต์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/อุตสาหกรรมและยานยนต์",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/อุตสาหกรรมสร้างสรรค์",
@@ -74324,7 +74487,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/pm2.5",
-      "degree": 16
+      "degree": 18
     },
     {
       "id": "30_Entities/Tags/pmi",
@@ -79424,6 +79587,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/the-world-ends",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/theos-2",
+      "title": "THEOS-2",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/theos-2",
       "degree": 1
     },
     {
@@ -85102,7 +85282,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรุงเทพมหานคร",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "30_Entities/Tags/กรุงเทพฯ",
@@ -85272,7 +85452,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กลุ่มเปราะบาง",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/กลุ่มภัทร",
@@ -95574,7 +95754,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ชัชชาติ",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/ชัชชาติ-สิทธิพันธุ์",
@@ -96186,7 +96366,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เชียงใหม่",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/เชียร์ลีดดิ้ง",
@@ -99980,6 +100160,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ทำงานที่บ้าน",
+      "title": "ทำงานที่บ้าน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ทำงานที่บ้าน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ทำงานแทนค่าปรับ",
       "title": "ทำงานแทนค่าปรับ",
       "kind": "entity",
@@ -100929,7 +101126,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ไทย-ลาว-จีน",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ไทย-สเปน",
@@ -102833,7 +103030,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/นำเข้า",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/นำเข้าสินค้าเกษตร",
@@ -108664,7 +108861,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ฝุ่นละออง",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/เฝ้าระวัง",
@@ -109225,7 +109422,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/พม.",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/พม่า",
@@ -112625,7 +112822,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/มลพิษข้ามพรมแดน",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/มลพิษทางน้ำข้ามพรมแดน",
@@ -113832,7 +114029,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เมียนมา",
-      "degree": 17
+      "degree": 18
     },
     {
       "id": "30_Entities/Tags/เมียวดี",
@@ -115192,7 +115389,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รถไฟ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/รถไฟความเร็วสูง-3-สนามบิน",
@@ -117354,6 +117551,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/แร่",
+      "title": "แร่",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/แร่",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/แร็กโตพามีน",
       "title": "แร็กโตพามีน",
       "kind": "entity",
@@ -119051,7 +119265,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/โลจิสติกส์",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/โลมาอิรวดี",
@@ -120327,6 +120541,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/เวลเนส",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/เวียงจันทน์",
+      "title": "เวียงจันทน์",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เวียงจันทน์",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/เวียดนาม",
@@ -124375,6 +124606,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/สะพานข้ามโขง",
+      "title": "สะพานข้ามโขง",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/สะพานข้ามโขง",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/สะพานเชียงแมน-หลวงพระบาง",
       "title": "สะพานเชียงแมน-หลวงพระบาง",
       "kind": "entity",
@@ -125239,7 +125487,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สารหนู",
-      "degree": 27
+      "degree": 28
     },
     {
       "id": "30_Entities/Tags/สารหนูปนเปื้อน",
@@ -127061,6 +127309,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/หนองคาย",
+      "title": "หนองคาย",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/หนองคาย",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/หนองหาน",
       "title": "หนองหาน",
       "kind": "entity",
@@ -127552,6 +127817,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/ห้องปฏิบัติการ",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/ห้องปลอดฝุ่น",
+      "title": "ห้องปลอดฝุ่น",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ห้องปลอดฝุ่น",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/หัวจ่ายน้ำมัน",
@@ -128673,7 +128955,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อว.",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Tags/อวกาศ",
@@ -138499,7 +138781,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/คมนาคมและโลจิสติกส์",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Topics/ครม.-ต่ออายุยกเว้นค่าธรรมเนียมโรงงานชายแดนใต้อีก-5-ปี",
@@ -150280,7 +150562,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/สิ่งแวดล้อม",
-      "degree": 2
+      "degree": 5
     },
     {
       "id": "30_Entities/Topics/สิ่งแวดล้อม-กฎหมาย",
@@ -157046,7 +157328,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/การรถไฟแห่งประเทศไทย",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Units/การรถไฟแห่งประเทศไทย-(srt)",
@@ -157590,6 +157872,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/โครงการ-th-ai-passport-(ติดตามโดย-ปชป.)",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Units/โฆษกรัฐบาล",
+      "title": "โฆษกรัฐบาล",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/โฆษกรัฐบาล",
       "degree": 1
     },
     {
@@ -159001,6 +159300,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/รฟม-ครม",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Units/รองนายกรัฐมนตรี-(ยอดยุทธ-วงศ์สวัสดิ์)",
+      "title": "รองนายกรัฐมนตรี (ยอดยุทธ วงศ์สวัสดิ์)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/รองนายกรัฐมนตรี-(ยอดยุทธ-วงศ์สวัสดิ์)",
       "degree": 1
     },
     {
@@ -161059,6 +161375,23 @@
       "excerpt": "",
       "path": "30_Entities/Units/สำนักงานปลัดกระทรวงแรงงาน",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Units/สำนักงานปลัดกรุงเทพมหานคร",
+      "title": "สำนักงานปลัดกรุงเทพมหานคร",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/สำนักงานปลัดกรุงเทพมหานคร",
+      "degree": 1
     },
     {
       "id": "30_Entities/Units/สำนักงานปลัดสำนักนายกรัฐมนตรี",
@@ -238341,6 +238674,206 @@
     {
       "source": "20_Posts/BOI-aggregator-2026-12-12-mg-ev-production-obligation",
       "target": "30_Entities/Sectors/แบตเตอรี่",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-13-bangkok-wfh-dec-14-15",
+      "target": "30_Entities/Units/สำนักงานปลัดกรุงเทพมหานคร",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-13-bangkok-wfh-dec-14-15",
+      "target": "30_Entities/Topics/สิ่งแวดล้อม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-13-bangkok-wfh-dec-14-15",
+      "target": "30_Entities/Tags/pm2.5",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-13-bangkok-wfh-dec-14-15",
+      "target": "30_Entities/Tags/ฝุ่นละออง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-13-bangkok-wfh-dec-14-15",
+      "target": "30_Entities/Tags/ทำงานที่บ้าน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-13-bangkok-wfh-dec-14-15",
+      "target": "30_Entities/Tags/กรุงเทพมหานคร",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-13-bangkok-wfh-dec-14-15",
+      "target": "30_Entities/Tags/ชัชชาติ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-13-bangkok-wfh-dec-14-15",
+      "target": "30_Entities/Sectors/สาธารณสุข",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-13-bangkok-wfh-dec-14-15",
+      "target": "30_Entities/Sectors/คมนาคมและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-13-myanmar-mineral-import-ban",
+      "target": "30_Entities/Units/รองนายกรัฐมนตรี-(ยอดยุทธ-วงศ์สวัสดิ์)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-13-myanmar-mineral-import-ban",
+      "target": "30_Entities/Topics/สิ่งแวดล้อม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-13-myanmar-mineral-import-ban",
+      "target": "30_Entities/Tags/มลพิษข้ามพรมแดน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-13-myanmar-mineral-import-ban",
+      "target": "30_Entities/Tags/แร่",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-13-myanmar-mineral-import-ban",
+      "target": "30_Entities/Tags/เมียนมา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-13-myanmar-mineral-import-ban",
+      "target": "30_Entities/Tags/สารหนู",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-13-myanmar-mineral-import-ban",
+      "target": "30_Entities/Tags/theos-2",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-13-myanmar-mineral-import-ban",
+      "target": "30_Entities/Tags/นำเข้า",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-13-myanmar-mineral-import-ban",
+      "target": "30_Entities/Sectors/เกษตรและอาหาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-13-myanmar-mineral-import-ban",
+      "target": "30_Entities/Sectors/เศรษฐกิจและการค้า",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-13-myanmar-mineral-import-ban",
+      "target": "30_Entities/Sectors/อุตสาหกรรมและยานยนต์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MSDHS-aggregator-2026-12-13-clean-air-rooms-expand",
+      "target": "30_Entities/Units/โฆษกรัฐบาล",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MSDHS-aggregator-2026-12-13-clean-air-rooms-expand",
+      "target": "30_Entities/Topics/สิ่งแวดล้อม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MSDHS-aggregator-2026-12-13-clean-air-rooms-expand",
+      "target": "30_Entities/Tags/ห้องปลอดฝุ่น",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MSDHS-aggregator-2026-12-13-clean-air-rooms-expand",
+      "target": "30_Entities/Tags/pm2.5",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MSDHS-aggregator-2026-12-13-clean-air-rooms-expand",
+      "target": "30_Entities/Tags/กลุ่มเปราะบาง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MSDHS-aggregator-2026-12-13-clean-air-rooms-expand",
+      "target": "30_Entities/Tags/พม.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MSDHS-aggregator-2026-12-13-clean-air-rooms-expand",
+      "target": "30_Entities/Tags/อว.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MSDHS-aggregator-2026-12-13-clean-air-rooms-expand",
+      "target": "30_Entities/Tags/เชียงใหม่",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MSDHS-aggregator-2026-12-13-clean-air-rooms-expand",
+      "target": "30_Entities/Sectors/สาธารณสุข",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MSDHS-aggregator-2026-12-13-clean-air-rooms-expand",
+      "target": "30_Entities/Sectors/นวัตกรรมและเทคโนโลยี",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-13-nongkhai-vientiane-rail-bridge",
+      "target": "30_Entities/Units/การรถไฟแห่งประเทศไทย",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-13-nongkhai-vientiane-rail-bridge",
+      "target": "30_Entities/Topics/คมนาคมและโลจิสติกส์",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-13-nongkhai-vientiane-rail-bridge",
+      "target": "30_Entities/Tags/รถไฟ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-13-nongkhai-vientiane-rail-bridge",
+      "target": "30_Entities/Tags/สะพานข้ามโขง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-13-nongkhai-vientiane-rail-bridge",
+      "target": "30_Entities/Tags/หนองคาย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-13-nongkhai-vientiane-rail-bridge",
+      "target": "30_Entities/Tags/เวียงจันทน์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-13-nongkhai-vientiane-rail-bridge",
+      "target": "30_Entities/Tags/ไทย-ลาว-จีน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-13-nongkhai-vientiane-rail-bridge",
+      "target": "30_Entities/Tags/โลจิสติกส์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-13-nongkhai-vientiane-rail-bridge",
+      "target": "30_Entities/Sectors/คมนาคมและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-13-nongkhai-vientiane-rail-bridge",
+      "target": "30_Entities/Sectors/เศรษฐกิจและการค้า",
       "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
