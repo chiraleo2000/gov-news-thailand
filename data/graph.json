@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-14T13:00:05.843Z",
+  "generated_at": "2026-12-15T11:00:09.093Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 8898,
-    "edges": 15366,
+    "nodes": 8926,
+    "edges": 15426,
     "unresolved": 0,
     "by_kind": {
-      "case": 2017,
-      "entity": 6881
+      "case": 2023,
+      "entity": 6903
     },
     "by_entity_group": {
-      "ภาคส่วน": 608,
-      "แท็ก": 4446,
-      "หมวด": 1196,
-      "หน่วย": 631
+      "ภาคส่วน": 612,
+      "แท็ก": 4457,
+      "หมวด": 1197,
+      "หน่วย": 637
     },
     "by_label": {
-      "เผยแพร่โดย": 1990,
-      "อยู่ในหมวด": 2004,
-      "แท็ก": 9737,
-      "เกี่ยวข้องกับภาคส่วน": 1635
+      "เผยแพร่โดย": 1996,
+      "อยู่ในหมวด": 2010,
+      "แท็ก": 9765,
+      "เกี่ยวข้องกับภาคส่วน": 1655
     }
   },
   "unresolved_samples": [],
@@ -5861,6 +5861,29 @@
       "excerpt": "บางกอกโพสต์รายงานเมื่อวันที่ 5 ธันวาคม 2569 ว่า นายวิทัย รัตนากร ผู้ว่าการธนาคารแห่งประเทศไทย กล่าวภายหลังเป็นประธานพิธีเปิดงาน Thailand Smart Money Bangkok ครั้งที่ 17 เมื่อวันศุกร์ที่ 4 ธันวาคม ว่า ธปท. จะขยายบทบาทในกา",
       "path": "20_Posts/BOT-aggregator-2026-12-05-data-exchange-sme-credit-debt-relief-2027",
       "degree": 12
+    },
+    {
+      "id": "20_Posts/BOT-aggregator-2026-12-15-governor-grey-money",
+      "title": "ผู้ว่าการ ธปท. ชี้เครือข่ายเงินสีเทาและการทุจริตเป็นภัยโครงสร้างต่อเศรษฐกิจ ย้ำเร่งแก้หนี้ครัวเรือนและการเข้าถึงสินเชื่อ",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-15",
+      "case_id": "BOT-aggregator-2026-12-15-governor-grey-money",
+      "crime_type": "การเงินและการธนาคาร",
+      "bureau": "ผู้ว่าการธนาคารแห่งประเทศไทย",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ธนาคารแห่งประเทศไทย",
+        "เงินสีเทา",
+        "การทุจริต",
+        "หนี้ครัวเรือน",
+        "สินเชื่อ SME"
+      ],
+      "excerpt": "นายวิทัย รัตนากร ผู้ว่าการธนาคารแห่งประเทศไทย ให้ความเห็นอย่างตรงไปตรงมาเกี่ยวกับการทุจริตและเครือข่ายการเงินที่ผิดกฎหมายในประเทศไทย ผ่านวิดีโอที่มติชนสุดสัปดาห์เผยแพร่ทางเฟซบุ๊ก และมีรายงานโดยพัทยาเมล์เมื่อวันที่ 15 ธัน",
+      "path": "20_Posts/BOT-aggregator-2026-12-15-governor-grey-money",
+      "degree": 10
     },
     {
       "id": "20_Posts/bot-baht-stability-2026-06-18-a1b2c3d4",
@@ -25228,6 +25251,29 @@
       "degree": 12
     },
     {
+      "id": "20_Posts/MOF-aggregator-2026-12-15-medium-term-fiscal-plan",
+      "title": "คณะกรรมการนโยบายการคลังเห็นชอบแผนการคลังปี 2571-2574 ไม่จำเป็นต้องขึ้น VAT ปี 2571 มุ่งลดขาดดุลต่ำกว่า 3% ของ GDP ภายในปี 2572",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-15",
+      "case_id": "MOF-aggregator-2026-12-15-medium-term-fiscal-plan",
+      "crime_type": "การคลังและงบประมาณ",
+      "bureau": "กระทรวงการคลัง (แผนการคลังระยะปานกลาง)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "แผนการคลังระยะปานกลาง",
+        "VAT",
+        "ขาดดุลการคลัง",
+        "หนี้สาธารณะ",
+        "คณะกรรมการนโยบายการคลัง"
+      ],
+      "excerpt": "คณะกรรมการนโยบายการเงินการคลังของรัฐ ซึ่งมีนายกรัฐมนตรีเป็นประธาน ประชุมที่ทำเนียบรัฐบาลเมื่อวันจันทร์ที่ 14 ธันวาคม 2569 และเห็นชอบในหลักการต่อร่างแผนการคลังระยะปานกลางสำหรับปีงบประมาณ 2571 ถึง 2574 ก่อนนำเสนอคณะรัฐมนตร",
+      "path": "20_Posts/MOF-aggregator-2026-12-15-medium-term-fiscal-plan",
+      "degree": 10
+    },
+    {
       "id": "20_Posts/MOF-customs.go.th-2026-08-19-bangkok-customs-office-inspection-policy",
       "title": "รักษาการที่ปรึกษาด้านพัฒนาการจัดเก็บภาษี กรมศุลกากร ตรวจเยี่ยมมอบนโยบายสำนักงานศุลกากรกรุงเทพ",
       "kind": "case",
@@ -26504,6 +26550,28 @@
       "excerpt": "นายพิเชษฐ์ ทองพันธ์ รองปลัดกระทรวงแรงงาน เป็นประธานการประชุมคณะทำงานติดตามผลการดำเนินการตามข้อเรียกร้องวันแรงงานแห่งชาติ ประจำปี 2569 ครั้งที่ 2/2569 เมื่อ 25 พฤศจิกายน 2569 ที่กระทรวงแรงงาน โดยมีผู้บริหารหน่วยงานในสังกั",
       "path": "20_Posts/MOL-aggregator-2026-11-25-mol-tracks-7-labour-day-2026-demands-ilo-87-98-employee-risk-fund-overtime-rules-nov25",
       "degree": 11
+    },
+    {
+      "id": "20_Posts/MOL-aggregator-2026-12-15-dec16-holiday-private-sector",
+      "title": "ศูนย์ต่อต้านข่าวปลอมชี้ ข่าวเอกชนต้องปิดทั้งหมด 16 ธ.ค. เป็นเท็จ กรมคุ้มครองแรงงานเพียงขอความร่วมมือ",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-15",
+      "case_id": "MOL-aggregator-2026-12-15-dec16-holiday-private-sector",
+      "crime_type": "แรงงานและสวัสดิการสังคม",
+      "bureau": "กรมคุ้มครองแรงงาน",
+      "area": "",
+      "status": "",
+      "tags": [
+        "วันหยุดพิเศษ 16 ธันวาคม",
+        "ศูนย์ต่อต้านข่าวปลอม",
+        "กรมคุ้มครองแรงงาน",
+        "พ.ร.บ.คุ้มครองแรงงาน"
+      ],
+      "excerpt": "ศูนย์ต่อต้านข่าวปลอม อ้างอิงข้อมูลจากกรมคุ้มครองแรงงานและสวัสดิการสังคม กระทรวงแรงงาน ชี้แจงเมื่อวันที่ 15 ธันวาคม 2569 ว่าข้อความที่แพร่หลายในโซเชียลมีเดียซึ่งอ้างว่ารัฐบาลสั่งให้บริษัทเอกชนและธุรกิจทั่วประเทศต้องปิดทำก",
+      "path": "20_Posts/MOL-aggregator-2026-12-15-dec16-holiday-private-sector",
+      "degree": 8
     },
     {
       "id": "20_Posts/mol-asean-labour-ministers-29-2026-07-07",
@@ -33830,6 +33898,74 @@
       "excerpt": "นายผยง ศรีวณิช ประธานสมาคมธนาคารไทย แสดงการสนับสนุน 7 อุตสาหกรรมเป้าหมายภายใต้ยุทธศาสตร์ Reinvent Thailand ของรัฐบาล โดยมีเป้าหมายสร้างเครื่องยนต์การเติบโตใหม่ ดึงดูดการลงทุน และยกระดับความสามารถในการแข่งขันระยะยาว เขาระ",
       "path": "20_Posts/PMO-aggregator-2026-12-14-gorOrOr-seven-industries",
       "degree": 16
+    },
+    {
+      "id": "20_Posts/PMO-aggregator-2026-12-15-reinvent-thailand-roadmap",
+      "title": "รัฐบาล-เอกชนตั้งเป้า 5.374 ล้านล้านบาทใน 7 อุตสาหกรรมภายในปี 2573 ขณะสินเชื่อ SME หดตัว",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-15",
+      "case_id": "PMO-aggregator-2026-12-15-reinvent-thailand-roadmap",
+      "crime_type": "เศรษฐกิจและการค้า",
+      "bureau": "นายกรัฐมนตรี (Reinvent Thailand)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "Reinvent Thailand",
+        "7 อุตสาหกรรม",
+        "SME",
+        "สินเชื่อ",
+        "การลงทุน"
+      ],
+      "excerpt": "รัฐบาลและภาคเอกชนกำหนดเป้าหมายร่วมกันให้มูลค่าตลาดของ 7 อุตสาหกรรมเป้าหมายรวม 5.374 ล้านล้านบาทภายในปี 2573 เพื่อสนับสนุนเป้าหมายระดับชาติที่ต้องการยกการลงทุนรวมเป็นร้อยละ 30 ของผลิตภัณฑ์มวลรวมในประเทศ นายกรัฐมนตรีอนุทิน",
+      "path": "20_Posts/PMO-aggregator-2026-12-15-reinvent-thailand-roadmap",
+      "degree": 13
+    },
+    {
+      "id": "20_Posts/PMO-aggregator-2026-12-15-tourist-fee-b450",
+      "title": "ครม. อนุมัติเก็บค่าธรรมเนียมนักท่องเที่ยวต่างชาติ 450 บาทต่อคนต่อครั้งที่เดินทางเข้า",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-15",
+      "case_id": "PMO-aggregator-2026-12-15-tourist-fee-b450",
+      "crime_type": "การท่องเที่ยวและการต่างประเทศ",
+      "bureau": "คณะรัฐมนตรี (ค่าธรรมเนียมนักท่องเที่ยว)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ค่าธรรมเนียมนักท่องเที่ยว",
+        "450 บาท",
+        "ครม.",
+        "คณะกรรมการนโยบายการท่องเที่ยวแห่งชาติ"
+      ],
+      "excerpt": "คณะรัฐมนตรีมีมติเมื่อวันอังคารที่ 15 ธันวาคม 2569 เห็นชอบร่างประกาศของคณะกรรมการนโยบายการท่องเที่ยวแห่งชาติ เรื่องการจัดเก็บค่าธรรมเนียมการท่องเที่ยวภายในประเทศจากนักท่องเที่ยวต่างชาติ ตามที่นางลลิดา เพอร์เซอร์เวทนา รองโ",
+      "path": "20_Posts/PMO-aggregator-2026-12-15-tourist-fee-b450",
+      "degree": 9
+    },
+    {
+      "id": "20_Posts/PMO-aggregator-2026-12-15-tradein-solar",
+      "title": "ครม. ไฟเขียวเปลี่ยนรถเก่า 80,000 บาท เพิ่มเงินอุดหนุนมอเตอร์ไซค์ไฟฟ้า 17,000 บาท และปรับโซลาร์ประชาชนสูงสุด 75,000 บาท",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-15",
+      "case_id": "PMO-aggregator-2026-12-15-tradein-solar",
+      "crime_type": "พลังงานและสิ่งแวดล้อม",
+      "bureau": "คณะรัฐมนตรี (มาตรการพลังงานครัวเรือน)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "เปลี่ยนรถเก่า",
+        "รถจักรยานยนต์ไฟฟ้า",
+        "โซลาร์รูฟท็อป",
+        "People's Solar",
+        "ครม."
+      ],
+      "excerpt": "คณะรัฐมนตรีมีมติเมื่อวันอังคารที่ 15 ธันวาคม 2569 อนุมัติมาตรการด้านพลังงานที่ครัวเรือนเข้าถึงได้โดยตรง 2 ส่วน นายเอกพล เพียรพิเศษ โฆษกรัฐบาล ยืนยันว่าโครงการเปลี่ยนรถเก่าได้รับความเห็นชอบหลังถูกชะลอไปหนึ่งสัปดาห์เพื่อตร",
+      "path": "20_Posts/PMO-aggregator-2026-12-15-tradein-solar",
+      "degree": 10
     },
     {
       "id": "20_Posts/PMO-bangkokbiznews-2026-09-22-cabinet-reshuffle-8-ministries",
@@ -45931,7 +46067,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/7-อุตสาหกรรม",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/890000-visitors",
@@ -47070,7 +47206,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/sme",
-      "degree": 35
+      "degree": 36
     },
     {
       "id": "30_Entities/Sectors/sme_support",
@@ -47580,7 +47716,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/กฎหมายและการกำกับดูแล",
-      "degree": 1
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/กฎหมายและการปฏิบัติตามกฎระเบียบ",
@@ -47648,6 +47784,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/กมธ.การอุตสาหกรรม",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/กรมคุ้มครองแรงงาน",
+      "title": "กรมคุ้มครองแรงงาน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/กรมคุ้มครองแรงงาน",
       "degree": 1
     },
     {
@@ -48413,7 +48566,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การค้าและการลงทุน",
-      "degree": 1
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/การค้าและการส่งออก",
@@ -48482,6 +48635,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/การเงินดิจิทัล",
       "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/การเงินและการธนาคาร",
+      "title": "การเงินและการธนาคาร",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/การเงินและการธนาคาร",
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/การเงินและตลาดทุน",
@@ -48634,7 +48804,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การท่องเที่ยว",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/การท่องเที่ยวเชิงนิเวศ",
@@ -49365,7 +49535,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Sectors/ขนส่งสาธารณะ",
@@ -50708,7 +50878,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ดิจิทัลและเทคโนโลยี",
-      "degree": 1
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/ดิจิทัลวอลเล็ต",
@@ -52360,6 +52530,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/พ.ร.บ.คุ้มครองแรงงาน",
+      "title": "พ.ร.บ.คุ้มครองแรงงาน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/พ.ร.บ.คุ้มครองแรงงาน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/พ.ร.บ.จัดซื้อจัดจ้าง-2560",
       "title": "พ.ร.บ.จัดซื้อจัดจ้าง 2560",
       "kind": "entity",
@@ -52493,6 +52680,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงานและไฟฟ้า",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/พลังงานและสาธารณูปโภค",
+      "title": "พลังงานและสาธารณูปโภค",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/พลังงานและสาธารณูปโภค",
       "degree": 1
     },
     {
@@ -53445,7 +53649,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ยานยนต์",
-      "degree": 12
+      "degree": 14
     },
     {
       "id": "30_Entities/Sectors/ยานยนต์ไฟฟ้า",
@@ -55213,7 +55417,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สินเชื่อ-sme",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/สินเชื่อ-smes",
@@ -56964,7 +57168,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/450-บาท",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/45บาท",
@@ -57168,7 +57372,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/7-อุตสาหกรรม",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/7-อุตสาหกรรมเป้าหมาย",
@@ -74596,6 +74800,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/people's-solar",
+      "title": "People's Solar",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/people's-solar",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/peoples-party",
       "title": "peoples-party",
       "kind": "entity",
@@ -76157,7 +76378,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/reinvent-thailand",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/remittances",
@@ -77551,7 +77772,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/sme",
-      "degree": 32
+      "degree": 33
     },
     {
       "id": "30_Entities/Tags/sme_support",
@@ -81461,7 +81682,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/vat",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/vector-borne-disease",
@@ -83842,6 +84063,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/กรมควบคุมโรค",
       "degree": 10
+    },
+    {
+      "id": "30_Entities/Tags/กรมคุ้มครองแรงงาน",
+      "title": "กรมคุ้มครองแรงงาน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/กรมคุ้มครองแรงงาน",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/กรมคุมประพฤติ",
@@ -87343,7 +87581,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/การทุจริต",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/การทูต",
@@ -87955,7 +88193,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/การลงทุน",
-      "degree": 25
+      "degree": 26
     },
     {
       "id": "30_Entities/Tags/การลงทุน-ai",
@@ -89624,6 +89862,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ขาดดุลการคลัง",
+      "title": "ขาดดุลการคลัง",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ขาดดุลการคลัง",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ขาดดุลการค้า",
       "title": "ขาดดุลการค้า",
       "kind": "entity",
@@ -90559,6 +90814,40 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/คณะกรรมการนโยบายการคลัง",
+      "title": "คณะกรรมการนโยบายการคลัง",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/คณะกรรมการนโยบายการคลัง",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/คณะกรรมการนโยบายการท่องเที่ยวแห่งชาติ",
+      "title": "คณะกรรมการนโยบายการท่องเที่ยวแห่งชาติ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/คณะกรรมการนโยบายการท่องเที่ยวแห่งชาติ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/คณะกรรมการนโยบายดาต้าเซ็นเตอร์",
       "title": "คณะกรรมการนโยบายดาต้าเซ็นเตอร์",
       "kind": "entity",
@@ -91287,7 +91576,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ครม.",
-      "degree": 76
+      "degree": 78
     },
     {
       "id": "30_Entities/Tags/ครม.-8-ธ.ค.",
@@ -93055,7 +93344,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ค่าธรรมเนียมนักท่องเที่ยว",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ค่าธรรมเนียมโอน",
@@ -95078,6 +95367,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เงินสำรองจ่าย",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/เงินสีเทา",
+      "title": "เงินสีเทา",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เงินสีเทา",
       "degree": 1
     },
     {
@@ -97203,7 +97509,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/โซลาร์รูฟท็อป",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/ไซเตส",
@@ -101997,7 +102303,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ธนาคารแห่งประเทศไทย",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/ธนาคารแห่งประเทศไทย-(ธปท.)",
@@ -107967,6 +108273,23 @@
       "degree": 3
     },
     {
+      "id": "30_Entities/Tags/เปลี่ยนรถเก่า",
+      "title": "เปลี่ยนรถเก่า",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เปลี่ยนรถเก่า",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/เป้า-31.5-ล้านคน",
       "title": "เป้า 31.5 ล้านคน",
       "kind": "entity",
@@ -108831,7 +109154,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แผนการคลังระยะปานกลาง",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/แผนที่เสี่ยง-3-สี",
@@ -109528,6 +109851,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/พ.ร.บ.ความมั่นคงภายใน",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/พ.ร.บ.คุ้มครองแรงงาน",
+      "title": "พ.ร.บ.คุ้มครองแรงงาน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/พ.ร.บ.คุ้มครองแรงงาน",
       "degree": 1
     },
     {
@@ -115770,6 +116110,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/รถจักรยานยนต์ไฟฟ้า",
+      "title": "รถจักรยานยนต์ไฟฟ้า",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/รถจักรยานยนต์ไฟฟ้า",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/รถโดยสารประจำทาง",
       "title": "รถโดยสารประจำทาง",
       "kind": "entity",
@@ -120394,6 +120751,23 @@
       "degree": 3
     },
     {
+      "id": "30_Entities/Tags/วันหยุดพิเศษ-16-ธันวาคม",
+      "title": "วันหยุดพิเศษ 16 ธันวาคม",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/วันหยุดพิเศษ-16-ธันวาคม",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/วันหยุดราชการ",
       "title": "วันหยุดราชการ",
       "kind": "entity",
@@ -121649,6 +122023,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ศูนย์ดิจิทัลชุมชน",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ศูนย์ต่อต้านข่าวปลอม",
+      "title": "ศูนย์ต่อต้านข่าวปลอม",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ศูนย์ต่อต้านข่าวปลอม",
       "degree": 1
     },
     {
@@ -126698,7 +127089,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สินเชื่อ",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/สินเชื่อ-sme",
@@ -126715,7 +127106,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สินเชื่อ-sme",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/สินเชื่อ-smes",
@@ -127837,7 +128228,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/หนี้ครัวเรือน",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/หนี้นอกระบบ",
@@ -127871,7 +128262,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/หนี้สาธารณะ",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/หมดเขต-30-พ.ย.",
@@ -133600,7 +133991,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การคลังและงบประมาณ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Topics/การคลังและภาษี",
@@ -134620,7 +135011,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การเงินและการธนาคาร",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Topics/การเงินและดิจิทัลแอสเซท",
@@ -135453,6 +135844,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การท่องเที่ยวและการค้า",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/การท่องเที่ยวและการต่างประเทศ",
+      "title": "การท่องเที่ยวและการต่างประเทศ",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/การท่องเที่ยวและการต่างประเทศ",
       "degree": 1
     },
     {
@@ -145908,7 +146316,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/พลังงานและสิ่งแวดล้อม",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Topics/พลังงานและอุตสาหกรรม",
@@ -148543,7 +148951,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/แรงงานและสวัสดิการสังคม",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Topics/แรงงานและสังคม",
@@ -149648,7 +150056,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการค้า",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการค้าปลีก",
@@ -154343,6 +154751,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Units/กรมคุ้มครองแรงงาน",
+      "title": "กรมคุ้มครองแรงงาน",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/กรมคุ้มครองแรงงาน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Units/กรมคุมประพฤติ",
       "title": "กรมคุมประพฤติ",
       "kind": "entity",
@@ -155649,6 +156074,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงการคลัง-(ผ่าน-the-nation)",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Units/กระทรวงการคลัง-(แผนการคลังระยะปานกลาง)",
+      "title": "กระทรวงการคลัง (แผนการคลังระยะปานกลาง)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/กระทรวงการคลัง-(แผนการคลังระยะปานกลาง)",
       "degree": 1
     },
     {
@@ -158287,6 +158729,40 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Units/คณะรัฐมนตรี-(ค่าธรรมเนียมนักท่องเที่ยว)",
+      "title": "คณะรัฐมนตรี (ค่าธรรมเนียมนักท่องเที่ยว)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/คณะรัฐมนตรี-(ค่าธรรมเนียมนักท่องเที่ยว)",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Units/คณะรัฐมนตรี-(มาตรการพลังงานครัวเรือน)",
+      "title": "คณะรัฐมนตรี (มาตรการพลังงานครัวเรือน)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/คณะรัฐมนตรี-(มาตรการพลังงานครัวเรือน)",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Units/คมนาคม",
       "title": "คมนาคม",
       "kind": "entity",
@@ -158967,6 +159443,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Units/นายกรัฐมนตรี-(reinvent-thailand)",
+      "title": "นายกรัฐมนตรี (Reinvent Thailand)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/นายกรัฐมนตรี-(reinvent-thailand)",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Units/บรรษัทประกันสินเชื่ออุตสาหกรรมขนาดย่อม-(บสย.)",
       "title": "บรรษัทประกันสินเชื่ออุตสาหกรรมขนาดย่อม (บสย.)",
       "kind": "entity",
@@ -159372,6 +159865,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/ผู้ตรวจการแผ่นดิน",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Units/ผู้ว่าการธนาคารแห่งประเทศไทย",
+      "title": "ผู้ว่าการธนาคารแห่งประเทศไทย",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/ผู้ว่าการธนาคารแห่งประเทศไทย",
       "degree": 1
     },
     {
@@ -239723,6 +240233,306 @@
     {
       "source": "20_Posts/PMO-aggregator-2026-12-14-gorOrOr-seven-industries",
       "target": "30_Entities/Sectors/sme-และการเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-tourist-fee-b450",
+      "target": "30_Entities/Units/คณะรัฐมนตรี-(ค่าธรรมเนียมนักท่องเที่ยว)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-tourist-fee-b450",
+      "target": "30_Entities/Topics/การท่องเที่ยวและการต่างประเทศ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-tourist-fee-b450",
+      "target": "30_Entities/Tags/ค่าธรรมเนียมนักท่องเที่ยว",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-tourist-fee-b450",
+      "target": "30_Entities/Tags/450-บาท",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-tourist-fee-b450",
+      "target": "30_Entities/Tags/ครม.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-tourist-fee-b450",
+      "target": "30_Entities/Tags/คณะกรรมการนโยบายการท่องเที่ยวแห่งชาติ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-tourist-fee-b450",
+      "target": "30_Entities/Sectors/การท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-tourist-fee-b450",
+      "target": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-tourist-fee-b450",
+      "target": "30_Entities/Sectors/ดิจิทัลและเทคโนโลยี",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-tradein-solar",
+      "target": "30_Entities/Units/คณะรัฐมนตรี-(มาตรการพลังงานครัวเรือน)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-tradein-solar",
+      "target": "30_Entities/Topics/พลังงานและสิ่งแวดล้อม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-tradein-solar",
+      "target": "30_Entities/Tags/เปลี่ยนรถเก่า",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-tradein-solar",
+      "target": "30_Entities/Tags/รถจักรยานยนต์ไฟฟ้า",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-tradein-solar",
+      "target": "30_Entities/Tags/โซลาร์รูฟท็อป",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-tradein-solar",
+      "target": "30_Entities/Tags/people's-solar",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-tradein-solar",
+      "target": "30_Entities/Tags/ครม.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-tradein-solar",
+      "target": "30_Entities/Sectors/พลังงานและสาธารณูปโภค",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-tradein-solar",
+      "target": "30_Entities/Sectors/ยานยนต์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-tradein-solar",
+      "target": "30_Entities/Sectors/การเงินและการธนาคาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-15-medium-term-fiscal-plan",
+      "target": "30_Entities/Units/กระทรวงการคลัง-(แผนการคลังระยะปานกลาง)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-15-medium-term-fiscal-plan",
+      "target": "30_Entities/Topics/การคลังและงบประมาณ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-15-medium-term-fiscal-plan",
+      "target": "30_Entities/Tags/แผนการคลังระยะปานกลาง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-15-medium-term-fiscal-plan",
+      "target": "30_Entities/Tags/vat",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-15-medium-term-fiscal-plan",
+      "target": "30_Entities/Tags/ขาดดุลการคลัง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-15-medium-term-fiscal-plan",
+      "target": "30_Entities/Tags/หนี้สาธารณะ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-15-medium-term-fiscal-plan",
+      "target": "30_Entities/Tags/คณะกรรมการนโยบายการคลัง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-15-medium-term-fiscal-plan",
+      "target": "30_Entities/Sectors/การเงินและการธนาคาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-15-medium-term-fiscal-plan",
+      "target": "30_Entities/Sectors/กฎหมายและการกำกับดูแล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-15-medium-term-fiscal-plan",
+      "target": "30_Entities/Sectors/การค้าและการลงทุน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-reinvent-thailand-roadmap",
+      "target": "30_Entities/Units/นายกรัฐมนตรี-(reinvent-thailand)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-reinvent-thailand-roadmap",
+      "target": "30_Entities/Topics/เศรษฐกิจและการค้า",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-reinvent-thailand-roadmap",
+      "target": "30_Entities/Tags/reinvent-thailand",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-reinvent-thailand-roadmap",
+      "target": "30_Entities/Tags/7-อุตสาหกรรม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-reinvent-thailand-roadmap",
+      "target": "30_Entities/Tags/sme",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-reinvent-thailand-roadmap",
+      "target": "30_Entities/Tags/สินเชื่อ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-reinvent-thailand-roadmap",
+      "target": "30_Entities/Tags/การลงทุน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-reinvent-thailand-roadmap",
+      "target": "30_Entities/Sectors/การค้าและการลงทุน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-reinvent-thailand-roadmap",
+      "target": "30_Entities/Sectors/ดิจิทัลและเทคโนโลยี",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-reinvent-thailand-roadmap",
+      "target": "30_Entities/Sectors/ยานยนต์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-reinvent-thailand-roadmap",
+      "target": "30_Entities/Sectors/การเงินและการธนาคาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-reinvent-thailand-roadmap",
+      "target": "30_Entities/Sectors/7-อุตสาหกรรม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-15-reinvent-thailand-roadmap",
+      "target": "30_Entities/Sectors/sme",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOL-aggregator-2026-12-15-dec16-holiday-private-sector",
+      "target": "30_Entities/Units/กรมคุ้มครองแรงงาน",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOL-aggregator-2026-12-15-dec16-holiday-private-sector",
+      "target": "30_Entities/Topics/แรงงานและสวัสดิการสังคม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOL-aggregator-2026-12-15-dec16-holiday-private-sector",
+      "target": "30_Entities/Tags/วันหยุดพิเศษ-16-ธันวาคม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOL-aggregator-2026-12-15-dec16-holiday-private-sector",
+      "target": "30_Entities/Tags/ศูนย์ต่อต้านข่าวปลอม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOL-aggregator-2026-12-15-dec16-holiday-private-sector",
+      "target": "30_Entities/Tags/กรมคุ้มครองแรงงาน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOL-aggregator-2026-12-15-dec16-holiday-private-sector",
+      "target": "30_Entities/Tags/พ.ร.บ.คุ้มครองแรงงาน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOL-aggregator-2026-12-15-dec16-holiday-private-sector",
+      "target": "30_Entities/Sectors/กรมคุ้มครองแรงงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOL-aggregator-2026-12-15-dec16-holiday-private-sector",
+      "target": "30_Entities/Sectors/พ.ร.บ.คุ้มครองแรงงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-15-governor-grey-money",
+      "target": "30_Entities/Units/ผู้ว่าการธนาคารแห่งประเทศไทย",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-15-governor-grey-money",
+      "target": "30_Entities/Topics/การเงินและการธนาคาร",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-15-governor-grey-money",
+      "target": "30_Entities/Tags/ธนาคารแห่งประเทศไทย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-15-governor-grey-money",
+      "target": "30_Entities/Tags/เงินสีเทา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-15-governor-grey-money",
+      "target": "30_Entities/Tags/การทุจริต",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-15-governor-grey-money",
+      "target": "30_Entities/Tags/หนี้ครัวเรือน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-15-governor-grey-money",
+      "target": "30_Entities/Tags/สินเชื่อ-sme",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-15-governor-grey-money",
+      "target": "30_Entities/Sectors/การเงินและการธนาคาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-15-governor-grey-money",
+      "target": "30_Entities/Sectors/กฎหมายและการกำกับดูแล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-15-governor-grey-money",
+      "target": "30_Entities/Sectors/สินเชื่อ-sme",
       "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
