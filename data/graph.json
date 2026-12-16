@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-15T13:00:06.303Z",
+  "generated_at": "2026-12-16T11:00:04.759Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 8926,
-    "edges": 15426,
+    "nodes": 8941,
+    "edges": 15473,
     "unresolved": 0,
     "by_kind": {
-      "case": 2023,
-      "entity": 6903
+      "case": 2027,
+      "entity": 6914
     },
     "by_entity_group": {
       "ภาคส่วน": 612,
-      "แท็ก": 4457,
+      "แท็ก": 4464,
       "หมวด": 1197,
-      "หน่วย": 637
+      "หน่วย": 641
     },
     "by_label": {
-      "เผยแพร่โดย": 1996,
-      "อยู่ในหมวด": 2010,
-      "แท็ก": 9765,
-      "เกี่ยวข้องกับภาคส่วน": 1655
+      "เผยแพร่โดย": 2000,
+      "อยู่ในหมวด": 2014,
+      "แท็ก": 9790,
+      "เกี่ยวข้องกับภาคส่วน": 1669
     }
   },
   "unresolved_samples": [],
@@ -28193,6 +28193,29 @@
       "degree": 10
     },
     {
+      "id": "20_Posts/MOT-aggregator-2026-12-16-ridehailing-fleet",
+      "title": "ครม. เห็นชอบหลักการร่างกฎกระทรวงให้บริษัทจดทะเบียนรถรับจ้างผ่านแอป ขั้นต่ำ 50 คัน รถอายุไม่เกิน 2 ปี",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-16",
+      "case_id": "MOT-aggregator-2026-12-16-ridehailing-fleet",
+      "crime_type": "คมนาคมและขนส่ง",
+      "bureau": "กรมการขนส่งทางบก (รถยนต์รับจ้างผ่านแอปพลิเคชัน)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "รถรับจ้างผ่านแอป",
+        "ride-hailing",
+        "ครม.",
+        "กฎกระทรวง",
+        "ผู้ประกอบการรายใหญ่"
+      ],
+      "excerpt": "คณะรัฐมนตรีมีมติเห็นชอบในหลักการต่อร่างกฎกระทรวงแก้ไขกฎกระทรวงว่าด้วยรถยนต์รับจ้างที่เรียกผ่านระบบอิเล็กทรอนิกส์ พ.ศ. 2564 ตามที่กระทรวงคมนาคมเสนอ โดยนางสาวพลอยทะเล ลักษมีสังข์ รองโฆษกรัฐบาล เป็นผู้แถลงผลการประชุม สาระสำ",
+      "path": "20_Posts/MOT-aggregator-2026-12-16-ridehailing-fleet",
+      "degree": 11
+    },
+    {
       "id": "20_Posts/MOT-dlt.go.th-2026-08-18-dlt-traffic-ticket-tax-renewal-policy-august-2026",
       "title": "สตช. จับมือกรมการขนส่งทางบก เชื่อมข้อมูลใบสั่งจราจรรูปแบบใหม่ ค้างชำระไม่ได้ป้ายภาษี เริ่มบังคับใช้ 1 สิงหาคม 2569",
       "kind": "case",
@@ -33968,6 +33991,56 @@
       "degree": 10
     },
     {
+      "id": "20_Posts/PMO-aggregator-2026-12-16-44-reforms",
+      "title": "กรรมการร่วมรัฐ-เอกชนเห็นชอบ 44 ข้อเสนอลดอุปสรรคกฎระเบียบ เร่งอนุมัติธุรกิจ เตรียมเสนอ ครม.",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-16",
+      "case_id": "PMO-aggregator-2026-12-16-44-reforms",
+      "crime_type": "เศรษฐกิจและการค้า",
+      "bureau": "คณะกรรมการร่วมภาครัฐและเอกชนเพื่อแก้ไขปัญหาเศรษฐกิจ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "Reinvent Thailand",
+        "44 ข้อเสนอ",
+        "ปลดล็อกกฎระเบียบ",
+        "ใบอนุญาต",
+        "รัฐบาลดิจิทัล",
+        "7 อุตสาหกรรม"
+      ],
+      "excerpt": "คณะกรรมการร่วมภาครัฐและเอกชนเพื่อแก้ไขปัญหาเศรษฐกิจ ที่มีนายกรัฐมนตรีอนุทิน ชาญวีรกูล เป็นประธาน ประชุมเมื่อวันที่ 14 ธันวาคม 2569 และมีมติเห็นชอบ 44 ข้อเสนอที่มุ่งขจัดอุปสรรคด้านกฎระเบียบ ลดความล่าช้าในการออกใบอนุญาต แล",
+      "path": "20_Posts/PMO-aggregator-2026-12-16-44-reforms",
+      "degree": 15
+    },
+    {
+      "id": "20_Posts/PMO-aggregator-2026-12-16-royal-ceremony-transport",
+      "title": "รัฐบาลจัดขนส่งสาธารณะฟรี ยกเว้นค่าทางด่วน-มอเตอร์เวย์ และปิดถนน 16 เส้นทาง รองรับพระราชพิธีพระราชทานเพลิงพระบรมศพ 16 ธ.ค.",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-16",
+      "case_id": "PMO-aggregator-2026-12-16-royal-ceremony-transport",
+      "crime_type": "คมนาคมและขนส่ง",
+      "bureau": "รัฐมนตรีประจำสำนักนายกฯ และกรมทางหลวง (มาตรการเดินทางพระราชพิธี)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "พระราชพิธี",
+        "ฟรีขนส่งสาธารณะ",
+        "ยกเว้นค่าผ่านทาง",
+        "ปิดถนน",
+        "กรมทางหลวง",
+        "M7",
+        "M9",
+        "M81"
+      ],
+      "excerpt": "รัฐบาลประกาศมาตรการเดินทางและจัดการจราจรรองรับพระราชพิธีพระราชทานเพลิงพระบรมศพสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชชนนีพันปีหลวง และพระราชพิธีที่เกี่ยวข้องระหว่างวันที่ 15 ถึง 19 ธันวาคม 2569 โดยนางสาวสุภามาส อิสรภักดี รัฐ",
+      "path": "20_Posts/PMO-aggregator-2026-12-16-royal-ceremony-transport",
+      "degree": 10
+    },
+    {
       "id": "20_Posts/PMO-bangkokbiznews-2026-09-22-cabinet-reshuffle-8-ministries",
       "title": "มติ ครม. วันนี้ (22 ก.ย. 69) แต่งตั้ง-โยกย้ายข้าราชการ 8 กระทรวงรวด",
       "kind": "case",
@@ -35729,6 +35802,30 @@
       "excerpt": "ประเด็นสำคัญ:\n- ก.ล.ต. กล่าวโทษ 3 ราย: Bitkub Online, นายสกลกรย์ สระกวี (อดีต กก.), นายทวีทรัพย์ ราวรรณ์ (อดีต กก.)\n- เหตุเกิด: พ.ค.2564 Bitkub ถูกโจรกรรมสินทรัพย์ดิจิทัล 16 สกุล มูลค่า ~1,700 ล้านบาท\n- ความผิด: แจ้งข้อม",
       "path": "20_Posts/sec-20260724-bitkub-criminal-charge-crypto-hack",
       "degree": 10
+    },
+    {
+      "id": "20_Posts/SEC-aggregator-2026-12-16-usdt-cap",
+      "title": "ก.ล.ต.-ธปท. หารือปรับร่างเกณฑ์สเตเบิลคอยน์ เพดานโอน USDT 5 ล้านบาทต่อวัน ยังไม่ประกาศใช้",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-16",
+      "case_id": "SEC-aggregator-2026-12-16-usdt-cap",
+      "crime_type": "การเงินและการธนาคาร",
+      "bureau": "ก.ล.ต. และ ธปท. (กฎกำกับสเตเบิลคอยน์)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "สเตเบิลคอยน์",
+        "USDT",
+        "สินทรัพย์ดิจิทัล",
+        "Travel Rule",
+        "ก.ล.ต.",
+        "ธปท."
+      ],
+      "excerpt": "เมื่อวันที่ 14 ธันวาคม 2569 สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์ (ก.ล.ต.) ธนาคารแห่งประเทศไทย และสมาคมผู้ประกอบการสินทรัพย์ดิจิทัลไทย ประชุมร่วมกันเพื่อหารือแนวทางการปรับเกณฑ์การโอนสเตเบิลคอยน์ผ่านผู้ประกอบ",
+      "path": "20_Posts/SEC-aggregator-2026-12-16-usdt-cap",
+      "degree": 11
     },
     {
       "id": "20_Posts/SEC-mgronline-2026-09-27-capital-market-continuity",
@@ -46067,7 +46164,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/7-อุตสาหกรรม",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/890000-visitors",
@@ -48566,7 +48663,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การค้าและการลงทุน",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/การค้าและการส่งออก",
@@ -48651,7 +48748,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การเงินและการธนาคาร",
-      "degree": 4
+      "degree": 6
     },
     {
       "id": "30_Entities/Sectors/การเงินและตลาดทุน",
@@ -49008,7 +49105,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การแพทย์และสุขภาพ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/การเมือง",
@@ -49535,7 +49632,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Sectors/ขนส่งสาธารณะ",
@@ -50878,7 +50975,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ดิจิทัลและเทคโนโลยี",
-      "degree": 3
+      "degree": 6
     },
     {
       "id": "30_Entities/Sectors/ดิจิทัลวอลเล็ต",
@@ -51184,7 +51281,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ท่องเที่ยว",
-      "degree": 25
+      "degree": 26
     },
     {
       "id": "30_Entities/Sectors/ท่องเที่ยวชุมชน",
@@ -53649,7 +53746,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ยานยนต์",
-      "degree": 14
+      "degree": 16
     },
     {
       "id": "30_Entities/Sectors/ยานยนต์ไฟฟ้า",
@@ -54023,7 +54120,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/รัฐบาลดิจิทัล",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Sectors/รัฐมนตรีแรงงานอาเซียน",
@@ -55519,7 +55616,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สินทรัพย์ดิจิทัล",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/สื่อ",
@@ -57154,6 +57251,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/44-ข้อเสนอ",
+      "title": "44 ข้อเสนอ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/44-ข้อเสนอ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/450-บาท",
       "title": "450 บาท",
       "kind": "entity",
@@ -57372,7 +57486,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/7-อุตสาหกรรม",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/7-อุตสาหกรรมเป้าหมาย",
@@ -71584,7 +71698,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/m7",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/m8",
@@ -71618,7 +71732,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/m81",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/m82",
@@ -71652,7 +71766,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/m9",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/macroeconomics",
@@ -76378,7 +76492,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/reinvent-thailand",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/remittances",
@@ -76633,7 +76747,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ride-hailing",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/rmutl",
@@ -80801,6 +80915,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/travel-rule",
+      "title": "Travel Rule",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/travel-rule",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/traveloka",
       "title": "Traveloka",
       "kind": "entity",
@@ -81597,7 +81728,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/usdt",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ustda",
@@ -82804,7 +82935,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ก.ล.ต.",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Tags/กกต",
@@ -82991,7 +83122,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กฎกระทรวง",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/กฎกระทรวง-ฉบับที่-364",
@@ -84232,7 +84363,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมทางหลวง",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Tags/กรมทางหลวงชนบท",
@@ -91576,7 +91707,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ครม.",
-      "degree": 78
+      "degree": 79
     },
     {
       "id": "30_Entities/Tags/ครม.-8-ธ.ค.",
@@ -102388,7 +102519,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ธปท.",
-      "degree": 43
+      "degree": 44
     },
     {
       "id": "30_Entities/Tags/ธรรมศาสตร์",
@@ -106077,7 +106208,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ใบอนุญาต",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/ใบอนุญาตทำงาน",
@@ -107542,6 +107673,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ปลดล็อกกฎระเบียบ",
+      "title": "ปลดล็อกกฎระเบียบ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ปลดล็อกกฎระเบียบ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ปลัดกระทรวง",
       "title": "ปลัดกระทรวง",
       "kind": "entity",
@@ -108015,7 +108163,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ปิดถนน",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ปิดปรับปรุงระบบ",
@@ -108815,6 +108963,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/ผู้ประกอบการ",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/ผู้ประกอบการรายใหญ่",
+      "title": "ผู้ประกอบการรายใหญ่",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ผู้ประกอบการรายใหญ่",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/ผู้ประกอบการออนไลน์",
@@ -110565,7 +110730,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/พระราชพิธี",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Tags/พระราชพิธีถวายพระเพลิง",
@@ -111925,6 +112090,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ฟรังโกโฟนี",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ฟรีขนส่งสาธารณะ",
+      "title": "ฟรีขนส่งสาธารณะ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ฟรีขนส่งสาธารณะ",
       "degree": 1
     },
     {
@@ -115291,7 +115473,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ยกเว้นค่าผ่านทาง",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/ยกเว้นภาษี",
@@ -116416,6 +116598,23 @@
       "degree": 5
     },
     {
+      "id": "30_Entities/Tags/รถรับจ้างผ่านแอป",
+      "title": "รถรับจ้างผ่านแอป",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/รถรับจ้างผ่านแอป",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/รถส่วนกลาง",
       "title": "รถส่วนกลาง",
       "kind": "entity",
@@ -117212,7 +117411,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รัฐบาลดิจิทัล",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/รัฐบาลผสม",
@@ -122995,6 +123194,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/สเตเบิลคอยน์",
+      "title": "สเตเบิลคอยน์",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/สเตเบิลคอยน์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/สถ.",
       "title": "สถ.",
       "kind": "entity",
@@ -127310,7 +127526,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สินทรัพย์ดิจิทัล",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/สินบน",
@@ -135011,7 +135227,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การเงินและการธนาคาร",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Topics/การเงินและดิจิทัลแอสเซท",
@@ -139550,7 +139766,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/คมนาคมและขนส่ง",
-      "degree": 5
+      "degree": 7
     },
     {
       "id": "30_Entities/Topics/คมนาคมและโครงสร้างพื้นฐาน",
@@ -150056,7 +150272,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการค้า",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการค้าปลีก",
@@ -154088,6 +154304,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Units/ก.ล.ต.-และ-ธปท.-(กฎกำกับสเตเบิลคอยน์)",
+      "title": "ก.ล.ต. และ ธปท. (กฎกำกับสเตเบิลคอยน์)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/ก.ล.ต.-และ-ธปท.-(กฎกำกับสเตเบิลคอยน์)",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Units/ก.ล.ต.-สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์",
       "title": "ก.ล.ต.-สำนักงานคณะกรรมการกำกับหลักทรัพย์และตลาดหลักทรัพย์",
       "kind": "entity",
@@ -154306,6 +154539,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมการขนส่งทางบก-(dlt)",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Units/กรมการขนส่งทางบก-(รถยนต์รับจ้างผ่านแอปพลิเคชัน)",
+      "title": "กรมการขนส่งทางบก (รถยนต์รับจ้างผ่านแอปพลิเคชัน)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/กรมการขนส่งทางบก-(รถยนต์รับจ้างผ่านแอปพลิเคชัน)",
       "degree": 1
     },
     {
@@ -158559,6 +158809,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Units/คณะกรรมการร่วมภาครัฐและเอกชนเพื่อแก้ไขปัญหาเศรษฐกิจ",
+      "title": "คณะกรรมการร่วมภาครัฐและเอกชนเพื่อแก้ไขปัญหาเศรษฐกิจ",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/คณะกรรมการร่วมภาครัฐและเอกชนเพื่อแก้ไขปัญหาเศรษฐกิจ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Units/คณะกรรมการร่วมภาคเอกชน-3-สถาบัน-(jsccib)",
       "title": "คณะกรรมการร่วมภาคเอกชน 3 สถาบัน (JSCCIB)",
       "kind": "entity",
@@ -160409,6 +160676,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/รัฐบาลไทย-นายกรัฐมนตรี",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Units/รัฐมนตรีประจำสำนักนายกฯ-และกรมทางหลวง-(มาตรการเดินทางพระราชพิธี)",
+      "title": "รัฐมนตรีประจำสำนักนายกฯ และกรมทางหลวง (มาตรการเดินทางพระราชพิธี)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/รัฐมนตรีประจำสำนักนายกฯ-และกรมทางหลวง-(มาตรการเดินทางพระราชพิธี)",
       "degree": 1
     },
     {
@@ -240533,6 +240817,241 @@
     {
       "source": "20_Posts/BOT-aggregator-2026-12-15-governor-grey-money",
       "target": "30_Entities/Sectors/สินเชื่อ-sme",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-16-ridehailing-fleet",
+      "target": "30_Entities/Units/กรมการขนส่งทางบก-(รถยนต์รับจ้างผ่านแอปพลิเคชัน)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-16-ridehailing-fleet",
+      "target": "30_Entities/Topics/คมนาคมและขนส่ง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-16-ridehailing-fleet",
+      "target": "30_Entities/Tags/รถรับจ้างผ่านแอป",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-16-ridehailing-fleet",
+      "target": "30_Entities/Tags/ride-hailing",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-16-ridehailing-fleet",
+      "target": "30_Entities/Tags/ครม.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-16-ridehailing-fleet",
+      "target": "30_Entities/Tags/กฎกระทรวง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-16-ridehailing-fleet",
+      "target": "30_Entities/Tags/ผู้ประกอบการรายใหญ่",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-16-ridehailing-fleet",
+      "target": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-16-ridehailing-fleet",
+      "target": "30_Entities/Sectors/ดิจิทัลและเทคโนโลยี",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-16-ridehailing-fleet",
+      "target": "30_Entities/Sectors/ยานยนต์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-16-ridehailing-fleet",
+      "target": "30_Entities/Sectors/การเงินและการธนาคาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SEC-aggregator-2026-12-16-usdt-cap",
+      "target": "30_Entities/Units/ก.ล.ต.-และ-ธปท.-(กฎกำกับสเตเบิลคอยน์)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/SEC-aggregator-2026-12-16-usdt-cap",
+      "target": "30_Entities/Topics/การเงินและการธนาคาร",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/SEC-aggregator-2026-12-16-usdt-cap",
+      "target": "30_Entities/Tags/สเตเบิลคอยน์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SEC-aggregator-2026-12-16-usdt-cap",
+      "target": "30_Entities/Tags/usdt",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SEC-aggregator-2026-12-16-usdt-cap",
+      "target": "30_Entities/Tags/สินทรัพย์ดิจิทัล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SEC-aggregator-2026-12-16-usdt-cap",
+      "target": "30_Entities/Tags/travel-rule",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SEC-aggregator-2026-12-16-usdt-cap",
+      "target": "30_Entities/Tags/ก.ล.ต.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SEC-aggregator-2026-12-16-usdt-cap",
+      "target": "30_Entities/Tags/ธปท.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SEC-aggregator-2026-12-16-usdt-cap",
+      "target": "30_Entities/Sectors/การเงินและการธนาคาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SEC-aggregator-2026-12-16-usdt-cap",
+      "target": "30_Entities/Sectors/ดิจิทัลและเทคโนโลยี",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SEC-aggregator-2026-12-16-usdt-cap",
+      "target": "30_Entities/Sectors/สินทรัพย์ดิจิทัล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-royal-ceremony-transport",
+      "target": "30_Entities/Units/รัฐมนตรีประจำสำนักนายกฯ-และกรมทางหลวง-(มาตรการเดินทางพระราชพิธี)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-royal-ceremony-transport",
+      "target": "30_Entities/Topics/คมนาคมและขนส่ง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-royal-ceremony-transport",
+      "target": "30_Entities/Tags/พระราชพิธี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-royal-ceremony-transport",
+      "target": "30_Entities/Tags/ฟรีขนส่งสาธารณะ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-royal-ceremony-transport",
+      "target": "30_Entities/Tags/ยกเว้นค่าผ่านทาง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-royal-ceremony-transport",
+      "target": "30_Entities/Tags/ปิดถนน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-royal-ceremony-transport",
+      "target": "30_Entities/Tags/กรมทางหลวง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-royal-ceremony-transport",
+      "target": "30_Entities/Tags/m7",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-royal-ceremony-transport",
+      "target": "30_Entities/Tags/m9",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-royal-ceremony-transport",
+      "target": "30_Entities/Tags/m81",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-44-reforms",
+      "target": "30_Entities/Units/คณะกรรมการร่วมภาครัฐและเอกชนเพื่อแก้ไขปัญหาเศรษฐกิจ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-44-reforms",
+      "target": "30_Entities/Topics/เศรษฐกิจและการค้า",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-44-reforms",
+      "target": "30_Entities/Tags/reinvent-thailand",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-44-reforms",
+      "target": "30_Entities/Tags/44-ข้อเสนอ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-44-reforms",
+      "target": "30_Entities/Tags/ปลดล็อกกฎระเบียบ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-44-reforms",
+      "target": "30_Entities/Tags/ใบอนุญาต",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-44-reforms",
+      "target": "30_Entities/Tags/รัฐบาลดิจิทัล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-44-reforms",
+      "target": "30_Entities/Tags/7-อุตสาหกรรม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-44-reforms",
+      "target": "30_Entities/Sectors/การค้าและการลงทุน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-44-reforms",
+      "target": "30_Entities/Sectors/ดิจิทัลและเทคโนโลยี",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-44-reforms",
+      "target": "30_Entities/Sectors/ท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-44-reforms",
+      "target": "30_Entities/Sectors/การแพทย์และสุขภาพ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-44-reforms",
+      "target": "30_Entities/Sectors/ยานยนต์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-44-reforms",
+      "target": "30_Entities/Sectors/รัฐบาลดิจิทัล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-16-44-reforms",
+      "target": "30_Entities/Sectors/7-อุตสาหกรรม",
       "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
