@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-16T13:00:06.437Z",
+  "generated_at": "2026-12-17T11:00:09.456Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 8941,
-    "edges": 15473,
+    "nodes": 8972,
+    "edges": 15541,
     "unresolved": 0,
     "by_kind": {
-      "case": 2027,
-      "entity": 6914
+      "case": 2033,
+      "entity": 6939
     },
     "by_entity_group": {
-      "ภาคส่วน": 612,
-      "แท็ก": 4464,
-      "หมวด": 1197,
-      "หน่วย": 641
+      "ภาคส่วน": 617,
+      "แท็ก": 4477,
+      "หมวด": 1198,
+      "หน่วย": 647
     },
     "by_label": {
-      "เผยแพร่โดย": 2000,
-      "อยู่ในหมวด": 2014,
-      "แท็ก": 9790,
-      "เกี่ยวข้องกับภาคส่วน": 1669
+      "เผยแพร่โดย": 2006,
+      "อยู่ในหมวด": 2020,
+      "แท็ก": 9826,
+      "เกี่ยวข้องกับภาคส่วน": 1689
     }
   },
   "unresolved_samples": [],
@@ -23722,6 +23722,31 @@
       "degree": 16
     },
     {
+      "id": "20_Posts/MOC-aggregator-2026-12-17-platform-fee-approval-rule",
+      "title": "แพลตฟอร์มไทยคัดค้านร่างกฎอนุมัติค่าธรรมเนียมล่วงหน้า พาณิชย์เร่งทบทวนต้นทุนสามระยะ ตรึงค่าคอมมิชชันผู้ขายรายย่อยถึง 31 พ.ค. 2570",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-17",
+      "case_id": "MOC-aggregator-2026-12-17-platform-fee-approval-rule",
+      "crime_type": "ดิจิทัลและเทคโนโลยี",
+      "bureau": "กรมการค้าภายใน / สำนักงานคณะกรรมการการแข่งขันทางการค้า / ETDA",
+      "area": "",
+      "status": "",
+      "tags": [
+        "แพลตฟอร์มดิจิทัล",
+        "ค่าธรรมเนียม",
+        "ETDA",
+        "กขค.",
+        "Shopee",
+        "Grab",
+        "e-commerce"
+      ],
+      "excerpt": "สมาคมการค้าแพลตฟอร์มดิจิทัลไทย ซึ่งมีสมาชิกผู้ก่อตั้งรวมถึงแกร็บ ลาซาด้า ไลน์แมน วงใน และช้อปปี้ คัดค้านร่างกฎที่กำหนดให้การขึ้นค่าธรรมเนียมต้องได้รับอนุมัติล่วงหน้า โดยให้เหตุผลว่าด่านอนุมัติถาวรอาจเกินขอบเขตของกฎหมายกา",
+      "path": "20_Posts/MOC-aggregator-2026-12-17-platform-fee-approval-rule",
+      "degree": 13
+    },
+    {
       "id": "20_Posts/moc-dft-nation-40067892-20260626",
       "title": "Three pillars reshape global trade as Commerce boosts FTA push and competitiveness",
       "kind": "case",
@@ -25274,6 +25299,30 @@
       "degree": 10
     },
     {
+      "id": "20_Posts/MOF-aggregator-2026-12-17-pickup-scrappage-incentive",
+      "title": "ครม. อนุมัติมาตรการส่วนลดรถกระบะใหม่ 80,000 บาท แลกซื้อกับรถเก่าก่อนปี 2555 งบ 7 พันล้านบาท เป้า 150,000 คัน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-17",
+      "case_id": "MOF-aggregator-2026-12-17-pickup-scrappage-incentive",
+      "crime_type": "เศรษฐกิจและการค้า",
+      "bureau": "คณะรัฐมนตรี (มาตรการส่งเสริมการซื้อรถกระบะใหม่)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "รถกระบะ",
+        "ส่วนลด 80,000 บาท",
+        "ซากรถเก่า",
+        "ไบโอดีเซล",
+        "สภาอุตสาหกรรม",
+        "ครม."
+      ],
+      "excerpt": "คณะรัฐมนตรีอนุมัติมาตรการสนับสนุนร่วมระหว่างรัฐบาลและภาคอุตสาหกรรมเพื่อกระตุ้นยอดขายรถกระบะ โดยจะมีผลตั้งแต่วันที่ 1 มกราคม ผู้ซื้อจะได้รับส่วนลด 80,000 บาท (ประมาณ 2,300 ดอลลาร์สหรัฐ) สำหรับรถกระบะใหม่ที่ประกอบในประเทศ ",
+      "path": "20_Posts/MOF-aggregator-2026-12-17-pickup-scrappage-incentive",
+      "degree": 13
+    },
+    {
       "id": "20_Posts/MOF-customs.go.th-2026-08-19-bangkok-customs-office-inspection-policy",
       "title": "รักษาการที่ปรึกษาด้านพัฒนาการจัดเก็บภาษี กรมศุลกากร ตรวจเยี่ยมมอบนโยบายสำนักงานศุลกากรกรุงเทพ",
       "kind": "case",
@@ -25998,6 +26047,30 @@
       "excerpt": "เมื่อวันที่ 5 ธันวาคม 2569 นายพลพีร์ สุวรรณฉวี รัฐมนตรีช่วยว่าการกระทรวงมหาดไทย เปิดเผยว่า กระทรวงมหาดไทยเตรียมนำเสนอการปรับหลักเกณฑ์โครงการโซลาร์ภาคประชาชนเข้าสู่ที่ประชุมคณะรัฐมนตรีในวันอังคารที่ 8 ธันวาคม 2569 โดยสาระ",
       "path": "20_Posts/MOI-aggregator-2026-12-05-solar-subsidy-75000-cabinet-dec8",
       "degree": 12
+    },
+    {
+      "id": "20_Posts/MOI-aggregator-2026-12-17-abc-gates-33-nationalities",
+      "title": "ตม. ประกาศ 33 สัญชาติใช้ช่องตรวจคนเข้าเมืองอัตโนมัติ ABC ที่สุวรรณภูมิได้ ต้องกรอก TDAC และเคยลงทะเบียนชีวมิติ",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-17",
+      "case_id": "MOI-aggregator-2026-12-17-abc-gates-33-nationalities",
+      "crime_type": "การท่องเที่ยวและการเข้าเมือง",
+      "bureau": "ด่านตรวจคนเข้าเมืองท่าอากาศยานสุวรรณภูมิ (ช่องตรวจอัตโนมัติ ABC)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ตม.",
+        "สุวรรณภูมิ",
+        "ABC",
+        "TDAC",
+        "ตรวจคนเข้าเมืองอัตโนมัติ",
+        "ท่องเที่ยว"
+      ],
+      "excerpt": "สำนักงานตรวจคนเข้าเมืองประกาศหลักเกณฑ์ให้ผู้ถือหนังสือเดินทางจาก 33 ประเทศและเขตแดนสามารถใช้ช่องตรวจคนเข้าเมืองอัตโนมัติ (ABC) ที่ท่าอากาศยานสุวรรณภูมิได้ โดยต้องเป็นไปตามเงื่อนไขการเข้าเมืองของไทย รายชื่อประกอบด้วย ออสเ",
+      "path": "20_Posts/MOI-aggregator-2026-12-17-abc-gates-33-nationalities",
+      "degree": 10
     },
     {
       "id": "20_Posts/moi-ddpm-national-disaster-insurance-20260915",
@@ -28667,6 +28740,30 @@
       "excerpt": "นายสุรศักดิ์ พันธ์เจริญวรกุล รัฐมนตรีว่าการกระทรวงการท่องเที่ยวและกีฬา เปิดเผยเมื่อวันที่ 23 พฤศจิกายน 2569 ว่าตั้งแต่ 1 มกราคม–21 พฤศจิกายน 2569 ไทยมีนักท่องเที่ยวต่างชาติสะสม 27,443,320 คน สร้างรายได้ 1,338,622 ล้านบาท",
       "path": "20_Posts/MOTS-aggregator-2026-11-23-mots-foreign-arrivals-27-44-million-revenue-1-34-trillion-long-haul-up-4-85-nov23",
       "degree": 12
+    },
+    {
+      "id": "20_Posts/MOTS-aggregator-2026-12-17-tourist-fee-450-baht",
+      "title": "รัฐบาลปกป้องค่าธรรมเนียมนักท่องเที่ยว 450 บาท ชี้แจงข้อห่วงเศรษฐกิจหาดใหญ่ ไม่ใช้คูปองนักท่องเที่ยวมาเลเซีย",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-17",
+      "case_id": "MOTS-aggregator-2026-12-17-tourist-fee-450-baht",
+      "crime_type": "การท่องเที่ยวและการเข้าเมือง",
+      "bureau": "สำนักโฆษกรัฐบาล (ค่าธรรมเนียมนักท่องเที่ยว 450 บาท)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ค่าธรรมเนียมท่องเที่ยว",
+        "450 บาท",
+        "หาดใหญ่",
+        "นักท่องเที่ยวมาเลเซีย",
+        "กองทุนส่งเสริมการท่องเที่ยว",
+        "ครม."
+      ],
+      "excerpt": "นางลลิดา เพอร์สวิวาทนะ รองโฆษกรัฐบาล ชี้แจงตอบโต้ข้อวิจารณ์ของนายแพทย์ศุภัสร์ หาสุวรรณกิจ อดีตประธานชมรมแพทย์ชนบท อดีตผู้สมัคร ส.ส. สงขลา เขต 2 พรรคประชาชน ซึ่งเห็นว่าค่าธรรมเนียมนักท่องเที่ยวจะกระทบเศรษฐกิจหาดใหญ่ และเส",
+      "path": "20_Posts/MOTS-aggregator-2026-12-17-tourist-fee-450-baht",
+      "degree": 11
     },
     {
       "id": "20_Posts/mots-atta-nation-40067926-20260626",
@@ -34039,6 +34136,53 @@
       "excerpt": "รัฐบาลประกาศมาตรการเดินทางและจัดการจราจรรองรับพระราชพิธีพระราชทานเพลิงพระบรมศพสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชชนนีพันปีหลวง และพระราชพิธีที่เกี่ยวข้องระหว่างวันที่ 15 ถึง 19 ธันวาคม 2569 โดยนางสาวสุภามาส อิสรภักดี รัฐ",
       "path": "20_Posts/PMO-aggregator-2026-12-16-royal-ceremony-transport",
       "degree": 10
+    },
+    {
+      "id": "20_Posts/PMO-aggregator-2026-12-17-jppcc-44-reforms",
+      "title": "กรอ. เห็นชอบ 44 ข้อเสนอปฏิรูปเร่งการอนุมัติธุรกิจ ภายใต้ Reinvent Thailand ตั้งเป้าลงทุนรวม 30% ของ GDP",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-17",
+      "case_id": "PMO-aggregator-2026-12-17-jppcc-44-reforms",
+      "crime_type": "เศรษฐกิจและการค้า",
+      "bureau": "กรอ. (คณะกรรมการร่วมภาครัฐและเอกชนเพื่อแก้ไขปัญหาทางเศรษฐกิจ)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "Reinvent Thailand",
+        "กรอ.",
+        "การอนุมัติธุรกิจ",
+        "การลงทุน",
+        "สภาพัฒน์",
+        "44 มาตรการ"
+      ],
+      "excerpt": "คณะกรรมการร่วมภาครัฐและเอกชนเพื่อแก้ไขปัญหาทางเศรษฐกิจ (กรอ.) ซึ่งมีนายอนุทิน ชาญวีรกูล นายกรัฐมนตรี เป็นประธาน เห็นชอบข้อเสนอ 44 ข้อเพื่อขจัดอุปสรรคด้านกฎระเบียบและเร่งรัดการอนุมัติของภาครัฐ ในการประชุมเมื่อวันที่ 14 ธั",
+      "path": "20_Posts/PMO-aggregator-2026-12-17-jppcc-44-reforms",
+      "degree": 12
+    },
+    {
+      "id": "20_Posts/PMO-aggregator-2026-12-17-supreme-court-corruption-suits",
+      "title": "นายกฯ มอบ รองนายกฯ ภากร ประสานศาลฎีกาขอแนวทางชัดเจนการฟ้องคดีทุจริตต่อเจ้าหน้าที่รัฐ หวั่นข้าราชการไม่กล้าตัดสินใจ",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-17",
+      "case_id": "PMO-aggregator-2026-12-17-supreme-court-corruption-suits",
+      "crime_type": "การเมืองและนโยบายรัฐบาล",
+      "bureau": "คณะรัฐมนตรี (แนวทางการดำเนินคดีทุจริตต่อเจ้าหน้าที่รัฐ)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "นายกรัฐมนตรี",
+        "ศาลฎีกา",
+        "คดีทุจริต",
+        "รองนายกรัฐมนตรี",
+        "การบริหารราชการ"
+      ],
+      "excerpt": "นายอนุทิน ชาญวีรกูล นายกรัฐมนตรี มอบหมายให้นายภากร นิลประพันธ์ รองนายกรัฐมนตรี ประสานงานกับศาลฎีกาเพื่อขอแนวทางที่ชัดเจนยิ่งขึ้นเกี่ยวกับขั้นตอนการฟ้องคดีของประชาชนที่เกี่ยวข้องกับการทุจริตและการประพฤติมิชอบของเจ้าหน้าที",
+      "path": "20_Posts/PMO-aggregator-2026-12-17-supreme-court-corruption-suits",
+      "degree": 9
     },
     {
       "id": "20_Posts/PMO-bangkokbiznews-2026-09-22-cabinet-reshuffle-8-ministries",
@@ -47799,6 +47943,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/กฎหมายและกระบวนการยุติธรรม",
+      "title": "กฎหมายและกระบวนการยุติธรรม",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/กฎหมายและกระบวนการยุติธรรม",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/กฎหมายและการกำกับดูแล",
       "title": "กฎหมายและการกำกับดูแล",
       "kind": "entity",
@@ -48748,7 +48909,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การเงินและการธนาคาร",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Sectors/การเงินและตลาดทุน",
@@ -49326,7 +49487,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตร",
-      "degree": 43
+      "degree": 44
     },
     {
       "id": "30_Entities/Sectors/เกษตร-ปศุสัตว์",
@@ -49632,7 +49793,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Sectors/ขนส่งสาธารณะ",
@@ -50227,6 +50388,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ค้าปลีกบริการ",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ค้าปลีกและอีคอมเมิร์ซ",
+      "title": "ค้าปลีกและอีคอมเมิร์ซ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ค้าปลีกและอีคอมเมิร์ซ",
       "degree": 1
     },
     {
@@ -50975,7 +51153,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ดิจิทัลและเทคโนโลยี",
-      "degree": 6
+      "degree": 9
     },
     {
       "id": "30_Entities/Sectors/ดิจิทัลวอลเล็ต",
@@ -51332,6 +51510,40 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ท่องเที่ยวดิจิทัล",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ท่องเที่ยวและการบิน",
+      "title": "ท่องเที่ยวและการบิน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ท่องเที่ยวและการบิน",
+      "degree": 2
+    },
+    {
+      "id": "30_Entities/Sectors/ท่องเที่ยวและสุขภาพ",
+      "title": "ท่องเที่ยวและสุขภาพ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ท่องเที่ยวและสุขภาพ",
       "degree": 1
     },
     {
@@ -52216,7 +52428,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ประกันภัย",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/ประกันภัยไซเบอร์",
@@ -52743,7 +52955,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงานทดแทน",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/พลังงานนิวเคลียร์",
@@ -52896,7 +53108,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/แพลตฟอร์มดิจิทัล",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/ฟินเทค",
@@ -53049,7 +53261,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ภาครัฐ",
-      "degree": 15
+      "degree": 17
     },
     {
       "id": "30_Entities/Sectors/ภาครัฐดิจิทัล",
@@ -53746,7 +53958,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ยานยนต์",
-      "degree": 16
+      "degree": 17
     },
     {
       "id": "30_Entities/Sectors/ยานยนต์ไฟฟ้า",
@@ -54953,7 +55165,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เศรษฐกิจมหภาค",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/เศรษฐกิจและการค้า",
@@ -55106,7 +55318,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สภาอุตสาหกรรม",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/สมัชชาสุขภาพ",
@@ -56401,6 +56613,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Sectors/อุตสาหกรรมและการลงทุน",
+      "title": "อุตสาหกรรมและการลงทุน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/อุตสาหกรรมและการลงทุน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/อุตสาหกรรมและยานยนต์",
       "title": "อุตสาหกรรมและยานยนต์",
       "kind": "entity",
@@ -57268,6 +57497,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/44-มาตรการ",
+      "title": "44 มาตรการ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/44-มาตรการ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/450-บาท",
       "title": "450 บาท",
       "kind": "entity",
@@ -57282,7 +57528,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/450-บาท",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/45บาท",
@@ -57605,6 +57851,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/99-พรรษา",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/abc",
+      "title": "ABC",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/abc",
       "degree": 1
     },
     {
@@ -64796,7 +65059,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/e-commerce",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Tags/e-filing",
@@ -66037,7 +66300,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/etda",
-      "degree": 15
+      "degree": 16
     },
     {
       "id": "30_Entities/Tags/eu",
@@ -68281,6 +68544,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/gps",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/grab",
+      "title": "Grab",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/grab",
       "degree": 1
     },
     {
@@ -76492,7 +76772,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/reinvent-thailand",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Tags/remittances",
@@ -77478,6 +77758,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/shein",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/shopee",
+      "title": "Shopee",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/shopee",
       "degree": 1
     },
     {
@@ -79212,7 +79509,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/tdac",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/tdga",
@@ -83088,7 +83385,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กขค.",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/กงสุล",
@@ -85196,7 +85493,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรอ.",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/กรอบเจรจา",
@@ -86644,6 +86941,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/กองทุนส่งเสริมการท่องเที่ยว",
+      "title": "กองทุนส่งเสริมการท่องเที่ยว",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/กองทุนส่งเสริมการท่องเที่ยว",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/กองทุนสาธารณภัย",
       "title": "กองทุนสาธารณภัย",
       "kind": "entity",
@@ -87800,6 +88114,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/การบริหารราชการ",
+      "title": "การบริหารราชการ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/การบริหารราชการ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/การบังคับใช้กฎหมาย",
       "title": "การบังคับใช้กฎหมาย",
       "kind": "entity",
@@ -88324,7 +88655,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/การลงทุน",
-      "degree": 26
+      "degree": 27
     },
     {
       "id": "30_Entities/Tags/การลงทุน-ai",
@@ -88494,6 +88825,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/การสรรหา",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/การอนุมัติธุรกิจ",
+      "title": "การอนุมัติธุรกิจ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/การอนุมัติธุรกิจ",
       "degree": 1
     },
     {
@@ -91251,6 +91599,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/คดีทุจริต",
+      "title": "คดีทุจริต",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/คดีทุจริต",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/คดีพิเศษ",
       "title": "คดีพิเศษ",
       "kind": "entity",
@@ -91707,7 +92072,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ครม.",
-      "degree": 79
+      "degree": 81
     },
     {
       "id": "30_Entities/Tags/ครม.-8-ธ.ค.",
@@ -93427,6 +93792,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ค่าธรรมเนียม",
+      "title": "ค่าธรรมเนียม",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ค่าธรรมเนียม",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ค่าธรรมเนียมตรวจเครดิต",
       "title": "ค่าธรรมเนียมตรวจเครดิต",
       "kind": "entity",
@@ -93458,7 +93840,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ค่าธรรมเนียมท่องเที่ยว",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ค่าธรรมเนียมนักท่องเที่ยว",
@@ -97388,6 +97770,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/ซากรถเก่า",
+      "title": "ซากรถเก่า",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ซากรถเก่า",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ซากสัตว์",
       "title": "ซากสัตว์",
       "kind": "entity",
@@ -98796,6 +99195,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ตม.",
+      "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/ตรวจคนเข้าเมืองอัตโนมัติ",
+      "title": "ตรวจคนเข้าเมืองอัตโนมัติ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ตรวจคนเข้าเมืองอัตโนมัติ",
       "degree": 1
     },
     {
@@ -100292,7 +100708,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ท่องเที่ยว",
-      "degree": 36
+      "degree": 37
     },
     {
       "id": "30_Entities/Tags/ท่องเที่ยวชุมชน",
@@ -103491,6 +103907,23 @@
       "degree": 9
     },
     {
+      "id": "30_Entities/Tags/นักท่องเที่ยวมาเลเซีย",
+      "title": "นักท่องเที่ยวมาเลเซีย",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/นักท่องเที่ยวมาเลเซีย",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/นักโทษ",
       "title": "นักโทษ",
       "kind": "entity",
@@ -103760,7 +104193,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/นายกรัฐมนตรี",
-      "degree": 34
+      "degree": 35
     },
     {
       "id": "30_Entities/Tags/นายกฯ",
@@ -106242,7 +106675,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ไบโอดีเซล",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ป.ป.ช",
@@ -112005,7 +112438,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แพลตฟอร์มดิจิทัล",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/แพลตฟอร์มไทย",
@@ -116272,7 +116705,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รถกระบะ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/รถเก่าแลกรถใหม่",
@@ -116884,7 +117317,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รองนายกรัฐมนตรี",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ร่องมรสุม",
@@ -121831,7 +122264,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ศาลฎีกา",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/ศาลฎีกาแผนกคดีอาญาของผู้ดำรงตำแหน่งทางการเมือง",
@@ -124211,7 +124644,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สภาพัฒน์",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Tags/สภามหาวิทยาลัย",
@@ -124262,7 +124695,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สภาอุตสาหกรรม",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/สมช.",
@@ -124942,6 +125375,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สวนดุสิตโพล",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ส่วนลด-80,000-บาท",
+      "title": "ส่วนลด 80,000 บาท",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ส่วนลด-80,000-บาท",
       "degree": 1
     },
     {
@@ -128087,7 +128537,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สุวรรณภูมิ",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/สูตร-care",
@@ -128937,7 +129387,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/หาดใหญ่",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/ห้ามส่งออก",
@@ -136046,6 +136496,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Topics/การท่องเที่ยวและการเข้าเมือง",
+      "title": "การท่องเที่ยวและการเข้าเมือง",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/การท่องเที่ยวและการเข้าเมือง",
+      "degree": 2
+    },
+    {
       "id": "30_Entities/Topics/การท่องเที่ยวและการค้า",
       "title": "การท่องเที่ยวและการค้า",
       "kind": "entity",
@@ -137522,7 +137989,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การเมืองและนโยบายรัฐบาล",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Topics/การเมืองและนโยบายเศรษฐกิจ",
@@ -142605,7 +143072,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/ดิจิทัลและเทคโนโลยี",
-      "degree": 26
+      "degree": 27
     },
     {
       "id": "30_Entities/Topics/ดิจิทัลและนวัตกรรม",
@@ -150272,7 +150739,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการค้า",
-      "degree": 8
+      "degree": 10
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการค้าปลีก",
@@ -154746,6 +155213,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Units/กรมการค้าภายใน-สำนักงานคณะกรรมการการแข่งขันทางการค้า-etda",
+      "title": "กรมการค้าภายใน / สำนักงานคณะกรรมการการแข่งขันทางการค้า / ETDA",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/กรมการค้าภายใน-สำนักงานคณะกรรมการการแข่งขันทางการค้า-etda",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Units/กรมการจัดหางาน",
       "title": "กรมการจัดหางาน",
       "kind": "entity",
@@ -156121,6 +156605,23 @@
       "excerpt": "",
       "path": "30_Entities/Units/กรมอุทยานแห่งชาติ-สัตว์ป่า-และพันธุ์พืช",
       "degree": 5
+    },
+    {
+      "id": "30_Entities/Units/กรอ.-(คณะกรรมการร่วมภาครัฐและเอกชนเพื่อแก้ไขปัญหาทางเศรษฐกิจ)",
+      "title": "กรอ. (คณะกรรมการร่วมภาครัฐและเอกชนเพื่อแก้ไขปัญหาทางเศรษฐกิจ)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/กรอ.-(คณะกรรมการร่วมภาครัฐและเอกชนเพื่อแก้ไขปัญหาทางเศรษฐกิจ)",
+      "degree": 1
     },
     {
       "id": "30_Entities/Units/กรอ.-(คณะกรรมการร่วมภาครัฐและเอกชนฯ)",
@@ -159013,6 +159514,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Units/คณะรัฐมนตรี-(แนวทางการดำเนินคดีทุจริตต่อเจ้าหน้าที่รัฐ)",
+      "title": "คณะรัฐมนตรี (แนวทางการดำเนินคดีทุจริตต่อเจ้าหน้าที่รัฐ)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/คณะรัฐมนตรี-(แนวทางการดำเนินคดีทุจริตต่อเจ้าหน้าที่รัฐ)",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Units/คณะรัฐมนตรี-(มาตรการพลังงานครัวเรือน)",
       "title": "คณะรัฐมนตรี (มาตรการพลังงานครัวเรือน)",
       "kind": "entity",
@@ -159027,6 +159545,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/คณะรัฐมนตรี-(มาตรการพลังงานครัวเรือน)",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Units/คณะรัฐมนตรี-(มาตรการส่งเสริมการซื้อรถกระบะใหม่)",
+      "title": "คณะรัฐมนตรี (มาตรการส่งเสริมการซื้อรถกระบะใหม่)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/คณะรัฐมนตรี-(มาตรการส่งเสริมการซื้อรถกระบะใหม่)",
       "degree": 1
     },
     {
@@ -159164,6 +159699,23 @@
       "excerpt": "",
       "path": "30_Entities/Units/ฐานเศรษฐกิจ-(thansettakij)",
       "degree": 3
+    },
+    {
+      "id": "30_Entities/Units/ด่านตรวจคนเข้าเมืองท่าอากาศยานสุวรรณภูมิ-(ช่องตรวจอัตโนมัติ-abc)",
+      "title": "ด่านตรวจคนเข้าเมืองท่าอากาศยานสุวรรณภูมิ (ช่องตรวจอัตโนมัติ ABC)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/ด่านตรวจคนเข้าเมืองท่าอากาศยานสุวรรณภูมิ-(ช่องตรวจอัตโนมัติ-abc)",
+      "degree": 1
     },
     {
       "id": "30_Entities/Units/ดิจิทัลฯ",
@@ -161510,6 +162062,23 @@
       "excerpt": "",
       "path": "30_Entities/Units/สำนักโฆษกรัฐบาล",
       "degree": 3
+    },
+    {
+      "id": "30_Entities/Units/สำนักโฆษกรัฐบาล-(ค่าธรรมเนียมนักท่องเที่ยว-450-บาท)",
+      "title": "สำนักโฆษกรัฐบาล (ค่าธรรมเนียมนักท่องเที่ยว 450 บาท)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/สำนักโฆษกรัฐบาล-(ค่าธรรมเนียมนักท่องเที่ยว-450-บาท)",
+      "degree": 1
     },
     {
       "id": "30_Entities/Units/สำนักโฆษกสำนักนายกรัฐมนตรี",
@@ -241052,6 +241621,346 @@
     {
       "source": "20_Posts/PMO-aggregator-2026-12-16-44-reforms",
       "target": "30_Entities/Sectors/7-อุตสาหกรรม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-17-supreme-court-corruption-suits",
+      "target": "30_Entities/Units/คณะรัฐมนตรี-(แนวทางการดำเนินคดีทุจริตต่อเจ้าหน้าที่รัฐ)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-17-supreme-court-corruption-suits",
+      "target": "30_Entities/Topics/การเมืองและนโยบายรัฐบาล",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-17-supreme-court-corruption-suits",
+      "target": "30_Entities/Tags/นายกรัฐมนตรี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-17-supreme-court-corruption-suits",
+      "target": "30_Entities/Tags/ศาลฎีกา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-17-supreme-court-corruption-suits",
+      "target": "30_Entities/Tags/คดีทุจริต",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-17-supreme-court-corruption-suits",
+      "target": "30_Entities/Tags/รองนายกรัฐมนตรี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-17-supreme-court-corruption-suits",
+      "target": "30_Entities/Tags/การบริหารราชการ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-17-supreme-court-corruption-suits",
+      "target": "30_Entities/Sectors/กฎหมายและกระบวนการยุติธรรม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-17-supreme-court-corruption-suits",
+      "target": "30_Entities/Sectors/ภาครัฐ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-17-abc-gates-33-nationalities",
+      "target": "30_Entities/Units/ด่านตรวจคนเข้าเมืองท่าอากาศยานสุวรรณภูมิ-(ช่องตรวจอัตโนมัติ-abc)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-17-abc-gates-33-nationalities",
+      "target": "30_Entities/Topics/การท่องเที่ยวและการเข้าเมือง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-17-abc-gates-33-nationalities",
+      "target": "30_Entities/Tags/ตม.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-17-abc-gates-33-nationalities",
+      "target": "30_Entities/Tags/สุวรรณภูมิ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-17-abc-gates-33-nationalities",
+      "target": "30_Entities/Tags/abc",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-17-abc-gates-33-nationalities",
+      "target": "30_Entities/Tags/tdac",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-17-abc-gates-33-nationalities",
+      "target": "30_Entities/Tags/ตรวจคนเข้าเมืองอัตโนมัติ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-17-abc-gates-33-nationalities",
+      "target": "30_Entities/Tags/ท่องเที่ยว",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-17-abc-gates-33-nationalities",
+      "target": "30_Entities/Sectors/ท่องเที่ยวและการบิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-17-abc-gates-33-nationalities",
+      "target": "30_Entities/Sectors/ดิจิทัลและเทคโนโลยี",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-17-jppcc-44-reforms",
+      "target": "30_Entities/Units/กรอ.-(คณะกรรมการร่วมภาครัฐและเอกชนเพื่อแก้ไขปัญหาทางเศรษฐกิจ)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-17-jppcc-44-reforms",
+      "target": "30_Entities/Topics/เศรษฐกิจและการค้า",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-17-jppcc-44-reforms",
+      "target": "30_Entities/Tags/reinvent-thailand",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-17-jppcc-44-reforms",
+      "target": "30_Entities/Tags/กรอ.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-17-jppcc-44-reforms",
+      "target": "30_Entities/Tags/การอนุมัติธุรกิจ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-17-jppcc-44-reforms",
+      "target": "30_Entities/Tags/การลงทุน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-17-jppcc-44-reforms",
+      "target": "30_Entities/Tags/สภาพัฒน์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-17-jppcc-44-reforms",
+      "target": "30_Entities/Tags/44-มาตรการ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-17-jppcc-44-reforms",
+      "target": "30_Entities/Sectors/เศรษฐกิจมหภาค",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-17-jppcc-44-reforms",
+      "target": "30_Entities/Sectors/อุตสาหกรรมและการลงทุน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-17-jppcc-44-reforms",
+      "target": "30_Entities/Sectors/ท่องเที่ยวและสุขภาพ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-17-jppcc-44-reforms",
+      "target": "30_Entities/Sectors/ภาครัฐ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-17-pickup-scrappage-incentive",
+      "target": "30_Entities/Units/คณะรัฐมนตรี-(มาตรการส่งเสริมการซื้อรถกระบะใหม่)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-17-pickup-scrappage-incentive",
+      "target": "30_Entities/Topics/เศรษฐกิจและการค้า",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-17-pickup-scrappage-incentive",
+      "target": "30_Entities/Tags/รถกระบะ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-17-pickup-scrappage-incentive",
+      "target": "30_Entities/Tags/ส่วนลด-80,000-บาท",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-17-pickup-scrappage-incentive",
+      "target": "30_Entities/Tags/ซากรถเก่า",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-17-pickup-scrappage-incentive",
+      "target": "30_Entities/Tags/ไบโอดีเซล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-17-pickup-scrappage-incentive",
+      "target": "30_Entities/Tags/สภาอุตสาหกรรม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-17-pickup-scrappage-incentive",
+      "target": "30_Entities/Tags/ครม.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-17-pickup-scrappage-incentive",
+      "target": "30_Entities/Sectors/ยานยนต์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-17-pickup-scrappage-incentive",
+      "target": "30_Entities/Sectors/เกษตร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-17-pickup-scrappage-incentive",
+      "target": "30_Entities/Sectors/การเงินและการธนาคาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-17-pickup-scrappage-incentive",
+      "target": "30_Entities/Sectors/พลังงานทดแทน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-17-pickup-scrappage-incentive",
+      "target": "30_Entities/Sectors/สภาอุตสาหกรรม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-17-platform-fee-approval-rule",
+      "target": "30_Entities/Units/กรมการค้าภายใน-สำนักงานคณะกรรมการการแข่งขันทางการค้า-etda",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-17-platform-fee-approval-rule",
+      "target": "30_Entities/Topics/ดิจิทัลและเทคโนโลยี",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-17-platform-fee-approval-rule",
+      "target": "30_Entities/Tags/แพลตฟอร์มดิจิทัล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-17-platform-fee-approval-rule",
+      "target": "30_Entities/Tags/ค่าธรรมเนียม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-17-platform-fee-approval-rule",
+      "target": "30_Entities/Tags/etda",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-17-platform-fee-approval-rule",
+      "target": "30_Entities/Tags/กขค.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-17-platform-fee-approval-rule",
+      "target": "30_Entities/Tags/shopee",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-17-platform-fee-approval-rule",
+      "target": "30_Entities/Tags/grab",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-17-platform-fee-approval-rule",
+      "target": "30_Entities/Tags/e-commerce",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-17-platform-fee-approval-rule",
+      "target": "30_Entities/Sectors/ดิจิทัลและเทคโนโลยี",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-17-platform-fee-approval-rule",
+      "target": "30_Entities/Sectors/ค้าปลีกและอีคอมเมิร์ซ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-17-platform-fee-approval-rule",
+      "target": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-17-platform-fee-approval-rule",
+      "target": "30_Entities/Sectors/แพลตฟอร์มดิจิทัล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOTS-aggregator-2026-12-17-tourist-fee-450-baht",
+      "target": "30_Entities/Units/สำนักโฆษกรัฐบาล-(ค่าธรรมเนียมนักท่องเที่ยว-450-บาท)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOTS-aggregator-2026-12-17-tourist-fee-450-baht",
+      "target": "30_Entities/Topics/การท่องเที่ยวและการเข้าเมือง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOTS-aggregator-2026-12-17-tourist-fee-450-baht",
+      "target": "30_Entities/Tags/ค่าธรรมเนียมท่องเที่ยว",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOTS-aggregator-2026-12-17-tourist-fee-450-baht",
+      "target": "30_Entities/Tags/450-บาท",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOTS-aggregator-2026-12-17-tourist-fee-450-baht",
+      "target": "30_Entities/Tags/หาดใหญ่",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOTS-aggregator-2026-12-17-tourist-fee-450-baht",
+      "target": "30_Entities/Tags/นักท่องเที่ยวมาเลเซีย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOTS-aggregator-2026-12-17-tourist-fee-450-baht",
+      "target": "30_Entities/Tags/กองทุนส่งเสริมการท่องเที่ยว",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOTS-aggregator-2026-12-17-tourist-fee-450-baht",
+      "target": "30_Entities/Tags/ครม.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOTS-aggregator-2026-12-17-tourist-fee-450-baht",
+      "target": "30_Entities/Sectors/ท่องเที่ยวและการบิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOTS-aggregator-2026-12-17-tourist-fee-450-baht",
+      "target": "30_Entities/Sectors/ประกันภัย",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOTS-aggregator-2026-12-17-tourist-fee-450-baht",
+      "target": "30_Entities/Sectors/ดิจิทัลและเทคโนโลยี",
       "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
