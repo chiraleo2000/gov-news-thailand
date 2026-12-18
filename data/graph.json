@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-17T13:00:07.164Z",
+  "generated_at": "2026-12-18T11:00:05.113Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 8972,
-    "edges": 15541,
+    "nodes": 8987,
+    "edges": 15582,
     "unresolved": 0,
     "by_kind": {
-      "case": 2033,
-      "entity": 6939
+      "case": 2037,
+      "entity": 6950
     },
     "by_entity_group": {
-      "ภาคส่วน": 617,
-      "แท็ก": 4477,
+      "ภาคส่วน": 622,
+      "แท็ก": 4479,
       "หมวด": 1198,
-      "หน่วย": 647
+      "หน่วย": 651
     },
     "by_label": {
-      "เผยแพร่โดย": 2006,
-      "อยู่ในหมวด": 2020,
-      "แท็ก": 9826,
-      "เกี่ยวข้องกับภาคส่วน": 1689
+      "เผยแพร่โดย": 2010,
+      "อยู่ในหมวด": 2024,
+      "แท็ก": 9846,
+      "เกี่ยวข้องกับภาคส่วน": 1702
     }
   },
   "unresolved_samples": [],
@@ -5286,6 +5286,29 @@
       "excerpt": "ศูนย์ข้อมูลคุณภาพอากาศกรุงเทพมหานครรายงานว่า ในช่วงเช้าวันที่ 13 ธันวาคม 2569 ตรวจพบฝุ่นละอองขนาดไม่เกิน 2.5 ไมครอน (PM2.5) ในระดับสีส้ม ซึ่งหมายถึงเริ่มมีผลกระทบต่อสุขภาพ จำนวน 12 พื้นที่ โดยเขตทวีวัฒนามีค่าสูงสุดที่ 45",
       "path": "20_Posts/BMA-aggregator-2026-12-14-bangkok-pm25-12-areas",
       "degree": 10
+    },
+    {
+      "id": "20_Posts/BMA-aggregator-2026-12-18-pm25-orange-bangkok",
+      "title": "กทม. คาดฝุ่น PM2.5 ระดับส้มทั้ง 6 กลุ่มเขตวันที่ 19 ธ.ค. เร่งตรวจควันดำและควบคุมฝุ่นก่อสร้าง ขอเลี่ยงกิจกรรมกลางแจ้ง",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-18",
+      "case_id": "BMA-aggregator-2026-12-18-pm25-orange-bangkok",
+      "crime_type": "สิ่งแวดล้อมและสาธารณสุข",
+      "bureau": "สำนักสิ่งแวดล้อม (คุณภาพอากาศ PM2.5)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "PM2.5",
+        "คุณภาพอากาศ",
+        "กรุงเทพมหานคร",
+        "มลพิษทางอากาศ",
+        "สาธารณสุข"
+      ],
+      "excerpt": "สถานการณ์ฝุ่น PM2.5 ในกรุงเทพมหานครกลับมาน่ากังวลอีกครั้ง โดยนายพรพรหม วิกิตเศรษฐ์ รองผู้ว่าราชการกรุงเทพมหานคร แจ้งเมื่อวันที่ 18 ธันวาคม 2569 ว่าค่าเฉลี่ย PM2.5 24 ชั่วโมงทั่วกรุงเทพฯ เวลา 07.00 น. อยู่ที่ 37.6 ไมโครกร",
+      "path": "20_Posts/BMA-aggregator-2026-12-18-pm25-orange-bangkok",
+      "degree": 11
     },
     {
       "id": "20_Posts/BMA-nationthailand-2026-10-07-bangkok-100bn-flood-defence-plan",
@@ -25323,6 +25346,29 @@
       "degree": 13
     },
     {
+      "id": "20_Posts/MOF-aggregator-2026-12-18-medium-term-fiscal-plan-2028-2031",
+      "title": "ครม. อนุมัติแผนการคลังระยะปานกลาง ปีงบประมาณ 2571-2574 ลดขาดดุลเหลือ 1.99% ของ GDP และหนี้สาธารณะลงสู่ 65.08% ภายในปี 2574",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-18",
+      "case_id": "MOF-aggregator-2026-12-18-medium-term-fiscal-plan-2028-2031",
+      "crime_type": "เศรษฐกิจและการคลัง",
+      "bureau": "แผนการคลังระยะปานกลาง ปีงบประมาณ 2571-2574",
+      "area": "",
+      "status": "",
+      "tags": [
+        "แผนการคลังระยะปานกลาง",
+        "ขาดดุลงบประมาณ",
+        "หนี้สาธารณะ",
+        "กระทรวงการคลัง",
+        "ครม."
+      ],
+      "excerpt": "คณะรัฐมนตรีเห็นชอบแผนการคลังระยะปานกลางสำหรับปีงบประมาณ 2571-2574 (ค.ศ. 2028-2031) เมื่อวันที่ 15 ธันวาคม 2569 โดยนายเอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการคลัง ระบุว่าแผนนี้จะเป็นกรอบกำหนดทิศท",
+      "path": "20_Posts/MOF-aggregator-2026-12-18-medium-term-fiscal-plan-2028-2031",
+      "degree": 10
+    },
+    {
       "id": "20_Posts/MOF-customs.go.th-2026-08-19-bangkok-customs-office-inspection-policy",
       "title": "รักษาการที่ปรึกษาด้านพัฒนาการจัดเก็บภาษี กรมศุลกากร ตรวจเยี่ยมมอบนโยบายสำนักงานศุลกากรกรุงเทพ",
       "kind": "case",
@@ -34185,6 +34231,29 @@
       "degree": 9
     },
     {
+      "id": "20_Posts/PMO-aggregator-2026-12-18-utapao-sez-stamp-duty",
+      "title": "ครม. เห็นชอบหลักการร่างกฎหมายลดอากรแสตมป์เหลือ 0.01% ในเขตส่งเสริมพิเศษเศรษฐกิจอู่ตะเภา เพดานไม่เกิน 100,000 บาทต่อฉบับ",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-18",
+      "case_id": "PMO-aggregator-2026-12-18-utapao-sez-stamp-duty",
+      "crime_type": "เศรษฐกิจและการค้า",
+      "bureau": "คณะรัฐมนตรี (เขตส่งเสริมพิเศษเศรษฐกิจอู่ตะเภา)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "อู่ตะเภา",
+        "อากรแสตมป์",
+        "EEC",
+        "เขตส่งเสริมพิเศษ",
+        "ครม."
+      ],
+      "excerpt": "คณะรัฐมนตรีเห็นชอบในหลักการต่อข้อเสนอลดอากรแสตมป์สำหรับตราสารทางกฎหมาย 7 ประเภทที่ใช้ในการทำธุรกรรมภายในเขตส่งเสริมพิเศษเศรษฐกิจอู่ตะเภา จังหวัดระยอง โดยกำหนดอัตราอากรแสตมป์ลดลงเหลือร้อยละ 0.01 และกำหนดเพดานสูงสุดไม่เกิน",
+      "path": "20_Posts/PMO-aggregator-2026-12-18-utapao-sez-stamp-duty",
+      "degree": 10
+    },
+    {
       "id": "20_Posts/PMO-bangkokbiznews-2026-09-22-cabinet-reshuffle-8-ministries",
       "title": "มติ ครม. วันนี้ (22 ก.ย. 69) แต่งตั้ง-โยกย้ายข้าราชการ 8 กระทรวงรวด",
       "kind": "case",
@@ -36855,6 +36924,29 @@
       "excerpt": "รัฐบาลโดยนายเอกภพ เพียรพิเศษ โฆษกรัฐบาล แถลงเมื่อวันที่ 6 ธันวาคม 2569 ว่าเศรษฐกิจไทยมีสัญญาณฟื้นตัวในไตรมาสสุดท้ายของปี จากการขยายตัวพร้อมกันของรายได้เกษตรกร การส่งออก และการลงทุนภาคเอกชน โดยนายกรัฐมนตรีต้องการให้ผลของก",
       "path": "20_Posts/SPM-aggregator-2026-12-06-recovery-farm-income-exports-investment",
       "degree": 13
+    },
+    {
+      "id": "20_Posts/SPM-aggregator-2026-12-17-thb450-tourist-fee-hat-yai",
+      "title": "รัฐบาลแจง 5 ประเด็นค่าธรรมเนียมนักท่องเที่ยว 450 บาท ยกเว้นผู้ถือบัตรผ่านแดนมาเลเซีย ห่วงผลกระทบเศรษฐกิจหาดใหญ่",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-18",
+      "case_id": "SPM-aggregator-2026-12-17-thb450-tourist-fee-hat-yai",
+      "crime_type": "การท่องเที่ยวและการเข้าเมือง",
+      "bureau": "สำนักโฆษก (ค่าธรรมเนียมนักท่องเที่ยวต่างชาติ)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ค่าธรรมเนียมนักท่องเที่ยว",
+        "หาดใหญ่",
+        "นักท่องเที่ยวมาเลเซีย",
+        "โฆษกรัฐบาล",
+        "ท่องเที่ยว"
+      ],
+      "excerpt": "นางสาวลลิดา เพียรวิวัฒน์ รองโฆษกรัฐบาล ชี้แจงเมื่อวันที่ 17 ธันวาคม 2569 ถึง 5 ประเด็นสำคัญของมติ ครม. เกี่ยวกับค่าธรรมเนียมนักท่องเที่ยวต่างชาติ 450 บาท เพื่อตอบข้อกังวลของประชาชนและผู้ประกอบการในอำเภอหาดใหญ่ จังหวัดสงข",
+      "path": "20_Posts/SPM-aggregator-2026-12-17-thb450-tourist-fee-hat-yai",
+      "degree": 10
     },
     {
       "id": "20_Posts/spm-award-lertrat-20260912",
@@ -48861,6 +48953,23 @@
       "degree": 12
     },
     {
+      "id": "30_Entities/Sectors/การเงินการคลัง",
+      "title": "การเงินการคลัง",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/การเงินการคลัง",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/การเงินการธนาคาร",
       "title": "การเงินการธนาคาร",
       "kind": "entity",
@@ -49062,7 +49171,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การท่องเที่ยว",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/การท่องเที่ยวเชิงนิเวศ",
@@ -49165,6 +49274,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/การบิน",
       "degree": 8
+    },
+    {
+      "id": "30_Entities/Sectors/การบินและโลจิสติกส์",
+      "title": "การบินและโลจิสติกส์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/การบินและโลจิสติกส์",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/การแบ่งปันข้อมูลดิจิทัล",
@@ -49317,7 +49443,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การลงทุน",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Sectors/การลงทุนและตลาดทุน",
@@ -49759,6 +49885,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตรอัจฉริยะ",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ขนส่ง",
+      "title": "ขนส่ง",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ขนส่ง",
       "degree": 1
     },
     {
@@ -51683,6 +51826,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/ที่ปรึกษาด้านภาษี",
+      "title": "ที่ปรึกษาด้านภาษี",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ที่ปรึกษาด้านภาษี",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ทีวีดิจิทัล",
       "title": "ทีวีดิจิทัล",
       "kind": "entity",
@@ -51782,6 +51942,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เทคโนโลยีตรวจวัด",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/เทคโนโลยีตรวจวัดอากาศ",
+      "title": "เทคโนโลยีตรวจวัดอากาศ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/เทคโนโลยีตรวจวัดอากาศ",
       "degree": 1
     },
     {
@@ -52428,7 +52605,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ประกันภัย",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Sectors/ประกันภัยไซเบอร์",
@@ -53261,7 +53438,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ภาครัฐ",
-      "degree": 17
+      "degree": 18
     },
     {
       "id": "30_Entities/Sectors/ภาครัฐดิจิทัล",
@@ -54179,7 +54356,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ระบบชำระเงิน",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/ระบบตรวจจับป้ายทะเบียน-ai",
@@ -55505,7 +55682,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สาธารณสุข",
-      "degree": 20
+      "degree": 21
     },
     {
       "id": "30_Entities/Sectors/สาธารณสุขดิจิทัล",
@@ -55556,7 +55733,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สิ่งแวดล้อม",
-      "degree": 41
+      "degree": 42
     },
     {
       "id": "30_Entities/Sectors/สิ่งแวดล้อมและการจัดการกากของเสีย",
@@ -56219,7 +56396,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อสังหาริมทรัพย์",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Sectors/อสังหาริมทรัพย์สำนักงาน",
@@ -65535,7 +65712,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/eec",
-      "degree": 30
+      "degree": 31
     },
     {
       "id": "30_Entities/Tags/eec-policy-committee",
@@ -75429,7 +75606,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/pm2.5",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "30_Entities/Tags/pmi",
@@ -85680,7 +85857,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงการคลัง",
-      "degree": 45
+      "degree": 46
     },
     {
       "id": "30_Entities/Tags/กระทรวงการคลัง-(สำนักงานเศรษฐกิจการคลัง)",
@@ -86292,7 +86469,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรุงเทพมหานคร",
-      "degree": 21
+      "degree": 22
     },
     {
       "id": "30_Entities/Tags/กรุงเทพฯ",
@@ -90375,6 +90552,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ขาดดุลงบประมาณ",
+      "title": "ขาดดุลงบประมาณ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ขาดดุลงบประมาณ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ข้ามพรมแดน",
       "title": "ข้ามพรมแดน",
       "kind": "entity",
@@ -90984,7 +91178,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เขตส่งเสริมพิเศษ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/เขตสุขภาพที่-12",
@@ -92072,7 +92266,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ครม.",
-      "degree": 81
+      "degree": 83
     },
     {
       "id": "30_Entities/Tags/ครม.-8-ธ.ค.",
@@ -93857,7 +94051,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ค่าธรรมเนียมนักท่องเที่ยว",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/ค่าธรรมเนียมโอน",
@@ -94282,7 +94476,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/คุณภาพอากาศ",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/คุณสมบัติ",
@@ -95132,7 +95326,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/โฆษกรัฐบาล",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/โฆษณาผิดกฎหมาย",
@@ -100708,7 +100902,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ท่องเที่ยว",
-      "degree": 37
+      "degree": 38
     },
     {
       "id": "30_Entities/Tags/ท่องเที่ยวชุมชน",
@@ -103921,7 +104115,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/นักท่องเที่ยวมาเลเซีย",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/นักโทษ",
@@ -109752,7 +109946,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แผนการคลังระยะปานกลาง",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/แผนที่เสี่ยง-3-สี",
@@ -114240,7 +114434,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/มลพิษทางอากาศ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/มลพิษแม่น้ำ",
@@ -126446,7 +126640,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สาธารณสุข",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Tags/สาธารณสุขข้ามพรมแดน",
@@ -128928,7 +129122,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/หนี้สาธารณะ",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/หมดเขต-30-พ.ย.",
@@ -129387,7 +129581,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/หาดใหญ่",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/ห้ามส่งออก",
@@ -130886,6 +131080,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/อากรแสตมป์",
+      "title": "อากรแสตมป์",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/อากรแสตมป์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/อากาศแปรปรวน",
       "title": "อากาศแปรปรวน",
       "kind": "entity",
@@ -132175,7 +132386,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อู่ตะเภา",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/เอกนัฏ-พร้อมพันธุ์",
@@ -136510,7 +136721,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การท่องเที่ยวและการเข้าเมือง",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Topics/การท่องเที่ยวและการค้า",
@@ -150722,7 +150933,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการคลัง",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการค้า",
@@ -150739,7 +150950,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการค้า",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการค้าปลีก",
@@ -152422,7 +152633,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/สิ่งแวดล้อมและสาธารณสุข",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Topics/สิ่งแวดล้อมและอุตสาหกรรม",
@@ -159395,6 +159606,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Units/คณะรัฐมนตรี-(เขตส่งเสริมพิเศษเศรษฐกิจอู่ตะเภา)",
+      "title": "คณะรัฐมนตรี (เขตส่งเสริมพิเศษเศรษฐกิจอู่ตะเภา)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/คณะรัฐมนตรี-(เขตส่งเสริมพิเศษเศรษฐกิจอู่ตะเภา)",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Units/คณะรัฐมนตรี-(ครม.)",
       "title": "คณะรัฐมนตรี (ครม.)",
       "kind": "entity",
@@ -160704,6 +160932,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Units/แผนการคลังระยะปานกลาง-ปีงบประมาณ-2571-2574",
+      "title": "แผนการคลังระยะปานกลาง ปีงบประมาณ 2571-2574",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/แผนการคลังระยะปานกลาง-ปีงบประมาณ-2571-2574",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Units/พรรค",
       "title": "พรรค",
       "kind": "entity",
@@ -161994,6 +162239,23 @@
       "excerpt": "",
       "path": "30_Entities/Units/สำนักโฆษก",
       "degree": 15
+    },
+    {
+      "id": "30_Entities/Units/สำนักโฆษก-(ค่าธรรมเนียมนักท่องเที่ยวต่างชาติ)",
+      "title": "สำนักโฆษก (ค่าธรรมเนียมนักท่องเที่ยวต่างชาติ)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/สำนักโฆษก-(ค่าธรรมเนียมนักท่องเที่ยวต่างชาติ)",
+      "degree": 1
     },
     {
       "id": "30_Entities/Units/สำนักโฆษก-สำนักนายกรัฐมนตรี",
@@ -164050,6 +164312,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สำนักสารนิเทศ-สป",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Units/สำนักสิ่งแวดล้อม-(คุณภาพอากาศ-pm2.5)",
+      "title": "สำนักสิ่งแวดล้อม (คุณภาพอากาศ PM2.5)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/สำนักสิ่งแวดล้อม-(คุณภาพอากาศ-pm2.5)",
       "degree": 1
     },
     {
@@ -241961,6 +242240,211 @@
     {
       "source": "20_Posts/MOTS-aggregator-2026-12-17-tourist-fee-450-baht",
       "target": "30_Entities/Sectors/ดิจิทัลและเทคโนโลยี",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-18-medium-term-fiscal-plan-2028-2031",
+      "target": "30_Entities/Units/แผนการคลังระยะปานกลาง-ปีงบประมาณ-2571-2574",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-18-medium-term-fiscal-plan-2028-2031",
+      "target": "30_Entities/Topics/เศรษฐกิจและการคลัง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-18-medium-term-fiscal-plan-2028-2031",
+      "target": "30_Entities/Tags/แผนการคลังระยะปานกลาง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-18-medium-term-fiscal-plan-2028-2031",
+      "target": "30_Entities/Tags/ขาดดุลงบประมาณ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-18-medium-term-fiscal-plan-2028-2031",
+      "target": "30_Entities/Tags/หนี้สาธารณะ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-18-medium-term-fiscal-plan-2028-2031",
+      "target": "30_Entities/Tags/กระทรวงการคลัง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-18-medium-term-fiscal-plan-2028-2031",
+      "target": "30_Entities/Tags/ครม.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-18-medium-term-fiscal-plan-2028-2031",
+      "target": "30_Entities/Sectors/การเงินการคลัง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-18-medium-term-fiscal-plan-2028-2031",
+      "target": "30_Entities/Sectors/ภาครัฐ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-18-medium-term-fiscal-plan-2028-2031",
+      "target": "30_Entities/Sectors/ที่ปรึกษาด้านภาษี",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-18-utapao-sez-stamp-duty",
+      "target": "30_Entities/Units/คณะรัฐมนตรี-(เขตส่งเสริมพิเศษเศรษฐกิจอู่ตะเภา)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-18-utapao-sez-stamp-duty",
+      "target": "30_Entities/Topics/เศรษฐกิจและการค้า",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-18-utapao-sez-stamp-duty",
+      "target": "30_Entities/Tags/อู่ตะเภา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-18-utapao-sez-stamp-duty",
+      "target": "30_Entities/Tags/อากรแสตมป์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-18-utapao-sez-stamp-duty",
+      "target": "30_Entities/Tags/eec",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-18-utapao-sez-stamp-duty",
+      "target": "30_Entities/Tags/เขตส่งเสริมพิเศษ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-18-utapao-sez-stamp-duty",
+      "target": "30_Entities/Tags/ครม.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-18-utapao-sez-stamp-duty",
+      "target": "30_Entities/Sectors/อสังหาริมทรัพย์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-18-utapao-sez-stamp-duty",
+      "target": "30_Entities/Sectors/การบินและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-18-utapao-sez-stamp-duty",
+      "target": "30_Entities/Sectors/การลงทุน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-17-thb450-tourist-fee-hat-yai",
+      "target": "30_Entities/Units/สำนักโฆษก-(ค่าธรรมเนียมนักท่องเที่ยวต่างชาติ)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-17-thb450-tourist-fee-hat-yai",
+      "target": "30_Entities/Topics/การท่องเที่ยวและการเข้าเมือง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-17-thb450-tourist-fee-hat-yai",
+      "target": "30_Entities/Tags/ค่าธรรมเนียมนักท่องเที่ยว",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-17-thb450-tourist-fee-hat-yai",
+      "target": "30_Entities/Tags/หาดใหญ่",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-17-thb450-tourist-fee-hat-yai",
+      "target": "30_Entities/Tags/นักท่องเที่ยวมาเลเซีย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-17-thb450-tourist-fee-hat-yai",
+      "target": "30_Entities/Tags/โฆษกรัฐบาล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-17-thb450-tourist-fee-hat-yai",
+      "target": "30_Entities/Tags/ท่องเที่ยว",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-17-thb450-tourist-fee-hat-yai",
+      "target": "30_Entities/Sectors/การท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-17-thb450-tourist-fee-hat-yai",
+      "target": "30_Entities/Sectors/ประกันภัย",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-17-thb450-tourist-fee-hat-yai",
+      "target": "30_Entities/Sectors/ระบบชำระเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-18-pm25-orange-bangkok",
+      "target": "30_Entities/Units/สำนักสิ่งแวดล้อม-(คุณภาพอากาศ-pm2.5)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-18-pm25-orange-bangkok",
+      "target": "30_Entities/Topics/สิ่งแวดล้อมและสาธารณสุข",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-18-pm25-orange-bangkok",
+      "target": "30_Entities/Tags/pm2.5",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-18-pm25-orange-bangkok",
+      "target": "30_Entities/Tags/คุณภาพอากาศ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-18-pm25-orange-bangkok",
+      "target": "30_Entities/Tags/กรุงเทพมหานคร",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-18-pm25-orange-bangkok",
+      "target": "30_Entities/Tags/มลพิษทางอากาศ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-18-pm25-orange-bangkok",
+      "target": "30_Entities/Tags/สาธารณสุข",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-18-pm25-orange-bangkok",
+      "target": "30_Entities/Sectors/สิ่งแวดล้อม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-18-pm25-orange-bangkok",
+      "target": "30_Entities/Sectors/สาธารณสุข",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-18-pm25-orange-bangkok",
+      "target": "30_Entities/Sectors/ขนส่ง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-18-pm25-orange-bangkok",
+      "target": "30_Entities/Sectors/เทคโนโลยีตรวจวัดอากาศ",
       "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
