@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-18T13:00:06.700Z",
+  "generated_at": "2026-12-19T11:00:04.861Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 8987,
-    "edges": 15582,
+    "nodes": 9001,
+    "edges": 15610,
     "unresolved": 0,
     "by_kind": {
-      "case": 2037,
-      "entity": 6950
+      "case": 2039,
+      "entity": 6962
     },
     "by_entity_group": {
-      "ภาคส่วน": 622,
-      "แท็ก": 4479,
+      "ภาคส่วน": 626,
+      "แท็ก": 4485,
       "หมวด": 1198,
-      "หน่วย": 651
+      "หน่วย": 653
     },
     "by_label": {
-      "เผยแพร่โดย": 2010,
-      "อยู่ในหมวด": 2024,
-      "แท็ก": 9846,
-      "เกี่ยวข้องกับภาคส่วน": 1702
+      "เผยแพร่โดย": 2012,
+      "อยู่ในหมวด": 2026,
+      "แท็ก": 9858,
+      "เกี่ยวข้องกับภาคส่วน": 1714
     }
   },
   "unresolved_samples": [],
@@ -25369,6 +25369,30 @@
       "degree": 10
     },
     {
+      "id": "20_Posts/MOF-aggregator-2026-12-19-three-new-taxes-45-8bn-fiscal-2028",
+      "title": "คลังพิจารณา 3 มาตรการภาษีใหม่ หวังเพิ่มรายได้ 4.58 หมื่นล้านบาทในปีงบประมาณ 2571 หลังเลื่อนขึ้น VAT",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-19",
+      "case_id": "MOF-aggregator-2026-12-19-three-new-taxes-45-8bn-fiscal-2028",
+      "crime_type": "เศรษฐกิจและการคลัง",
+      "bureau": "มาตรการรายได้ภาษี ปีงบประมาณ 2571",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ภาษีขาออก",
+        "ภาษีคาร์บอน",
+        "ภาษีธุรกิจเฉพาะ",
+        "แผนการคลังระยะปานกลาง",
+        "VAT",
+        "กระทรวงการคลัง"
+      ],
+      "excerpt": "กระทรวงการคลังกำลังพิจารณามาตรการภาษีใหม่สามรายการที่คาดว่าจะเพิ่มรายได้รวมประมาณ 45,800 ล้านบาทในปีงบประมาณ 2571 (ค.ศ. 2028) ภายหลังการเลื่อนแผนปรับขึ้นภาษีมูลค่าเพิ่มออกไป ข้อมูลดังกล่าวปรากฏในกลยุทธ์ด้านรายได้ภายใต้กร",
+      "path": "20_Posts/MOF-aggregator-2026-12-19-three-new-taxes-45-8bn-fiscal-2028",
+      "degree": 16
+    },
+    {
       "id": "20_Posts/MOF-customs.go.th-2026-08-19-bangkok-customs-office-inspection-policy",
       "title": "รักษาการที่ปรึกษาด้านพัฒนาการจัดเก็บภาษี กรมศุลกากร ตรวจเยี่ยมมอบนโยบายสำนักงานศุลกากรกรุงเทพ",
       "kind": "case",
@@ -32354,6 +32378,30 @@
       "excerpt": "เมื่อวันที่ 22 พฤศจิกายน 2569 พล.อ.ชัยพฤกษ์ ด้วงประพัฒน์ เลขาธิการสภาความมั่นคงแห่งชาติ (สมช.) ลงพื้นที่ฐานปฏิบัติการบ้านม้งเก้าหลัง จังหวัดเชียงราย ซึ่งมองเห็นที่ตั้งเหมืองแร่ฝั่งเมียนมาได้ชัดเจน เพื่อติดตามสถานการณ์และ",
       "path": "20_Posts/NSC-aggregator-2026-11-22-nsc-chiang-rai-myanmar-mines-chemical-border-control-list-jwg-nov25-nov22",
       "degree": 14
+    },
+    {
+      "id": "20_Posts/NSC-aggregator-2026-12-19-myanmar-nationals-rules-kyaw-han",
+      "title": "สมช. พิจารณาปรับกฎระเบียบสำหรับคนสัญชาติเมียนมาในไทย หลังคดีควบคุมตัวพล.ต.จ๊อ ฮัน ผู้นำกองทัพอาระกัน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-19",
+      "case_id": "NSC-aggregator-2026-12-19-myanmar-nationals-rules-kyaw-han",
+      "crime_type": "ความมั่นคงและต่างประเทศ",
+      "bureau": "สภาความมั่นคงแห่งชาติ (กฎระเบียบคนสัญชาติเมียนมา)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "สมช.",
+        "เมียนมา",
+        "กองทัพอาระกัน",
+        "การส่งผู้ร้ายข้ามแดน",
+        "ความมั่นคงชายแดน",
+        "Yadana"
+      ],
+      "excerpt": "สภาความมั่นคงแห่งชาติ (สมช.) กำลังพิจารณาปรับเปลี่ยนกฎระเบียบสำหรับคนสัญชาติเมียนมาที่อาศัยอยู่ในประเทศไทย รวมถึงกลุ่มชาติพันธุ์ต่าง ๆ หลังเหตุการณ์ที่เจ้าหน้าที่ตรวจคนเข้าเมืองควบคุมตัวพลจัตวาจ๊อ ฮัน วัย 64 ปี ที่ท่าอาก",
+      "path": "20_Posts/NSC-aggregator-2026-12-19-myanmar-nationals-rules-kyaw-han",
+      "degree": 12
     },
     {
       "id": "20_Posts/nsc-drone-warfare-2026-06-18-q7r8s9t0",
@@ -48967,7 +49015,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การเงินการคลัง",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/การเงินการธนาคาร",
@@ -50361,7 +50409,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ความมั่นคง",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Sectors/ความมั่นคงชายแดน",
@@ -51670,7 +51718,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ท่องเที่ยวและการบิน",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/ท่องเที่ยวและสุขภาพ",
@@ -51840,7 +51888,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ที่ปรึกษาด้านภาษี",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/ทีวีดิจิทัล",
@@ -53098,7 +53146,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงาน",
-      "degree": 40
+      "degree": 41
     },
     {
       "id": "30_Entities/Sectors/พลังงานชีวภาพ",
@@ -53183,6 +53231,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงานและสาธารณูปโภค",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/พลังงานและสิ่งแวดล้อม",
+      "title": "พลังงานและสิ่งแวดล้อม",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/พลังงานและสิ่งแวดล้อม",
       "degree": 1
     },
     {
@@ -53560,6 +53625,40 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/ภาษีขาออก",
+      "title": "ภาษีขาออก",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ภาษีขาออก",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ภาษีคาร์บอน",
+      "title": "ภาษีคาร์บอน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ภาษีคาร์บอน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ภาษีเงินได้บุคคลธรรมดา",
       "title": "ภาษีเงินได้บุคคลธรรมดา",
       "kind": "entity",
@@ -53643,6 +53742,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/ภาษีที่ดิน",
       "degree": 3
+    },
+    {
+      "id": "30_Entities/Sectors/ภาษีธุรกิจเฉพาะ",
+      "title": "ภาษีธุรกิจเฉพาะ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ภาษีธุรกิจเฉพาะ",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/ภาษีนำเข้า",
@@ -54730,7 +54846,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/แรงงานต่างด้าว",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/แรงงานต่างประเทศ",
@@ -55733,7 +55849,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สิ่งแวดล้อม",
-      "degree": 42
+      "degree": 43
     },
     {
       "id": "30_Entities/Sectors/สิ่งแวดล้อมและการจัดการกากของเสีย",
@@ -56566,7 +56682,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อีคอมเมิร์ซ",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/อีเวนต์และการจัดการฝูงชน",
@@ -82287,7 +82403,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/vat",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/vector-borne-disease",
@@ -83188,6 +83304,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/y-series",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/yadana",
+      "title": "Yadana",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/yadana",
       "degree": 1
     },
     {
@@ -85857,7 +85990,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงการคลัง",
-      "degree": 46
+      "degree": 47
     },
     {
       "id": "30_Entities/Tags/กระทรวงการคลัง-(สำนักงานเศรษฐกิจการคลัง)",
@@ -86929,6 +87062,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/กองทัพอากาศ",
       "degree": 3
+    },
+    {
+      "id": "30_Entities/Tags/กองทัพอาระกัน",
+      "title": "กองทัพอาระกัน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/กองทัพอาระกัน",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/กองทุน",
@@ -88952,6 +89102,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/การศึกษา",
       "degree": 6
+    },
+    {
+      "id": "30_Entities/Tags/การส่งผู้ร้ายข้ามแดน",
+      "title": "การส่งผู้ร้ายข้ามแดน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/การส่งผู้ร้ายข้ามแดน",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/การส่งออก",
@@ -93116,7 +93283,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ความมั่นคงชายแดน",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ความมั่นคงไซเบอร์",
@@ -109946,7 +110113,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แผนการคลังระยะปานกลาง",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/แผนที่เสี่ยง-3-สี",
@@ -113638,6 +113805,40 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ภาษีขาออก",
+      "title": "ภาษีขาออก",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ภาษีขาออก",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ภาษีคาร์บอน",
+      "title": "ภาษีคาร์บอน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ภาษีคาร์บอน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ภาษีเงินได้บุคคลธรรมดา",
       "title": "ภาษีเงินได้บุคคลธรรมดา",
       "kind": "entity",
@@ -113704,6 +113905,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/ภาษีที่ดิน",
       "degree": 3
+    },
+    {
+      "id": "30_Entities/Tags/ภาษีธุรกิจเฉพาะ",
+      "title": "ภาษีธุรกิจเฉพาะ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ภาษีธุรกิจเฉพาะ",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/ภาษีนำเข้า",
@@ -115607,7 +115825,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เมียนมา",
-      "degree": 18
+      "degree": 19
     },
     {
       "id": "30_Entities/Tags/เมียวดี",
@@ -124906,7 +125124,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สมช.",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/สมเด็จพระเจ้าลูกเธอ",
@@ -141617,7 +141835,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/ความมั่นคงและต่างประเทศ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Topics/ความมั่นคงและยาเสพติด",
@@ -150933,7 +151151,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการคลัง",
-      "degree": 20
+      "degree": 21
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการค้า",
@@ -161272,6 +161490,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Units/มาตรการรายได้ภาษี-ปีงบประมาณ-2571",
+      "title": "มาตรการรายได้ภาษี ปีงบประมาณ 2571",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/มาตรการรายได้ภาษี-ปีงบประมาณ-2571",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Units/ยุติธรรม",
       "title": "ยุติธรรม",
       "kind": "entity",
@@ -161932,6 +162167,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สภาความมั่นคงแห่งชาติ",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Units/สภาความมั่นคงแห่งชาติ-(กฎระเบียบคนสัญชาติเมียนมา)",
+      "title": "สภาความมั่นคงแห่งชาติ (กฎระเบียบคนสัญชาติเมียนมา)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/สภาความมั่นคงแห่งชาติ-(กฎระเบียบคนสัญชาติเมียนมา)",
       "degree": 1
     },
     {
@@ -242445,6 +242697,146 @@
     {
       "source": "20_Posts/BMA-aggregator-2026-12-18-pm25-orange-bangkok",
       "target": "30_Entities/Sectors/เทคโนโลยีตรวจวัดอากาศ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-19-three-new-taxes-45-8bn-fiscal-2028",
+      "target": "30_Entities/Units/มาตรการรายได้ภาษี-ปีงบประมาณ-2571",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-19-three-new-taxes-45-8bn-fiscal-2028",
+      "target": "30_Entities/Topics/เศรษฐกิจและการคลัง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-19-three-new-taxes-45-8bn-fiscal-2028",
+      "target": "30_Entities/Tags/ภาษีขาออก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-19-three-new-taxes-45-8bn-fiscal-2028",
+      "target": "30_Entities/Tags/ภาษีคาร์บอน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-19-three-new-taxes-45-8bn-fiscal-2028",
+      "target": "30_Entities/Tags/ภาษีธุรกิจเฉพาะ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-19-three-new-taxes-45-8bn-fiscal-2028",
+      "target": "30_Entities/Tags/แผนการคลังระยะปานกลาง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-19-three-new-taxes-45-8bn-fiscal-2028",
+      "target": "30_Entities/Tags/vat",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-19-three-new-taxes-45-8bn-fiscal-2028",
+      "target": "30_Entities/Tags/กระทรวงการคลัง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-19-three-new-taxes-45-8bn-fiscal-2028",
+      "target": "30_Entities/Sectors/การเงินการคลัง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-19-three-new-taxes-45-8bn-fiscal-2028",
+      "target": "30_Entities/Sectors/ท่องเที่ยวและการบิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-19-three-new-taxes-45-8bn-fiscal-2028",
+      "target": "30_Entities/Sectors/อีคอมเมิร์ซ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-19-three-new-taxes-45-8bn-fiscal-2028",
+      "target": "30_Entities/Sectors/พลังงานและสิ่งแวดล้อม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-19-three-new-taxes-45-8bn-fiscal-2028",
+      "target": "30_Entities/Sectors/ที่ปรึกษาด้านภาษี",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-19-three-new-taxes-45-8bn-fiscal-2028",
+      "target": "30_Entities/Sectors/ภาษีขาออก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-19-three-new-taxes-45-8bn-fiscal-2028",
+      "target": "30_Entities/Sectors/ภาษีคาร์บอน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-19-three-new-taxes-45-8bn-fiscal-2028",
+      "target": "30_Entities/Sectors/ภาษีธุรกิจเฉพาะ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NSC-aggregator-2026-12-19-myanmar-nationals-rules-kyaw-han",
+      "target": "30_Entities/Units/สภาความมั่นคงแห่งชาติ-(กฎระเบียบคนสัญชาติเมียนมา)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/NSC-aggregator-2026-12-19-myanmar-nationals-rules-kyaw-han",
+      "target": "30_Entities/Topics/ความมั่นคงและต่างประเทศ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/NSC-aggregator-2026-12-19-myanmar-nationals-rules-kyaw-han",
+      "target": "30_Entities/Tags/สมช.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NSC-aggregator-2026-12-19-myanmar-nationals-rules-kyaw-han",
+      "target": "30_Entities/Tags/เมียนมา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NSC-aggregator-2026-12-19-myanmar-nationals-rules-kyaw-han",
+      "target": "30_Entities/Tags/กองทัพอาระกัน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NSC-aggregator-2026-12-19-myanmar-nationals-rules-kyaw-han",
+      "target": "30_Entities/Tags/การส่งผู้ร้ายข้ามแดน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NSC-aggregator-2026-12-19-myanmar-nationals-rules-kyaw-han",
+      "target": "30_Entities/Tags/ความมั่นคงชายแดน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NSC-aggregator-2026-12-19-myanmar-nationals-rules-kyaw-han",
+      "target": "30_Entities/Tags/yadana",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NSC-aggregator-2026-12-19-myanmar-nationals-rules-kyaw-han",
+      "target": "30_Entities/Sectors/พลังงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NSC-aggregator-2026-12-19-myanmar-nationals-rules-kyaw-han",
+      "target": "30_Entities/Sectors/ความมั่นคง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NSC-aggregator-2026-12-19-myanmar-nationals-rules-kyaw-han",
+      "target": "30_Entities/Sectors/แรงงานต่างด้าว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NSC-aggregator-2026-12-19-myanmar-nationals-rules-kyaw-han",
+      "target": "30_Entities/Sectors/สิ่งแวดล้อม",
       "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
