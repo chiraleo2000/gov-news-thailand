@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-19T13:00:08.527Z",
+  "generated_at": "2026-12-20T11:00:05.551Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 9001,
-    "edges": 15610,
+    "nodes": 9020,
+    "edges": 15662,
     "unresolved": 0,
     "by_kind": {
-      "case": 2039,
-      "entity": 6962
+      "case": 2044,
+      "entity": 6976
     },
     "by_entity_group": {
-      "ภาคส่วน": 626,
-      "แท็ก": 4485,
-      "หมวด": 1198,
-      "หน่วย": 653
+      "ภาคส่วน": 630,
+      "แท็ก": 4493,
+      "หมวด": 1199,
+      "หน่วย": 654
     },
     "by_label": {
-      "เผยแพร่โดย": 2012,
-      "อยู่ในหมวด": 2026,
-      "แท็ก": 9858,
-      "เกี่ยวข้องกับภาคส่วน": 1714
+      "เผยแพร่โดย": 2017,
+      "อยู่ในหมวด": 2031,
+      "แท็ก": 9887,
+      "เกี่ยวข้องกับภาคส่วน": 1727
     }
   },
   "unresolved_samples": [],
@@ -2208,6 +2208,30 @@
       "excerpt": "สมาชิกสภา กทม. จากพรรคประชาชน นางสาวเนอส ภัทราภรณ์ ได้รับเลือกเป็นประธานสภากรุงเทพมหานคร ประกาศจุดยืนชูสภาโปร่งใส ตรวจสอบได้ และจะผลักดันอำนาจสภาให้มีบทบาทตรวจสอบฝ่ายบริหารของผู้ว่าฯ กทม. อย่างมีประสิทธิภาพ ชัยชนะนี้สะท้",
       "path": "20_Posts/ad8e20bfb6800755b79507b7bdf828f18cfbf0bd",
       "degree": 6
+    },
+    {
+      "id": "20_Posts/AEROTHAI-aggregator-2026-12-20-pm25-flights-until-mar-2027",
+      "title": "ปฏิบัติการบินลดฝุ่น PM2.5 เหนือกรุงเทพฯ และ 5 จังหวัดใกล้เคียง เดินหน้าถึง 31 มีนาคม 2570",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-20",
+      "case_id": "AEROTHAI-aggregator-2026-12-20-pm25-flights-until-mar-2027",
+      "crime_type": "สิ่งแวดล้อมและสาธารณสุข",
+      "bureau": "บริษัท วิทยุการบินแห่งประเทศไทย (AEROTHAI)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "PM2.5",
+        "ฝนหลวง",
+        "AEROTHAI",
+        "กรุงเทพมหานคร",
+        "ฝุ่นละออง",
+        "การบิน"
+      ],
+      "excerpt": "ประเทศไทยเริ่มปฏิบัติการบินเพื่อช่วยลดความเข้มข้นของฝุ่นละอองขนาดเล็ก PM2.5 เหนือกรุงเทพมหานครและอีก 5 จังหวัดใกล้เคียง เมื่อวันเสาร์ที่ 19 ธันวาคม 2569 โดยกำหนดให้ปฏิบัติการต่อเนื่องไปจนถึงวันที่ 31 มีนาคม 2570 ภารกิจนี",
+      "path": "20_Posts/AEROTHAI-aggregator-2026-12-20-pm25-flights-until-mar-2027",
+      "degree": 12
     },
     {
       "id": "20_Posts/AEROTHAI-ryt9.com-2026-08-25-aerothai-digital-tower-thailand",
@@ -10499,6 +10523,29 @@
       "excerpt": "กรมการขนส่งทางบก (ขบ.) กระทรวงคมนาคม ออกประกาศกำหนดให้รถเพื่อการพาณิชย์ต่างชาติบางประเภทที่ปฏิบัติการในประเทศไทยต้องติดตั้งอุปกรณ์ติดตามตำแหน่ง GPS โดยมีผลบังคับตั้งแต่วันที่ 1 มกราคม 2570 เป้าหมายที่รัฐระบุไว้คือการสกัด",
       "path": "20_Posts/DLT-aggregator-2026-12-11-foreign-trucks-gps-2027",
       "degree": 15
+    },
+    {
+      "id": "20_Posts/DLT-aggregator-2026-12-20-free-vehicle-check-new-year",
+      "title": "รัฐบาลชวนประชาชนนำรถเข้าตรวจสภาพฟรี 20 รายการ ก่อนเดินทางปีใหม่ ถึง 31 ธันวาคม 2569",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-20",
+      "case_id": "DLT-aggregator-2026-12-20-free-vehicle-check-new-year",
+      "crime_type": "คมนาคมและความปลอดภัยทางถนน",
+      "bureau": "กรมการขนส่งทางบก",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ตรวจรถฟรี",
+        "ปีใหม่ 2570",
+        "กรมการขนส่งทางบก",
+        "EV Ready",
+        "ความปลอดภัยทางถนน"
+      ],
+      "excerpt": "น.ส.พลอยทะเล ลักษมีแสงจันทร์ รองโฆษกประจำสำนักนายกรัฐมนตรี เปิดเผยเมื่อวันที่ 20 ธันวาคม 2569 ว่ารัฐบาลห่วงใยความปลอดภัยในการเดินทางของประชาชนช่วงเทศกาลปีใหม่ จึงกำชับทุกส่วนราชการให้อำนวยความสะดวกตลอดการเดินทางเพื่อลดคว",
+      "path": "20_Posts/DLT-aggregator-2026-12-20-free-vehicle-check-new-year",
+      "degree": 7
     },
     {
       "id": "20_Posts/dlt-interprovincial-busfare-hike-20260915",
@@ -21649,6 +21696,31 @@
       "degree": 10
     },
     {
+      "id": "20_Posts/MHESI-aggregator-2026-12-20-dust-free-rooms-north-57",
+      "title": "ภาคเหนือสร้างห้องปลอดฝุ่นแล้ว 57 ห้อง ก่อนฤดูหมอกควัน อว. เตรียมขยายอีก 300 แห่งในปีงบประมาณ 2570",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-20",
+      "case_id": "MHESI-aggregator-2026-12-20-dust-free-rooms-north-57",
+      "crime_type": "สิ่งแวดล้อมและสาธารณสุข",
+      "bureau": "กระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ห้องปลอดฝุ่น",
+        "PM2.5",
+        "NARIT",
+        "PM2.5 Fighter",
+        "ภาคเหนือ",
+        "อว.",
+        "พม."
+      ],
+      "excerpt": "ภาคเหนือของไทยสร้างห้องปลอดฝุ่นเสร็จแล้ว 57 ห้อง ใน 16 สถานที่ ครอบคลุมจังหวัดเชียงใหม่ เชียงราย ลำพูน และลำปาง ก่อนเข้าสู่ฤดูหมอกควันประจำปี นายยศชนัน วงศ์สวัสดิ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการอุดมศึกษา วิทย",
+      "path": "20_Posts/MHESI-aggregator-2026-12-20-dust-free-rooms-north-57",
+      "degree": 13
+    },
+    {
       "id": "20_Posts/MHESI-gistda.or.th-2026-08-18-gistda-space-tech-flood-drought-central-region",
       "title": "GISTDA นำเทคโนโลยีอวกาศและภูมิสารสนเทศ สนับสนุนบริหารจัดการอุทกภัยและภัยแล้งภาคกลาง",
       "kind": "case",
@@ -29134,6 +29206,29 @@
       "excerpt": "กัปตันภัทรรัศมิ์ ทองสลวยกร รองโฆษกรัฐบาล แถลงเมื่อวันที่ 12 ธันวาคม 2569 ว่ารัฐบาลกำลังขยายโครงการห้องปลอดฝุ่นแบบบูรณาการ เพื่อคุ้มครองกลุ่มเปราะบาง โดยเฉพาะเด็กและผู้สูงอายุ จากผลกระทบของฝุ่นละอองขนาดเล็ก PM2.5 โครงการน",
       "path": "20_Posts/MSDHS-aggregator-2026-12-13-clean-air-rooms-expand",
       "degree": 10
+    },
+    {
+      "id": "20_Posts/MSDHS-aggregator-2026-12-20-airbnb-free-shelter-project",
+      "title": "พม. เตรียมจับมือ Airbnb จัดที่พักฉุกเฉินฟรีให้ผู้ประสบภัยและผู้ป่วยยากไร้ที่ต้องรักษาตัวไกลบ้าน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-20",
+      "case_id": "MSDHS-aggregator-2026-12-20-airbnb-free-shelter-project",
+      "crime_type": "สังคมและสวัสดิการ",
+      "bureau": "กระทรวง พม.",
+      "area": "",
+      "status": "",
+      "tags": [
+        "Airbnb",
+        "ที่พักฉุกเฉิน",
+        "ผู้ประสบภัย",
+        "พม.",
+        "สวัสดิการสังคม"
+      ],
+      "excerpt": "รัฐบาลอยู่ระหว่างดำเนินโครงการร่วมกับแพลตฟอร์มจองที่พัก Airbnb เพื่อจัดหาที่พักฉุกเฉินฟรีให้ผู้ประสบภัยที่ขาดแคลนและผู้ป่วยที่ต้องเดินทางไปรักษาตัวไกลจากบ้าน นางภัทรธรรม ทองสุลักษณ์ รองโฆษกรัฐบาล เปิดเผยเมื่อวันเสาร์ที่ ",
+      "path": "20_Posts/MSDHS-aggregator-2026-12-20-airbnb-free-shelter-project",
+      "degree": 7
     },
     {
       "id": "20_Posts/msdhs-child-youth-plan3-approved-20260630",
@@ -36995,6 +37090,30 @@
       "excerpt": "นางสาวลลิดา เพียรวิวัฒน์ รองโฆษกรัฐบาล ชี้แจงเมื่อวันที่ 17 ธันวาคม 2569 ถึง 5 ประเด็นสำคัญของมติ ครม. เกี่ยวกับค่าธรรมเนียมนักท่องเที่ยวต่างชาติ 450 บาท เพื่อตอบข้อกังวลของประชาชนและผู้ประกอบการในอำเภอหาดใหญ่ จังหวัดสงข",
       "path": "20_Posts/SPM-aggregator-2026-12-17-thb450-tourist-fee-hat-yai",
       "degree": 10
+    },
+    {
+      "id": "20_Posts/SPM-aggregator-2026-12-20-thai-us-art-talks-desombre",
+      "title": "อนุทินหารือผู้ช่วยรัฐมนตรีต่างประเทศสหรัฐฯ ผลักดันความตกลงการค้าต่างตอบแทน เล็งพิธีลงนามที่วอชิงตัน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-20",
+      "case_id": "SPM-aggregator-2026-12-20-thai-us-art-talks-desombre",
+      "crime_type": "ความมั่นคงและต่างประเทศ",
+      "bureau": "สำนักโฆษกประจำสำนักนายกรัฐมนตรี",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ไทย-สหรัฐฯ",
+        "ข้อตกลงการค้าต่างตอบแทน",
+        "ART",
+        "พลังงาน",
+        "การลงทุน",
+        "อนุทิน"
+      ],
+      "excerpt": "เมื่อวันศุกร์ที่ 18 ธันวาคม 2569 นายอนุทิน ชาญวีรกูล นายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงมหาดไทย พบหารือกับนายไมเคิล จอร์จ เดอซอมเบร ผู้ช่วยรัฐมนตรีว่าการกระทรวงการต่างประเทศสหรัฐฯ ฝ่ายกิจการเอเชียตะวันออกและแปซิฟิก ที่ก",
+      "path": "20_Posts/SPM-aggregator-2026-12-20-thai-us-art-talks-desombre",
+      "degree": 13
     },
     {
       "id": "20_Posts/spm-award-lertrat-20260912",
@@ -48947,7 +49066,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การค้าระหว่างประเทศ",
-      "degree": 22
+      "degree": 23
     },
     {
       "id": "30_Entities/Sectors/การค้าและการลงทุน",
@@ -49321,7 +49440,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การบิน",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Sectors/การบินและโลจิสติกส์",
@@ -49492,6 +49611,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/การลงทุน",
       "degree": 6
+    },
+    {
+      "id": "30_Entities/Sectors/การลงทุนต่างประเทศ",
+      "title": "การลงทุนต่างประเทศ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/การลงทุนต่างประเทศ",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/การลงทุนและตลาดทุน",
@@ -52044,6 +52180,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/เทคโนโลยีฟอกอากาศ",
+      "title": "เทคโนโลยีฟอกอากาศ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/เทคโนโลยีฟอกอากาศ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/เทคโนโลยีภูมิสารสนเทศ",
       "title": "เทคโนโลยีภูมิสารสนเทศ",
       "kind": "entity",
@@ -52058,6 +52211,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เทคโนโลยีภูมิสารสนเทศ",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/เทคโนโลยีสภาพอากาศ",
+      "title": "เทคโนโลยีสภาพอากาศ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/เทคโนโลยีสภาพอากาศ",
       "degree": 1
     },
     {
@@ -53146,7 +53316,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงาน",
-      "degree": 41
+      "degree": 42
     },
     {
       "id": "30_Entities/Sectors/พลังงานชีวภาพ",
@@ -53180,7 +53350,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงานทดแทน",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Sectors/พลังงานนิวเคลียร์",
@@ -54387,6 +54557,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ระบบ-gps-และ-iot",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ระบบ-iot",
+      "title": "ระบบ IoT",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ระบบ-iot",
       "degree": 1
     },
     {
@@ -55798,7 +55985,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สาธารณสุข",
-      "degree": 21
+      "degree": 23
     },
     {
       "id": "30_Entities/Sectors/สาธารณสุขดิจิทัล",
@@ -55849,7 +56036,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สิ่งแวดล้อม",
-      "degree": 43
+      "degree": 45
     },
     {
       "id": "30_Entities/Sectors/สิ่งแวดล้อมและการจัดการกากของเสีย",
@@ -56767,7 +56954,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อุตสาหกรรมการผลิต",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/อุตสาหกรรมกุ้ง",
@@ -58385,6 +58572,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/aerothai",
+      "title": "AEROTHAI",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/aerothai",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/afnc",
       "title": "AFNC",
       "kind": "entity",
@@ -59133,6 +59337,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/airbnb",
+      "title": "Airbnb",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/airbnb",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/airport",
       "title": "airport",
       "kind": "entity",
@@ -59878,7 +60099,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/art",
-      "degree": 23
+      "degree": 24
     },
     {
       "id": "30_Entities/Tags/art-ไทย-สหรัฐ",
@@ -66712,6 +66933,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ev-board",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ev-ready",
+      "title": "EV Ready",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ev-ready",
       "degree": 1
     },
     {
@@ -73954,7 +74192,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/narit",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/national-cloud",
@@ -75722,7 +75960,24 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/pm2.5",
-      "degree": 20
+      "degree": 22
+    },
+    {
+      "id": "30_Entities/Tags/pm2.5-fighter",
+      "title": "PM2.5 Fighter",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/pm2.5-fighter",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/pmi",
@@ -84562,7 +84817,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมการขนส่งทางบก",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/กรมการขนส่งทางราง",
@@ -86602,7 +86857,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรุงเทพมหานคร",
-      "degree": 22
+      "degree": 23
     },
     {
       "id": "30_Entities/Tags/กรุงเทพฯ",
@@ -88489,7 +88744,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/การบิน",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/การบินไทย",
@@ -88982,7 +89237,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/การลงทุน",
-      "degree": 27
+      "degree": 28
     },
     {
       "id": "30_Entities/Tags/การลงทุน-ai",
@@ -90461,6 +90716,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ข้อตกลงการค้าตอบแทน",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ข้อตกลงการค้าต่างตอบแทน",
+      "title": "ข้อตกลงการค้าต่างตอบแทน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ข้อตกลงการค้าต่างตอบแทน",
       "degree": 1
     },
     {
@@ -93062,7 +93334,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ความปลอดภัยทางถนน",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/ความปลอดภัยทางรังสี",
@@ -99610,6 +99882,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ตรวจรถฟรี",
+      "title": "ตรวจรถฟรี",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ตรวจรถฟรี",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ตรวจราชการ",
       "title": "ตรวจราชการ",
       "kind": "entity",
@@ -101905,6 +102194,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ที่พักฉุกเฉิน",
+      "title": "ที่พักฉุกเฉิน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ที่พักฉุกเฉิน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ที่พักอาศัยให้เช่า",
       "title": "ที่พักอาศัยให้เช่า",
       "kind": "entity",
@@ -102803,7 +103109,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ไทย-สหรัฐฯ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ไทยคม",
@@ -109127,7 +109433,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ปีใหม่-2570",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/ปุ๋ย",
@@ -109810,6 +110116,23 @@
       "degree": 8
     },
     {
+      "id": "30_Entities/Tags/ผู้ประสบภัย",
+      "title": "ผู้ประสบภัย",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ผู้ประสบภัย",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ผู้ป่วยฉุกเฉินวิกฤต",
       "title": "ผู้ป่วยฉุกเฉินวิกฤต",
       "kind": "entity",
@@ -110402,7 +110725,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ฝนหลวง",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/ฝ่ายค้าน",
@@ -110572,7 +110895,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ฝุ่นละออง",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/เฝ้าระวัง",
@@ -111150,7 +111473,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/พม.",
-      "degree": 7
+      "degree": 9
     },
     {
       "id": "30_Entities/Tags/พม่า",
@@ -111728,7 +112051,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/พลังงาน",
-      "degree": 29
+      "degree": 30
     },
     {
       "id": "30_Entities/Tags/พลังงานชีวภาพ",
@@ -113615,7 +113938,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ภาคเหนือ",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/ภาคอีสาน",
@@ -125957,7 +126280,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สวัสดิการสังคม",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/สวิตเซอร์แลนด์",
@@ -129731,7 +130054,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ห้องปลอดฝุ่น",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/หัวจ่ายน้ำมัน",
@@ -130394,7 +130717,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อนุทิน",
-      "degree": 44
+      "degree": 45
     },
     {
       "id": "30_Entities/Tags/อนุทิน-ชาญวีรกูล",
@@ -130853,7 +131176,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อว.",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Tags/อวกาศ",
@@ -140665,6 +140988,23 @@
       "degree": 7
     },
     {
+      "id": "30_Entities/Topics/คมนาคมและความปลอดภัยทางถนน",
+      "title": "คมนาคมและความปลอดภัยทางถนน",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/คมนาคมและความปลอดภัยทางถนน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Topics/คมนาคมและโครงสร้างพื้นฐาน",
       "title": "คมนาคมและโครงสร้างพื้นฐาน",
       "kind": "entity",
@@ -141835,7 +142175,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/ความมั่นคงและต่างประเทศ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Topics/ความมั่นคงและยาเสพติด",
@@ -152171,7 +152511,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/สังคมและสวัสดิการ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Topics/สาธารณภัย-น้ำท่วม",
@@ -152851,7 +153191,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/สิ่งแวดล้อมและสาธารณสุข",
-      "degree": 2
+      "degree": 4
     },
     {
       "id": "30_Entities/Topics/สิ่งแวดล้อมและอุตสาหกรรม",
@@ -155418,7 +155758,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมการขนส่งทางบก",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Units/กรมการขนส่งทางบก-(dlt)",
@@ -157101,7 +157441,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวง-พม.",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Units/กระทรวง-อว.",
@@ -157509,7 +157849,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงการอุดมศึกษา-วิทยาศาสตร์-วิจัยและนวัตกรรม",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Units/กระทรวงการอุดมศึกษา-วิทยาศาสตร์-วิจัยและนวัตกรรม-(อว.)",
@@ -160878,6 +161218,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Units/บริษัท-วิทยุการบินแห่งประเทศไทย-(aerothai)",
+      "title": "บริษัท วิทยุการบินแห่งประเทศไทย (AEROTHAI)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/บริษัท-วิทยุการบินแห่งประเทศไทย-(aerothai)",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Units/บริษัท-วิทยุการบินแห่งประเทศไทย-จำกัด-(บวท.)",
       "title": "บริษัท วิทยุการบินแห่งประเทศไทย จำกัด (บวท.)",
       "kind": "entity",
@@ -162558,7 +162915,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สำนักโฆษกประจำสำนักนายกรัฐมนตรี",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Units/สำนักโฆษกรัฐบาล",
@@ -242838,6 +243195,266 @@
       "source": "20_Posts/NSC-aggregator-2026-12-19-myanmar-nationals-rules-kyaw-han",
       "target": "30_Entities/Sectors/สิ่งแวดล้อม",
       "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/AEROTHAI-aggregator-2026-12-20-pm25-flights-until-mar-2027",
+      "target": "30_Entities/Units/บริษัท-วิทยุการบินแห่งประเทศไทย-(aerothai)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/AEROTHAI-aggregator-2026-12-20-pm25-flights-until-mar-2027",
+      "target": "30_Entities/Topics/สิ่งแวดล้อมและสาธารณสุข",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/AEROTHAI-aggregator-2026-12-20-pm25-flights-until-mar-2027",
+      "target": "30_Entities/Tags/pm2.5",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/AEROTHAI-aggregator-2026-12-20-pm25-flights-until-mar-2027",
+      "target": "30_Entities/Tags/ฝนหลวง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/AEROTHAI-aggregator-2026-12-20-pm25-flights-until-mar-2027",
+      "target": "30_Entities/Tags/aerothai",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/AEROTHAI-aggregator-2026-12-20-pm25-flights-until-mar-2027",
+      "target": "30_Entities/Tags/กรุงเทพมหานคร",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/AEROTHAI-aggregator-2026-12-20-pm25-flights-until-mar-2027",
+      "target": "30_Entities/Tags/ฝุ่นละออง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/AEROTHAI-aggregator-2026-12-20-pm25-flights-until-mar-2027",
+      "target": "30_Entities/Tags/การบิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/AEROTHAI-aggregator-2026-12-20-pm25-flights-until-mar-2027",
+      "target": "30_Entities/Sectors/สิ่งแวดล้อม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/AEROTHAI-aggregator-2026-12-20-pm25-flights-until-mar-2027",
+      "target": "30_Entities/Sectors/การบิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/AEROTHAI-aggregator-2026-12-20-pm25-flights-until-mar-2027",
+      "target": "30_Entities/Sectors/สาธารณสุข",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/AEROTHAI-aggregator-2026-12-20-pm25-flights-until-mar-2027",
+      "target": "30_Entities/Sectors/เทคโนโลยีสภาพอากาศ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-20-thai-us-art-talks-desombre",
+      "target": "30_Entities/Units/สำนักโฆษกประจำสำนักนายกรัฐมนตรี",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-20-thai-us-art-talks-desombre",
+      "target": "30_Entities/Topics/ความมั่นคงและต่างประเทศ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-20-thai-us-art-talks-desombre",
+      "target": "30_Entities/Tags/ไทย-สหรัฐฯ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-20-thai-us-art-talks-desombre",
+      "target": "30_Entities/Tags/ข้อตกลงการค้าต่างตอบแทน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-20-thai-us-art-talks-desombre",
+      "target": "30_Entities/Tags/art",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-20-thai-us-art-talks-desombre",
+      "target": "30_Entities/Tags/พลังงาน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-20-thai-us-art-talks-desombre",
+      "target": "30_Entities/Tags/การลงทุน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-20-thai-us-art-talks-desombre",
+      "target": "30_Entities/Tags/อนุทิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-20-thai-us-art-talks-desombre",
+      "target": "30_Entities/Sectors/การค้าระหว่างประเทศ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-20-thai-us-art-talks-desombre",
+      "target": "30_Entities/Sectors/การลงทุนต่างประเทศ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-20-thai-us-art-talks-desombre",
+      "target": "30_Entities/Sectors/พลังงานทดแทน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-20-thai-us-art-talks-desombre",
+      "target": "30_Entities/Sectors/อุตสาหกรรมการผลิต",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-aggregator-2026-12-20-thai-us-art-talks-desombre",
+      "target": "30_Entities/Sectors/พลังงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MSDHS-aggregator-2026-12-20-airbnb-free-shelter-project",
+      "target": "30_Entities/Units/กระทรวง-พม.",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MSDHS-aggregator-2026-12-20-airbnb-free-shelter-project",
+      "target": "30_Entities/Topics/สังคมและสวัสดิการ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MSDHS-aggregator-2026-12-20-airbnb-free-shelter-project",
+      "target": "30_Entities/Tags/airbnb",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MSDHS-aggregator-2026-12-20-airbnb-free-shelter-project",
+      "target": "30_Entities/Tags/ที่พักฉุกเฉิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MSDHS-aggregator-2026-12-20-airbnb-free-shelter-project",
+      "target": "30_Entities/Tags/ผู้ประสบภัย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MSDHS-aggregator-2026-12-20-airbnb-free-shelter-project",
+      "target": "30_Entities/Tags/พม.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MSDHS-aggregator-2026-12-20-airbnb-free-shelter-project",
+      "target": "30_Entities/Tags/สวัสดิการสังคม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-20-dust-free-rooms-north-57",
+      "target": "30_Entities/Units/กระทรวงการอุดมศึกษา-วิทยาศาสตร์-วิจัยและนวัตกรรม",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-20-dust-free-rooms-north-57",
+      "target": "30_Entities/Topics/สิ่งแวดล้อมและสาธารณสุข",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-20-dust-free-rooms-north-57",
+      "target": "30_Entities/Tags/ห้องปลอดฝุ่น",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-20-dust-free-rooms-north-57",
+      "target": "30_Entities/Tags/pm2.5",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-20-dust-free-rooms-north-57",
+      "target": "30_Entities/Tags/narit",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-20-dust-free-rooms-north-57",
+      "target": "30_Entities/Tags/pm2.5-fighter",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-20-dust-free-rooms-north-57",
+      "target": "30_Entities/Tags/ภาคเหนือ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-20-dust-free-rooms-north-57",
+      "target": "30_Entities/Tags/อว.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-20-dust-free-rooms-north-57",
+      "target": "30_Entities/Tags/พม.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-20-dust-free-rooms-north-57",
+      "target": "30_Entities/Sectors/สิ่งแวดล้อม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-20-dust-free-rooms-north-57",
+      "target": "30_Entities/Sectors/สาธารณสุข",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-20-dust-free-rooms-north-57",
+      "target": "30_Entities/Sectors/เทคโนโลยีฟอกอากาศ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-20-dust-free-rooms-north-57",
+      "target": "30_Entities/Sectors/ระบบ-iot",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-20-free-vehicle-check-new-year",
+      "target": "30_Entities/Units/กรมการขนส่งทางบก",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-20-free-vehicle-check-new-year",
+      "target": "30_Entities/Topics/คมนาคมและความปลอดภัยทางถนน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-20-free-vehicle-check-new-year",
+      "target": "30_Entities/Tags/ตรวจรถฟรี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-20-free-vehicle-check-new-year",
+      "target": "30_Entities/Tags/ปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-20-free-vehicle-check-new-year",
+      "target": "30_Entities/Tags/กรมการขนส่งทางบก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-20-free-vehicle-check-new-year",
+      "target": "30_Entities/Tags/ev-ready",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DLT-aggregator-2026-12-20-free-vehicle-check-new-year",
+      "target": "30_Entities/Tags/ความปลอดภัยทางถนน",
+      "label": "แท็ก"
     }
   ]
 }
