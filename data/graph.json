@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-20T13:00:06.420Z",
+  "generated_at": "2026-12-21T11:00:05.634Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 9020,
-    "edges": 15662,
+    "nodes": 9046,
+    "edges": 15728,
     "unresolved": 0,
     "by_kind": {
-      "case": 2044,
-      "entity": 6976
+      "case": 2050,
+      "entity": 6996
     },
     "by_entity_group": {
-      "ภาคส่วน": 630,
-      "แท็ก": 4493,
-      "หมวด": 1199,
-      "หน่วย": 654
+      "ภาคส่วน": 633,
+      "แท็ก": 4506,
+      "หมวด": 1202,
+      "หน่วย": 655
     },
     "by_label": {
-      "เผยแพร่โดย": 2017,
-      "อยู่ในหมวด": 2031,
-      "แท็ก": 9887,
-      "เกี่ยวข้องกับภาคส่วน": 1727
+      "เผยแพร่โดย": 2023,
+      "อยู่ในหมวด": 2037,
+      "แท็ก": 9925,
+      "เกี่ยวข้องกับภาคส่วน": 1743
     }
   },
   "unresolved_samples": [],
@@ -5933,6 +5933,29 @@
       "degree": 10
     },
     {
+      "id": "20_Posts/BOT-aggregator-2026-12-21-commemorative-100-baht-exchange-opens",
+      "title": "ธปท. เปิดให้แลกธนบัตรที่ระลึก 100 บาท 2 แบบ วันแรก 21 ธ.ค. 2569 พิมพ์รวม 20 ล้านฉบับ ผ่านธนาคารทุกสาขา",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-21",
+      "case_id": "BOT-aggregator-2026-12-21-commemorative-100-baht-exchange-opens",
+      "crime_type": "การเงินและธนาคาร",
+      "bureau": "ธนาคารแห่งประเทศไทย",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ธนบัตรที่ระลึก",
+        "ธปท.",
+        "ธนบัตร 100 บาท",
+        "ธนาคารพาณิชย์",
+        "พระพันปีหลวง"
+      ],
+      "excerpt": "ธนาคารแห่งประเทศไทย (ธปท.) เปิดให้ประชาชนแลกธนบัตรที่ระลึกชนิดราคา 100 บาท จำนวน 2 แบบ เป็นวันแรกเมื่อวันจันทร์ที่ 21 ธันวาคม 2569 ในราคาตามมูลค่าหน้าธนบัตร ผ่านธนาคารพาณิชย์ทุกแห่งและธนาคารของรัฐ 4 แห่ง ได้แก่ ธนาคารออม",
+      "path": "20_Posts/BOT-aggregator-2026-12-21-commemorative-100-baht-exchange-opens",
+      "degree": 7
+    },
+    {
       "id": "20_Posts/bot-baht-stability-2026-06-18-a1b2c3d4",
       "title": "ธปท. ยืนยันเงินบาทมีเสถียรภาพ แม้แรงกดดันจากสงครามสหรัฐ-อิหร่าน",
       "kind": "case",
@@ -7171,6 +7194,28 @@
       "excerpt": "ในการประชุมคณะรัฐมนตรีวันที่ 30 มิถุนายน 2569 ที่มีนายพิพัฒน์ รัชกิจประการ รองนายกรัฐมนตรี เป็นประธาน ได้รับทราบผลการทบทวนมติคณะรัฐมนตรีจำนวน 190 ฉบับ ซึ่งคณะกรรมการพัฒนากฎหมายและการบริหารได้พิจารณาแล้วว่า ยังมีความจำเป็",
       "path": "20_Posts/cabinet-review-190-resolutions-20260630",
       "degree": 8
+    },
+    {
+      "id": "20_Posts/CABSEC-aggregator-2026-12-21-chavalit-dies-94-royal-bathing-rite",
+      "title": "พลเอกชวลิต ยงใจยุทธ อดีตนายกรัฐมนตรี ถึงแก่อสัญกรรม สิริอายุ 94 ปี สำนักเลขาธิการคณะรัฐมนตรีประสานกำหนดพิธีน้ำหลวงอาบศพ",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-21",
+      "case_id": "CABSEC-aggregator-2026-12-21-chavalit-dies-94-royal-bathing-rite",
+      "crime_type": "การเมืองและรัฐบาล",
+      "bureau": "สำนักเลขาธิการคณะรัฐมนตรี",
+      "area": "",
+      "status": "",
+      "tags": [
+        "พลเอกชวลิต ยงใจยุทธ",
+        "อดีตนายกรัฐมนตรี",
+        "สำนักเลขาธิการคณะรัฐมนตรี",
+        "พระราชทานน้ำหลวงอาบศพ"
+      ],
+      "excerpt": "พลเอกชวลิต ยงใจยุทธ อดีตนายกรัฐมนตรีคนที่ 22 อดีตผู้บัญชาการทหารบก และอดีตผู้บัญชาการทหารสูงสุด ถึงแก่อสัญกรรมเมื่อเวลา 01.45 น. วันจันทร์ที่ 21 ธันวาคม 2569 ที่โรงพยาบาลจุฬาลงกรณ์ สภากาชาดไทย สิริอายุ 94 ปี (เกิด 15 พฤษ",
+      "path": "20_Posts/CABSEC-aggregator-2026-12-21-chavalit-dies-94-royal-bathing-rite",
+      "degree": 6
     },
     {
       "id": "20_Posts/cc-nationth-40067946-20260627",
@@ -10827,6 +10872,32 @@
       "excerpt": "คณะรัฐมนตรีเมื่อวันที่ 24 พฤศจิกายน 2569 อนุมัติหลักการร่างพระราชกฤษฎีกากำหนดเขตที่ดินที่จะเวนคืนในตำบลไม้ขาวและตำบลเทพกระษัตรี อำเภอถลาง จังหวัดภูเก็ต ตามที่กระทรวงคมนาคมเสนอ เพื่อก่อสร้างทางหลวงแผ่นดินหมายเลข 4027 สายท",
       "path": "20_Posts/DOH-aggregator-2026-11-24-doh-cabinet-phuket-thalang-expropriation-highway-4027-airport-link-nov24",
       "degree": 12
+    },
+    {
+      "id": "20_Posts/DOH-aggregator-2026-12-21-m6-toll-free-24h-from-dec-25",
+      "title": "กรมทางหลวงเปิดมอเตอร์เวย์ M6 ครบ 196 กม. ให้ใช้ฟรีตลอด 24 ชม. ตั้งแต่ 25 ธ.ค. และยกเว้นค่าผ่านทางอีก 5 เส้นทาง 30 ธ.ค.-4 ม.ค.",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-21",
+      "case_id": "DOH-aggregator-2026-12-21-m6-toll-free-24h-from-dec-25",
+      "crime_type": "คมนาคมและโครงสร้างพื้นฐาน",
+      "bureau": "กรมทางหลวง",
+      "area": "",
+      "status": "",
+      "tags": [
+        "มอเตอร์เวย์",
+        "M6",
+        "ยกเว้นค่าผ่านทาง",
+        "ปีใหม่",
+        "กรมทางหลวง",
+        "M7",
+        "M9",
+        "M81"
+      ],
+      "excerpt": "กรมทางหลวงประกาศเปิดมอเตอร์เวย์สายบางปะอิน-นครราชสีมา (M6) ตลอดสายระยะทาง 196 กิโลเมตร ให้ประชาชนใช้งานโดยไม่เก็บค่าผ่านทางตลอด 24 ชั่วโมง ตั้งแต่วันศุกร์ที่ 25 ธันวาคม 2569 เพื่อรองรับการเดินทางช่วงปีใหม่ เปลี่ยนจากเดิม",
+      "path": "20_Posts/DOH-aggregator-2026-12-21-m6-toll-free-24h-from-dec-25",
+      "degree": 13
     },
     {
       "id": "20_Posts/DOH-official-2026-11-30-m82-banphaeo-ramps-open",
@@ -25465,6 +25536,31 @@
       "degree": 16
     },
     {
+      "id": "20_Posts/MOF-aggregator-2026-12-21-scrap-metal-export-duty-50pct",
+      "title": "คลังหนุนเก็บอากรขาออกเศษโลหะสูงสุด 50% นาน 1 ปี ชี้สกัดขบวนการนำเข้าขยะอิเล็กทรอนิกส์ แม้สมาคมซาเล้งนัดยื่นคัดค้าน 23 ธ.ค.",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-21",
+      "case_id": "MOF-aggregator-2026-12-21-scrap-metal-export-duty-50pct",
+      "crime_type": "การคลังและภาษี",
+      "bureau": "กรมศุลกากร",
+      "area": "",
+      "status": "",
+      "tags": [
+        "อากรขาออก",
+        "เศษโลหะ",
+        "ขยะอิเล็กทรอนิกส์",
+        "กรมศุลกากร",
+        "ซาเล้ง",
+        "เศษทองแดง",
+        "เศษอะลูมิเนียม"
+      ],
+      "excerpt": "นายเอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการคลัง ให้สัมภาษณ์เมื่อวันที่ 21 ธันวาคม 2569 ยืนยันว่ากระทรวงการคลังในฐานะผู้กำกับดูแลกรมศุลกากรเห็นด้วยอย่างยิ่งกับการจัดเก็บอากรขาออกสำหรับเศษโลหะ เพื",
+      "path": "20_Posts/MOF-aggregator-2026-12-21-scrap-metal-export-duty-50pct",
+      "degree": 13
+    },
+    {
       "id": "20_Posts/MOF-customs.go.th-2026-08-19-bangkok-customs-office-inspection-policy",
       "title": "รักษาการที่ปรึกษาด้านพัฒนาการจัดเก็บภาษี กรมศุลกากร ตรวจเยี่ยมมอบนโยบายสำนักงานศุลกากรกรุงเทพ",
       "kind": "case",
@@ -34395,6 +34491,56 @@
       "excerpt": "คณะรัฐมนตรีเห็นชอบในหลักการต่อข้อเสนอลดอากรแสตมป์สำหรับตราสารทางกฎหมาย 7 ประเภทที่ใช้ในการทำธุรกรรมภายในเขตส่งเสริมพิเศษเศรษฐกิจอู่ตะเภา จังหวัดระยอง โดยกำหนดอัตราอากรแสตมป์ลดลงเหลือร้อยละ 0.01 และกำหนดเพดานสูงสุดไม่เกิน",
       "path": "20_Posts/PMO-aggregator-2026-12-18-utapao-sez-stamp-duty",
       "degree": 10
+    },
+    {
+      "id": "20_Posts/PMO-aggregator-2026-12-21-anutin-krabi-trafficking-trat-visit",
+      "title": "อนุทินมั่นใจคดีช่วยชาวบังกลาเทศ-โรฮีนจาที่กระบี่ไม่กระทบเจรจาภาษีสหรัฐ เตรียมลงพื้นที่ชายแดนตราด 23 ธ.ค.",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-21",
+      "case_id": "PMO-aggregator-2026-12-21-anutin-krabi-trafficking-trat-visit",
+      "crime_type": "ความมั่นคงและการต่างประเทศ",
+      "bureau": "สำนักโฆษกประจำสำนักนายกรัฐมนตรี",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ค้ามนุษย์",
+        "โรฮีนจา",
+        "กระบี่",
+        "ภาษีสหรัฐ",
+        "TIP Report",
+        "ชายแดนตราด",
+        "รั้วชายแดน"
+      ],
+      "excerpt": "นายอนุทิน ชาญวีรกูล นายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงมหาดไทย ปฏิเสธข้อกังวลเมื่อวันจันทร์ที่ 21 ธันวาคม 2569 ว่าการพบชาวบังกลาเทศและโรฮีนจาถูกกักขังบนเกาะนอกชายฝั่งจังหวัดกระบี่จะกระทบการเจรจาภาษีกับสหรัฐ หรืออันดับใน",
+      "path": "20_Posts/PMO-aggregator-2026-12-21-anutin-krabi-trafficking-trat-visit",
+      "degree": 13
+    },
+    {
+      "id": "20_Posts/PMO-aggregator-2026-12-21-state-enterprise-infrastructure-investment",
+      "title": "รัฐบาลชู รัฐวิสาหกิจ เป็นหัวหอกลงทุนโครงสร้างพื้นฐานปี 2570 ผลักดันกองทุนโครงสร้างพื้นฐานและ PPP ลดภาระงบประมาณ",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-21",
+      "case_id": "PMO-aggregator-2026-12-21-state-enterprise-infrastructure-investment",
+      "crime_type": "เศรษฐกิจและการลงทุน",
+      "bureau": "สำนักโฆษกประจำสำนักนายกรัฐมนตรี",
+      "area": "",
+      "status": "",
+      "tags": [
+        "รัฐวิสาหกิจ",
+        "โครงสร้างพื้นฐาน",
+        "กองทุนโครงสร้างพื้นฐาน",
+        "PPP",
+        "OECD",
+        "พลังงานสะอาด",
+        "FDI"
+      ],
+      "excerpt": "นายกรัฐมนตรีอนุทิน ชาญวีรกูล ปาฐกถาในงานรางวัลรัฐวิสาหกิจดีเด่น ประจำปี 2569 ภายใต้แนวคิด Power of Resilience เมื่อวันจันทร์ที่ 21 ธันวาคม 2569 โดยระบุว่ารัฐบาลวางตำแหน่งรัฐวิสาหกิจเป็นกลไกหลักขับเคลื่อนการลงทุนโครงสร้าง",
+      "path": "20_Posts/PMO-aggregator-2026-12-21-state-enterprise-infrastructure-investment",
+      "degree": 14
     },
     {
       "id": "20_Posts/PMO-bangkokbiznews-2026-09-22-cabinet-reshuffle-8-ministries",
@@ -48794,7 +48940,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ก่อสร้างและโครงสร้างพื้นฐาน",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/ก่อสร้างและติดตั้ง",
@@ -49066,7 +49212,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การค้าระหว่างประเทศ",
-      "degree": 23
+      "degree": 25
     },
     {
       "id": "30_Entities/Sectors/การค้าและการลงทุน",
@@ -49202,7 +49348,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การเงินและตลาดทุน",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/การเงินและธนาคาร",
@@ -49338,7 +49484,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การท่องเที่ยว",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/การท่องเที่ยวเชิงนิเวศ",
@@ -50426,7 +50572,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/คมนาคมและโลจิสติกส์",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/คลาวด์",
@@ -50545,7 +50691,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ความมั่นคง",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Sectors/ความมั่นคงชายแดน",
@@ -50698,7 +50844,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ค้าปลีก",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Sectors/ค้าปลีกบริการ",
@@ -53316,7 +53462,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงาน",
-      "degree": 42
+      "degree": 43
     },
     {
       "id": "30_Entities/Sectors/พลังงานชีวภาพ",
@@ -53435,7 +53581,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงานสะอาด",
-      "degree": 15
+      "degree": 16
     },
     {
       "id": "30_Entities/Sectors/พลังงานแสงอาทิตย์",
@@ -54166,7 +54312,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ภาษีสหรัฐ",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Sectors/ภาษีสหรัฐฯ",
@@ -54968,6 +55114,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/รีไซเคิลและจัดการของเสีย",
+      "title": "รีไซเคิลและจัดการของเสีย",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/รีไซเคิลและจัดการของเสีย",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/รีไซเคิลและเศษโลหะ",
       "title": "รีไซเคิลและเศษโลหะ",
       "kind": "entity",
@@ -55203,7 +55366,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โลจิสติกส์",
-      "degree": 26
+      "degree": 27
     },
     {
       "id": "30_Entities/Sectors/โลจิสติกส์ชายแดน",
@@ -55339,6 +55502,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โลหะ",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/โลหะและอุตสาหกรรม",
+      "title": "โลหะและอุตสาหกรรม",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/โลหะและอุตสาหกรรม",
       "degree": 1
     },
     {
@@ -56036,7 +56216,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สิ่งแวดล้อม",
-      "degree": 45
+      "degree": 46
     },
     {
       "id": "30_Entities/Sectors/สิ่งแวดล้อมและการจัดการกากของเสีย",
@@ -56071,6 +56251,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/สิ่งแวดล้อมและน้ำ",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Sectors/สิทธิมนุษยชน",
+      "title": "สิทธิมนุษยชน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/สิทธิมนุษยชน",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/สิทธิเยาวชน",
@@ -67290,7 +67487,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/fdi",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Tags/fed",
@@ -72492,7 +72689,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/m6",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/m7",
@@ -72509,7 +72706,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/m7",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/m8",
@@ -72543,7 +72740,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/m81",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/m82",
@@ -72577,7 +72774,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/m9",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/macroeconomics",
@@ -74821,7 +75018,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/oecd",
-      "degree": 18
+      "degree": 19
     },
     {
       "id": "30_Entities/Tags/offences",
@@ -76249,7 +76446,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ppp",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/ppwr",
@@ -81250,6 +81447,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/tip-report",
+      "title": "TIP Report",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/tip-report",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/tisa",
       "title": "TISA",
       "kind": "entity",
@@ -85225,7 +85439,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมทางหลวง",
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "30_Entities/Tags/กรมทางหลวงชนบท",
@@ -85684,7 +85898,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมศุลกากร",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Tags/กรมส่งเสริมการเกษตร",
@@ -86772,7 +86986,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระบี่",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/กระเป๋าสัมภาระ",
@@ -87384,6 +87598,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กองทุนการเงินระหว่างประเทศ",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/กองทุนโครงสร้างพื้นฐาน",
+      "title": "กองทุนโครงสร้างพื้นฐาน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/กองทุนโครงสร้างพื้นฐาน",
       "degree": 1
     },
     {
@@ -90614,7 +90845,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ขยะอิเล็กทรอนิกส์",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Tags/ขสมก.",
@@ -94629,6 +94860,23 @@
       "degree": 8
     },
     {
+      "id": "30_Entities/Tags/ค้ามนุษย์",
+      "title": "ค้ามนุษย์",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ค้ามนุษย์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/คาร์บอนเครดิต",
       "title": "คาร์บอนเครดิต",
       "kind": "entity",
@@ -95646,7 +95894,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/โครงสร้างพื้นฐาน",
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "30_Entities/Tags/โครงสร้างพื้นฐานดิจิทัล",
@@ -97740,6 +97988,23 @@
       "degree": 7
     },
     {
+      "id": "30_Entities/Tags/ชายแดนตราด",
+      "title": "ชายแดนตราด",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ชายแดนตราด",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ชายแดนใต้",
       "title": "ชายแดนใต้",
       "kind": "entity",
@@ -98452,6 +98717,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/ซาบีดา",
       "degree": 3
+    },
+    {
+      "id": "30_Entities/Tags/ซาเล้ง",
+      "title": "ซาเล้ง",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ซาเล้ง",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/ซิลิโคซิส",
@@ -103347,7 +103629,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ธนบัตร-100-บาท",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ธนบัตรที่ระลึก",
@@ -103364,7 +103646,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ธนบัตรที่ระลึก",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ธนบุรี",
@@ -103483,7 +103765,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ธนาคารพาณิชย์",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/ธนาคารโลก",
@@ -103602,7 +103884,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ธปท.",
-      "degree": 44
+      "degree": 45
     },
     {
       "id": "30_Entities/Tags/ธรรมศาสตร์",
@@ -109416,7 +109698,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ปีใหม่",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ปีใหม่-2570",
@@ -111762,7 +112044,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/พระพันปีหลวง",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/พระพิรุณ",
@@ -111814,6 +112096,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/พระราชกฤษฎีกา",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/พระราชทานน้ำหลวงอาบศพ",
+      "title": "พระราชทานน้ำหลวงอาบศพ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/พระราชทานน้ำหลวงอาบศพ",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/พระราชทานอภัยโทษ",
@@ -112037,6 +112336,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/พลเอกชวลิต-ยงใจยุทธ",
+      "title": "พลเอกชวลิต ยงใจยุทธ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/พลเอกชวลิต-ยงใจยุทธ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/พลังงาน",
       "title": "พลังงาน",
       "kind": "entity",
@@ -112119,7 +112435,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/พลังงานสะอาด",
-      "degree": 15
+      "degree": 16
     },
     {
       "id": "30_Entities/Tags/พลังงานแสงอาทิตย์",
@@ -114482,7 +114798,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ภาษีสหรัฐ",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Tags/ภาษีสหรัฐฯ",
@@ -115213,7 +115529,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/มอเตอร์เวย์",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/มอเตอร์เวย์-m6",
@@ -116641,7 +116957,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ยกเว้นค่าผ่านทาง",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/ยกเว้นภาษี",
@@ -118681,7 +118997,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รัฐวิสาหกิจ",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/รัฐสภา",
@@ -118800,7 +119116,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รั้วชายแดน",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/รัสเซีย",
@@ -120500,6 +120816,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/โรดโชว์",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/โรฮีนจา",
+      "title": "โรฮีนจา",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/โรฮีนจา",
       "degree": 1
     },
     {
@@ -123767,6 +124100,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/เศษทองแดง",
+      "title": "เศษทองแดง",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เศษทองแดง",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/เศษโลหะ",
       "title": "เศษโลหะ",
       "kind": "entity",
@@ -123781,7 +124131,24 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เศษโลหะ",
-      "degree": 2
+      "degree": 3
+    },
+    {
+      "id": "30_Entities/Tags/เศษอะลูมิเนียม",
+      "title": "เศษอะลูมิเนียม",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เศษอะลูมิเนียม",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/ษัษฐรัมย์-ธรรมบุษดี",
@@ -128068,6 +128435,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/สำนักเลขาธิการคณะรัฐมนตรี",
+      "title": "สำนักเลขาธิการคณะรัฐมนตรี",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/สำนักเลขาธิการคณะรัฐมนตรี",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/สำนักเลขาธิการนายกรัฐมนตรี",
       "title": "สำนักเลขาธิการนายกรัฐมนตรี",
       "kind": "entity",
@@ -130550,6 +130934,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/อดีตนายกรัฐมนตรี",
+      "title": "อดีตนายกรัฐมนตรี",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/อดีตนายกรัฐมนตรี",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/อดีตปลัดกลาโหม",
       "title": "อดีตปลัดกลาโหม",
       "kind": "entity",
@@ -131618,6 +132019,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อากรขาเข้า",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/อากรขาออก",
+      "title": "อากรขาออก",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/อากรขาออก",
       "degree": 1
     },
     {
@@ -135426,7 +135844,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การคลังและภาษี",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Topics/การคลังและเศรษฐกิจ",
@@ -136446,6 +136864,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การเงินและดิจิทัลแอสเซท",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/การเงินและธนาคาร",
+      "title": "การเงินและธนาคาร",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/การเงินและธนาคาร",
       "degree": 1
     },
     {
@@ -138778,6 +139213,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Topics/การเมืองและรัฐบาล",
+      "title": "การเมืองและรัฐบาล",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/การเมืองและรัฐบาล",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Topics/การเมืองและรัฐสภา",
       "title": "การเมืองและรัฐสภา",
       "kind": "entity",
@@ -141019,7 +141471,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/คมนาคมและโครงสร้างพื้นฐาน",
-      "degree": 23
+      "degree": 24
     },
     {
       "id": "30_Entities/Topics/คมนาคมและท่าอากาศยาน",
@@ -142056,6 +142508,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/ความมั่นคงและการจัดหายุทโธปกรณ์",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/ความมั่นคงและการต่างประเทศ",
+      "title": "ความมั่นคงและการต่างประเทศ",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/ความมั่นคงและการต่างประเทศ",
       "degree": 1
     },
     {
@@ -151610,7 +152079,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการลงทุน",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและค่าครองชีพ",
@@ -156489,7 +156958,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมทางหลวง",
-      "degree": 14
+      "degree": 15
     },
     {
       "id": "30_Entities/Units/กรมทางหลวง-กระทรวงคมนาคม",
@@ -156948,7 +157417,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมศุลกากร",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Units/กรมเศรษฐกิจระหว่างประเทศ",
@@ -160909,7 +161378,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/ธนาคารแห่งประเทศไทย",
-      "degree": 36
+      "degree": 37
     },
     {
       "id": "30_Entities/Units/ธนาคารแห่งประเทศไทย-(bot)-—-คณะกรรมการนโยบายการเงิน-(กนง.)",
@@ -162915,7 +163384,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สำนักโฆษกประจำสำนักนายกรัฐมนตรี",
-      "degree": 11
+      "degree": 13
     },
     {
       "id": "30_Entities/Units/สำนักโฆษกรัฐบาล",
@@ -164820,6 +165289,23 @@
       "excerpt": "",
       "path": "30_Entities/Units/สำนักนายกฯ",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Units/สำนักเลขาธิการคณะรัฐมนตรี",
+      "title": "สำนักเลขาธิการคณะรัฐมนตรี",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/สำนักเลขาธิการคณะรัฐมนตรี",
+      "degree": 1
     },
     {
       "id": "30_Entities/Units/สำนักเลขาธิการนายกรัฐมนตรี",
@@ -243454,6 +243940,336 @@
     {
       "source": "20_Posts/DLT-aggregator-2026-12-20-free-vehicle-check-new-year",
       "target": "30_Entities/Tags/ความปลอดภัยทางถนน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-state-enterprise-infrastructure-investment",
+      "target": "30_Entities/Units/สำนักโฆษกประจำสำนักนายกรัฐมนตรี",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-state-enterprise-infrastructure-investment",
+      "target": "30_Entities/Topics/เศรษฐกิจและการลงทุน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-state-enterprise-infrastructure-investment",
+      "target": "30_Entities/Tags/รัฐวิสาหกิจ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-state-enterprise-infrastructure-investment",
+      "target": "30_Entities/Tags/โครงสร้างพื้นฐาน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-state-enterprise-infrastructure-investment",
+      "target": "30_Entities/Tags/กองทุนโครงสร้างพื้นฐาน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-state-enterprise-infrastructure-investment",
+      "target": "30_Entities/Tags/ppp",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-state-enterprise-infrastructure-investment",
+      "target": "30_Entities/Tags/oecd",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-state-enterprise-infrastructure-investment",
+      "target": "30_Entities/Tags/พลังงานสะอาด",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-state-enterprise-infrastructure-investment",
+      "target": "30_Entities/Tags/fdi",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-state-enterprise-infrastructure-investment",
+      "target": "30_Entities/Sectors/พลังงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-state-enterprise-infrastructure-investment",
+      "target": "30_Entities/Sectors/ก่อสร้างและโครงสร้างพื้นฐาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-state-enterprise-infrastructure-investment",
+      "target": "30_Entities/Sectors/การเงินและตลาดทุน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-state-enterprise-infrastructure-investment",
+      "target": "30_Entities/Sectors/โลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-state-enterprise-infrastructure-investment",
+      "target": "30_Entities/Sectors/พลังงานสะอาด",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-21-scrap-metal-export-duty-50pct",
+      "target": "30_Entities/Units/กรมศุลกากร",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-21-scrap-metal-export-duty-50pct",
+      "target": "30_Entities/Topics/การคลังและภาษี",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-21-scrap-metal-export-duty-50pct",
+      "target": "30_Entities/Tags/อากรขาออก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-21-scrap-metal-export-duty-50pct",
+      "target": "30_Entities/Tags/เศษโลหะ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-21-scrap-metal-export-duty-50pct",
+      "target": "30_Entities/Tags/ขยะอิเล็กทรอนิกส์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-21-scrap-metal-export-duty-50pct",
+      "target": "30_Entities/Tags/กรมศุลกากร",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-21-scrap-metal-export-duty-50pct",
+      "target": "30_Entities/Tags/ซาเล้ง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-21-scrap-metal-export-duty-50pct",
+      "target": "30_Entities/Tags/เศษทองแดง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-21-scrap-metal-export-duty-50pct",
+      "target": "30_Entities/Tags/เศษอะลูมิเนียม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-21-scrap-metal-export-duty-50pct",
+      "target": "30_Entities/Sectors/รีไซเคิลและจัดการของเสีย",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-21-scrap-metal-export-duty-50pct",
+      "target": "30_Entities/Sectors/โลหะและอุตสาหกรรม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-21-scrap-metal-export-duty-50pct",
+      "target": "30_Entities/Sectors/การค้าระหว่างประเทศ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-21-scrap-metal-export-duty-50pct",
+      "target": "30_Entities/Sectors/สิ่งแวดล้อม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-21-commemorative-100-baht-exchange-opens",
+      "target": "30_Entities/Units/ธนาคารแห่งประเทศไทย",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-21-commemorative-100-baht-exchange-opens",
+      "target": "30_Entities/Topics/การเงินและธนาคาร",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-21-commemorative-100-baht-exchange-opens",
+      "target": "30_Entities/Tags/ธนบัตรที่ระลึก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-21-commemorative-100-baht-exchange-opens",
+      "target": "30_Entities/Tags/ธปท.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-21-commemorative-100-baht-exchange-opens",
+      "target": "30_Entities/Tags/ธนบัตร-100-บาท",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-21-commemorative-100-baht-exchange-opens",
+      "target": "30_Entities/Tags/ธนาคารพาณิชย์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-21-commemorative-100-baht-exchange-opens",
+      "target": "30_Entities/Tags/พระพันปีหลวง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-anutin-krabi-trafficking-trat-visit",
+      "target": "30_Entities/Units/สำนักโฆษกประจำสำนักนายกรัฐมนตรี",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-anutin-krabi-trafficking-trat-visit",
+      "target": "30_Entities/Topics/ความมั่นคงและการต่างประเทศ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-anutin-krabi-trafficking-trat-visit",
+      "target": "30_Entities/Tags/ค้ามนุษย์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-anutin-krabi-trafficking-trat-visit",
+      "target": "30_Entities/Tags/โรฮีนจา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-anutin-krabi-trafficking-trat-visit",
+      "target": "30_Entities/Tags/กระบี่",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-anutin-krabi-trafficking-trat-visit",
+      "target": "30_Entities/Tags/ภาษีสหรัฐ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-anutin-krabi-trafficking-trat-visit",
+      "target": "30_Entities/Tags/tip-report",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-anutin-krabi-trafficking-trat-visit",
+      "target": "30_Entities/Tags/ชายแดนตราด",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-anutin-krabi-trafficking-trat-visit",
+      "target": "30_Entities/Tags/รั้วชายแดน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-anutin-krabi-trafficking-trat-visit",
+      "target": "30_Entities/Sectors/การค้าระหว่างประเทศ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-anutin-krabi-trafficking-trat-visit",
+      "target": "30_Entities/Sectors/ความมั่นคง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-anutin-krabi-trafficking-trat-visit",
+      "target": "30_Entities/Sectors/สิทธิมนุษยชน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-21-anutin-krabi-trafficking-trat-visit",
+      "target": "30_Entities/Sectors/ภาษีสหรัฐ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DOH-aggregator-2026-12-21-m6-toll-free-24h-from-dec-25",
+      "target": "30_Entities/Units/กรมทางหลวง",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/DOH-aggregator-2026-12-21-m6-toll-free-24h-from-dec-25",
+      "target": "30_Entities/Topics/คมนาคมและโครงสร้างพื้นฐาน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/DOH-aggregator-2026-12-21-m6-toll-free-24h-from-dec-25",
+      "target": "30_Entities/Tags/มอเตอร์เวย์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DOH-aggregator-2026-12-21-m6-toll-free-24h-from-dec-25",
+      "target": "30_Entities/Tags/m6",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DOH-aggregator-2026-12-21-m6-toll-free-24h-from-dec-25",
+      "target": "30_Entities/Tags/ยกเว้นค่าผ่านทาง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DOH-aggregator-2026-12-21-m6-toll-free-24h-from-dec-25",
+      "target": "30_Entities/Tags/ปีใหม่",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DOH-aggregator-2026-12-21-m6-toll-free-24h-from-dec-25",
+      "target": "30_Entities/Tags/กรมทางหลวง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DOH-aggregator-2026-12-21-m6-toll-free-24h-from-dec-25",
+      "target": "30_Entities/Tags/m7",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DOH-aggregator-2026-12-21-m6-toll-free-24h-from-dec-25",
+      "target": "30_Entities/Tags/m9",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DOH-aggregator-2026-12-21-m6-toll-free-24h-from-dec-25",
+      "target": "30_Entities/Tags/m81",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DOH-aggregator-2026-12-21-m6-toll-free-24h-from-dec-25",
+      "target": "30_Entities/Sectors/คมนาคมและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DOH-aggregator-2026-12-21-m6-toll-free-24h-from-dec-25",
+      "target": "30_Entities/Sectors/การท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DOH-aggregator-2026-12-21-m6-toll-free-24h-from-dec-25",
+      "target": "30_Entities/Sectors/ค้าปลีก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/CABSEC-aggregator-2026-12-21-chavalit-dies-94-royal-bathing-rite",
+      "target": "30_Entities/Units/สำนักเลขาธิการคณะรัฐมนตรี",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/CABSEC-aggregator-2026-12-21-chavalit-dies-94-royal-bathing-rite",
+      "target": "30_Entities/Topics/การเมืองและรัฐบาล",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/CABSEC-aggregator-2026-12-21-chavalit-dies-94-royal-bathing-rite",
+      "target": "30_Entities/Tags/พลเอกชวลิต-ยงใจยุทธ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/CABSEC-aggregator-2026-12-21-chavalit-dies-94-royal-bathing-rite",
+      "target": "30_Entities/Tags/อดีตนายกรัฐมนตรี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/CABSEC-aggregator-2026-12-21-chavalit-dies-94-royal-bathing-rite",
+      "target": "30_Entities/Tags/สำนักเลขาธิการคณะรัฐมนตรี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/CABSEC-aggregator-2026-12-21-chavalit-dies-94-royal-bathing-rite",
+      "target": "30_Entities/Tags/พระราชทานน้ำหลวงอาบศพ",
       "label": "แท็ก"
     }
   ]
