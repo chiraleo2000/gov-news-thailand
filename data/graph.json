@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-21T13:00:06.204Z",
+  "generated_at": "2026-12-22T11:00:06.468Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 9046,
-    "edges": 15728,
+    "nodes": 9078,
+    "edges": 15798,
     "unresolved": 0,
     "by_kind": {
-      "case": 2050,
-      "entity": 6996
+      "case": 2056,
+      "entity": 7022
     },
     "by_entity_group": {
-      "ภาคส่วน": 633,
-      "แท็ก": 4506,
-      "หมวด": 1202,
-      "หน่วย": 655
+      "ภาคส่วน": 638,
+      "แท็ก": 4521,
+      "หมวด": 1207,
+      "หน่วย": 656
     },
     "by_label": {
-      "เผยแพร่โดย": 2023,
-      "อยู่ในหมวด": 2037,
-      "แท็ก": 9925,
-      "เกี่ยวข้องกับภาคส่วน": 1743
+      "เผยแพร่โดย": 2029,
+      "อยู่ในหมวด": 2043,
+      "แท็ก": 9962,
+      "เกี่ยวข้องกับภาคส่วน": 1764
     }
   },
   "unresolved_samples": [],
@@ -12004,6 +12004,30 @@
       "degree": 3
     },
     {
+      "id": "20_Posts/EEC-aggregator-2026-12-22-eeciti-ppp-72bn",
+      "title": "สกพอ. เล็งเปิด PPP โครงสร้างพื้นฐานและสาธารณูปโภคใน EECiti มูลค่าราว 7.2 หมื่นล้านบาท ต้นปี 2570",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-22",
+      "case_id": "EEC-aggregator-2026-12-22-eeciti-ppp-72bn",
+      "crime_type": "การลงทุนและโครงสร้างพื้นฐาน",
+      "bureau": "สกพอ. (สำนักงานนโยบายเขตพัฒนาพิเศษภาคตะวันออก)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "EEC",
+        "EECiti",
+        "PPP",
+        "Net Zero",
+        "สาธารณูปโภค",
+        "เมืองใหม่อัจฉริยะ"
+      ],
+      "excerpt": "นายจุฬา สุขมานพ เลขาธิการ สกพอ. คาดว่าจะจัดทำร่าง RFP โครงการพัฒนาโครงสร้างพื้นฐานและสาธารณูปโภคส่วนกลาง ภายใต้ศูนย์ธุรกิจ EEC และเมืองใหม่น่าอยู่อัจฉริยะ (EECiti) เสร็จและประกาศเชิญชวนเอกชนช่วงต้นปี 2570 จากนั้นพิจารณาผ",
+      "path": "20_Posts/EEC-aggregator-2026-12-22-eeciti-ppp-72bn",
+      "degree": 12
+    },
+    {
       "id": "20_Posts/eec-nation-40067845-20260625",
       "title": "Chinese land deals in EEC expose industrial park loophole",
       "kind": "case",
@@ -22636,6 +22660,30 @@
       "degree": 19
     },
     {
+      "id": "20_Posts/MOAC-aggregator-2026-12-22-feed-maize-wheat-import-2027",
+      "title": "ครม. เห็นชอบมาตรการนำเข้าข้าวโพดเลี้ยงสัตว์และข้าวสาลี ปี 2570 คงโควตา WTO 1 ล้านตัน ภาษี 0% เงื่อนไขนำเข้า 1 ต่อ รับซื้อ 3",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-22",
+      "case_id": "MOAC-aggregator-2026-12-22-feed-maize-wheat-import-2027",
+      "crime_type": "เกษตรและการค้า",
+      "bureau": "กระทรวงเกษตรฯ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ข้าวโพดเลี้ยงสัตว์",
+        "ข้าวสาลี",
+        "โควตา WTO",
+        "AFTA",
+        "มาตรการ 1:3",
+        "อาหารสัตว์"
+      ],
+      "excerpt": "นางสาวลลิดา เพริศวิวัฒนา รองโฆษกประจำสำนักนายกรัฐมนตรี แถลงว่า ครม. เมื่อวันที่ 22 ธันวาคม 2569 เห็นชอบมาตรการนำเข้าข้าวโพดเลี้ยงสัตว์ภายใต้กรอบ WTO ในโควตา และข้าวสาลีสำหรับผลิตอาหารสัตว์ ปี 2570 พร้อมรับทราบมาตรการภายใ",
+      "path": "20_Posts/MOAC-aggregator-2026-12-22-feed-maize-wheat-import-2027",
+      "degree": 11
+    },
+    {
       "id": "20_Posts/moac-alro-land-opportunity-20260618",
       "title": "รมช.วัชระพล ประกาศ! พลิกบทบาท ส.ป.ก จากผู้จัดสรรที่ดิน สู่ ผู้มอบโอกาสและอนาคต มุ่งเชื่อมเครือข่ายหน่วยงานพัฒนาโครงสร้างพื้นฐาน เพื่อยกระดับคุณภาพชีวิตและเสริมศักยภาพเกษตรกร",
       "kind": "case",
@@ -25558,6 +25606,31 @@
       ],
       "excerpt": "นายเอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการคลัง ให้สัมภาษณ์เมื่อวันที่ 21 ธันวาคม 2569 ยืนยันว่ากระทรวงการคลังในฐานะผู้กำกับดูแลกรมศุลกากรเห็นด้วยอย่างยิ่งกับการจัดเก็บอากรขาออกสำหรับเศษโลหะ เพื",
       "path": "20_Posts/MOF-aggregator-2026-12-21-scrap-metal-export-duty-50pct",
+      "degree": 13
+    },
+    {
+      "id": "20_Posts/MOF-aggregator-2026-12-22-southern-sme-soft-loans-6000m",
+      "title": "ครม. ไฟเขียวสินเชื่อดอกเบี้ยต่ำ 6,000 ล้านบาท หนุน SMEs 5 จังหวัดภาคใต้ ชดเชยต้นทุนการเงิน 818 ล้านบาท",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-22",
+      "case_id": "MOF-aggregator-2026-12-22-southern-sme-soft-loans-6000m",
+      "crime_type": "เศรษฐกิจและการเงิน SME",
+      "bureau": "กระทรวงการคลัง",
+      "area": "",
+      "status": "",
+      "tags": [
+        "สินเชื่อดอกเบี้ยต่ำ",
+        "SMEs",
+        "ภาคใต้",
+        "สงขลา",
+        "ออมสิน",
+        "ธ.ก.ส.",
+        "Ari Score"
+      ],
+      "excerpt": "คณะรัฐมนตรีมีมติเมื่อวันที่ 22 ธันวาคม 2569 ตามที่กระทรวงการคลังเสนอ เห็นชอบโครงการสินเชื่อสำหรับผู้ประกอบการใน 5 จังหวัดภาคใต้ ได้แก่ สงขลา สตูล ยะลา นราธิวาส และปัตตานี รวม 2 โครงการ วงเงินสินเชื่อ 6,000 ล้านบาท พร้อมอ",
+      "path": "20_Posts/MOF-aggregator-2026-12-22-southern-sme-soft-loans-6000m",
       "degree": 13
     },
     {
@@ -28524,6 +28597,30 @@
       ],
       "excerpt": "คณะรัฐมนตรีมีมติเห็นชอบในหลักการต่อร่างกฎกระทรวงแก้ไขกฎกระทรวงว่าด้วยรถยนต์รับจ้างที่เรียกผ่านระบบอิเล็กทรอนิกส์ พ.ศ. 2564 ตามที่กระทรวงคมนาคมเสนอ โดยนางสาวพลอยทะเล ลักษมีสังข์ รองโฆษกรัฐบาล เป็นผู้แถลงผลการประชุม สาระสำ",
       "path": "20_Posts/MOT-aggregator-2026-12-16-ridehailing-fleet",
+      "degree": 11
+    },
+    {
+      "id": "20_Posts/MOT-aggregator-2026-12-22-bts-green-gold-line-transfer-mrta",
+      "title": "ครม. เห็นชอบโอนรถไฟฟ้าสายสีเขียวและสายสีทองจาก กทม. ให้ รฟม. เตรียมลงนามบันทึกข้อตกลง 24 ธ.ค. นี้",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-22",
+      "case_id": "MOT-aggregator-2026-12-22-bts-green-gold-line-transfer-mrta",
+      "crime_type": "คมนาคมและโครงสร้างพื้นฐาน",
+      "bureau": "กระทรวงคมนาคม",
+      "area": "",
+      "status": "",
+      "tags": [
+        "รถไฟฟ้าสายสีเขียว",
+        "รถไฟฟ้าสายสีทอง",
+        "รฟม.",
+        "กรุงเทพมหานคร",
+        "ค่าโดยสาร 17-45 บาท",
+        "BTSC"
+      ],
+      "excerpt": "คณะรัฐมนตรีมีมติเมื่อวันอังคารที่ 22 ธันวาคม 2569 เห็นชอบการโอนโครงการรถไฟฟ้าสายสีเขียวและสายสีทองของกรุงเทพมหานคร (กทม.) ให้การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย (รฟม.) โดยนายพิพัฒน์ รัชกิจประการ รองนายกรัฐมนตรีและรัฐมนตรีว",
+      "path": "20_Posts/MOT-aggregator-2026-12-22-bts-green-gold-line-transfer-mrta",
       "degree": 11
     },
     {
@@ -32407,6 +32504,30 @@
       "degree": 12
     },
     {
+      "id": "20_Posts/NESDC-aggregator-2026-12-22-budget-framework-fy2028",
+      "title": "ครม. เห็นชอบกรอบงบประมาณปี 2571 วงเงิน 3.915 ล้านล้านบาท ขาดดุล 3.02% ของ GDP เพิ่มสัดส่วนลงทุนเป็น 21%",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-22",
+      "case_id": "NESDC-aggregator-2026-12-22-budget-framework-fy2028",
+      "crime_type": "เศรษฐกิจและงบประมาณ",
+      "bureau": "NESDC (สภาพัฒน์)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "งบประมาณ 2571",
+        "กรอบวงเงินงบประมาณ",
+        "ขาดดุลงบประมาณ",
+        "รายจ่ายลงทุน",
+        "สภาพัฒน์",
+        "ศักยภาพการเติบโต"
+      ],
+      "excerpt": "คณะรัฐมนตรีมีมติเมื่อวันที่ 22 ธันวาคม 2569 เห็นชอบกรอบวงเงินงบประมาณรายจ่ายประจำปีงบประมาณ 2571 จำนวน 3.915 ล้านล้านบาท โดยนายดนุชา พิชยนันท์ เลขาธิการสภาพัฒน์ เป็นผู้แถลงที่ทำเนียบรัฐบาล กรอบนี้ผ่านความเห็นชอบจากหน่วยง",
+      "path": "20_Posts/NESDC-aggregator-2026-12-22-budget-framework-fy2028",
+      "degree": 12
+    },
+    {
       "id": "20_Posts/nesdc-invest-gdp-20260804",
       "title": "Thailand targets 30% investment share to push GDP growth beyond 3%",
       "kind": "case",
@@ -34541,6 +34662,30 @@
       "excerpt": "นายกรัฐมนตรีอนุทิน ชาญวีรกูล ปาฐกถาในงานรางวัลรัฐวิสาหกิจดีเด่น ประจำปี 2569 ภายใต้แนวคิด Power of Resilience เมื่อวันจันทร์ที่ 21 ธันวาคม 2569 โดยระบุว่ารัฐบาลวางตำแหน่งรัฐวิสาหกิจเป็นกลไกหลักขับเคลื่อนการลงทุนโครงสร้าง",
       "path": "20_Posts/PMO-aggregator-2026-12-21-state-enterprise-infrastructure-investment",
       "degree": 14
+    },
+    {
+      "id": "20_Posts/PMO-aggregator-2026-12-22-pm-directives-facilitation-act-pollution",
+      "title": "นายกฯ สั่งหน่วยงานรัฐเตรียมบังคับใช้ พ.ร.บ.อำนวยความสะดวกฯ 4 ม.ค. 70 เร่งแก้มลพิษ ปราบค้ามนุษย์ ดูแลเทศกาลปีใหม่",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-22",
+      "case_id": "PMO-aggregator-2026-12-22-pm-directives-facilitation-act-pollution",
+      "crime_type": "นโยบายรัฐบาลและกฎหมาย",
+      "bureau": "สำนักโฆษกประจำสำนักนายกรัฐมนตรี",
+      "area": "",
+      "status": "",
+      "tags": [
+        "พ.ร.บ.อำนวยความสะดวก",
+        "One Stop Service",
+        "มลพิษ",
+        "ค้ามนุษย์",
+        "แม่โขง-ล้านช้าง",
+        "วันชุดไทยแห่งชาติ"
+      ],
+      "excerpt": "นายเอกภพ เพียรพิเศษ โฆษกประจำสำนักนายกรัฐมนตรี แถลงเมื่อวันที่ 22 ธันวาคม 2569 ว่านายอนุทิน ชาญวีรกูล นายกรัฐมนตรี มีข้อสั่งการในที่ประชุม ครม. 5 ประเด็น ประเด็นแรกคือให้ส่วนราชการเตรียมความพร้อมรับ พ.ร.บ.การอำนวยความสะด",
+      "path": "20_Posts/PMO-aggregator-2026-12-22-pm-directives-facilitation-act-pollution",
+      "degree": 11
     },
     {
       "id": "20_Posts/PMO-bangkokbiznews-2026-09-22-cabinet-reshuffle-8-ministries",
@@ -47974,6 +48119,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/sme-และการค้าปลีก",
+      "title": "SME และการค้าปลีก",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/sme-และการค้าปลีก",
+      "degree": 2
+    },
+    {
       "id": "30_Entities/Sectors/sme-และการเงิน",
       "title": "SME และการเงิน",
       "kind": "entity",
@@ -48022,7 +48184,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/smes",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Sectors/smes'-gateway",
@@ -48940,7 +49102,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ก่อสร้างและโครงสร้างพื้นฐาน",
-      "degree": 3
+      "degree": 6
     },
     {
       "id": "30_Entities/Sectors/ก่อสร้างและติดตั้ง",
@@ -49348,7 +49510,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การเงินและตลาดทุน",
-      "degree": 2
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/การเงินและธนาคาร",
@@ -50164,7 +50326,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตรและอาหาร",
-      "degree": 15
+      "degree": 16
     },
     {
       "id": "30_Entities/Sectors/เกษตรและอาหารแปรรูป",
@@ -50266,7 +50428,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Sectors/ขนส่งสาธารณะ",
@@ -51541,7 +51703,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ดิจิทัล",
-      "degree": 36
+      "degree": 38
     },
     {
       "id": "30_Entities/Sectors/ดิจิทัลไทยแลนด์",
@@ -52001,6 +52163,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/ท่องเที่ยวและการบิน",
       "degree": 3
+    },
+    {
+      "id": "30_Entities/Sectors/ท่องเที่ยวและบริการ",
+      "title": "ท่องเที่ยวและบริการ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ท่องเที่ยวและบริการ",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/ท่องเที่ยวและสุขภาพ",
@@ -52683,6 +52862,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/น้ำและสิ่งแวดล้อม",
+      "title": "น้ำและสิ่งแวดล้อม",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/น้ำและสิ่งแวดล้อม",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/นิคมอุตสาหกรรม",
       "title": "นิคมอุตสาหกรรม",
       "kind": "entity",
@@ -53125,6 +53321,23 @@
       "degree": 3
     },
     {
+      "id": "30_Entities/Sectors/ปศุสัตว์และอาหารสัตว์",
+      "title": "ปศุสัตว์และอาหารสัตว์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ปศุสัตว์และอาหารสัตว์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ป้องกันประเทศ",
       "title": "ป้องกันประเทศ",
       "kind": "entity",
@@ -53462,7 +53675,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงาน",
-      "degree": 43
+      "degree": 45
     },
     {
       "id": "30_Entities/Sectors/พลังงานชีวภาพ",
@@ -55366,7 +55579,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โลจิสติกส์",
-      "degree": 27
+      "degree": 28
     },
     {
       "id": "30_Entities/Sectors/โลจิสติกส์ชายแดน",
@@ -56253,6 +56466,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Sectors/สิ่งแวดล้อมและพลังงานสะอาด",
+      "title": "สิ่งแวดล้อมและพลังงานสะอาด",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/สิ่งแวดล้อมและพลังงานสะอาด",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/สิทธิมนุษยชน",
       "title": "สิทธิมนุษยชน",
       "kind": "entity",
@@ -56896,7 +57126,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อสังหาริมทรัพย์",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Sectors/อสังหาริมทรัพย์สำนักงาน",
@@ -58803,6 +59033,23 @@
       "degree": 3
     },
     {
+      "id": "30_Entities/Tags/afta",
+      "title": "AFTA",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/afta",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ageing-society",
       "title": "ageing society",
       "kind": "entity",
@@ -60262,6 +60509,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ari-care",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ari-score",
+      "title": "Ari Score",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ari-score",
       "degree": 1
     },
     {
@@ -62031,6 +62295,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/bts",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/btsc",
+      "title": "BTSC",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/btsc",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/budget",
@@ -66246,7 +66527,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/eec",
-      "degree": 31
+      "degree": 32
     },
     {
       "id": "30_Entities/Tags/eec-policy-committee",
@@ -66263,6 +66544,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/eec-policy-committee",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/eeciti",
+      "title": "EECiti",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/eeciti",
       "degree": 1
     },
     {
@@ -74644,7 +74942,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/net-zero",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/net-zero-2050",
@@ -75324,7 +75622,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/one-stop-service",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/online-scam",
@@ -76446,7 +76744,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ppp",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/ppwr",
@@ -79081,7 +79379,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/smes",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/smes'-gateway",
@@ -86309,6 +86607,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/กรอบวงเงินงบประมาณ",
+      "title": "กรอบวงเงินงบประมาณ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/กรอบวงเงินงบประมาณ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/กระจายอำนาจ",
       "title": "กระจายอำนาจ",
       "kind": "entity",
@@ -87071,7 +87386,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรุงเทพมหานคร",
-      "degree": 23
+      "degree": 24
     },
     {
       "id": "30_Entities/Tags/กรุงเทพฯ",
@@ -91236,7 +91551,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ขาดดุลงบประมาณ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ข้ามพรมแดน",
@@ -91610,7 +91925,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ข้าวโพดเลี้ยงสัตว์",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/ข่าวสด",
@@ -91627,6 +91942,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ข่าวสด",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ข้าวสาลี",
+      "title": "ข้าวสาลี",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ข้าวสาลี",
       "degree": 1
     },
     {
@@ -94588,6 +94920,23 @@
       "degree": 3
     },
     {
+      "id": "30_Entities/Tags/ค่าโดยสาร-17-45-บาท",
+      "title": "ค่าโดยสาร 17-45 บาท",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ค่าโดยสาร-17-45-บาท",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ค่าโดยสารรถไฟฟ้า",
       "title": "ค่าโดยสารรถไฟฟ้า",
       "kind": "entity",
@@ -94874,7 +95223,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ค้ามนุษย์",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/คาร์บอนเครดิต",
@@ -95965,6 +96314,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/โควตา-wto",
+      "title": "โควตา WTO",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/โควตา-wto",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/โควตานำเข้านม-2570",
       "title": "โควตานำเข้านม 2570",
       "kind": "entity",
@@ -96217,7 +96583,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/งบประมาณ-2571",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/งบประมาณ2569",
@@ -103561,7 +103927,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ธ.ก.ส.",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/ธงเขียว",
@@ -111636,7 +112002,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/พ.ร.บ.อำนวยความสะดวก",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/พ.ร.บ.โอนงบประมาณ",
@@ -114186,7 +114552,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ภาคใต้",
-      "degree": 36
+      "degree": 37
     },
     {
       "id": "30_Entities/Tags/ภาครัฐ",
@@ -115223,7 +115589,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/มลพิษ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/มลพิษข้ามแดน",
@@ -115733,6 +116099,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/มาตรการ",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/มาตรการ-1-3",
+      "title": "มาตรการ 1:3",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/มาตรการ-1-3",
       "degree": 1
     },
     {
@@ -116535,6 +116918,23 @@
       "degree": 4
     },
     {
+      "id": "30_Entities/Tags/เมืองใหม่อัจฉริยะ",
+      "title": "เมืองใหม่อัจฉริยะ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เมืองใหม่อัจฉริยะ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/เมืองอัจฉริยะ",
       "title": "เมืองอัจฉริยะ",
       "kind": "entity",
@@ -116566,7 +116966,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แม่โขง-ล้านช้าง",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/แม่น้ำกก",
@@ -117977,7 +118377,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รถไฟฟ้าสายสีเขียว",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/รถไฟฟ้าสายสีแดง",
@@ -117994,6 +118394,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รถไฟฟ้าสายสีแดง",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/รถไฟฟ้าสายสีทอง",
+      "title": "รถไฟฟ้าสายสีทอง",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/รถไฟฟ้าสายสีทอง",
       "degree": 1
     },
     {
@@ -118232,7 +118649,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รฟม.",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Tags/รมช.ดีอี",
@@ -119643,6 +120060,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รายจ่ายต้องห้าม",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/รายจ่ายลงทุน",
+      "title": "รายจ่ายลงทุน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/รายจ่ายลงทุน",
       "degree": 1
     },
     {
@@ -122281,6 +122715,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/วันชุดไทยแห่งชาติ",
+      "title": "วันชุดไทยแห่งชาติ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/วันชุดไทยแห่งชาติ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/วันปิยมหาราช",
       "title": "วันปิยมหาราช",
       "kind": "entity",
@@ -123298,6 +123749,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ศอ.บต.",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ศักยภาพการเติบโต",
+      "title": "ศักยภาพการเติบโต",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ศักยภาพการเติบโต",
       "degree": 1
     },
     {
@@ -124403,7 +124871,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สงขลา",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/สงครามการค้า",
@@ -125746,7 +126214,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สภาพัฒน์",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/สภามหาวิทยาลัย",
@@ -127636,6 +128104,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/สาธารณูปโภค",
+      "title": "สาธารณูปโภค",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/สาธารณูปโภค",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/สามจังหวัดชายแดนใต้",
       "title": "สามจังหวัดชายแดนใต้",
       "kind": "entity",
@@ -128959,7 +129444,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สินเชื่อดอกเบี้ยต่ำ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/สินเชื่อธุรกิจ",
@@ -131798,7 +132283,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ออมสิน",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/อ้อย",
@@ -132529,7 +133014,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อาหารสัตว์",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/อาหารสัตว์เลี้ยง",
@@ -139536,6 +140021,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Topics/การลงทุนและโครงสร้างพื้นฐาน",
+      "title": "การลงทุนและโครงสร้างพื้นฐาน",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/การลงทุนและโครงสร้างพื้นฐาน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Topics/การลงทุนและอุตสาหกรรม",
       "title": "การลงทุนและอุตสาหกรรม",
       "kind": "entity",
@@ -140743,6 +141245,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Topics/เกษตรและการค้า",
+      "title": "เกษตรและการค้า",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/เกษตรและการค้า",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Topics/เกษตรและการบริหารจัดการน้ำ",
       "title": "เกษตรและการบริหารจัดการน้ำ",
       "kind": "entity",
@@ -141471,7 +141990,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/คมนาคมและโครงสร้างพื้นฐาน",
-      "degree": 24
+      "degree": 25
     },
     {
       "id": "30_Entities/Topics/คมนาคมและท่าอากาศยาน",
@@ -146452,6 +146971,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/นโยบายรัฐบาล-ความมั่นคง",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/นโยบายรัฐบาลและกฎหมาย",
+      "title": "นโยบายรัฐบาลและกฎหมาย",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/นโยบายรัฐบาลและกฎหมาย",
       "degree": 1
     },
     {
@@ -152031,6 +152567,23 @@
       "degree": 5
     },
     {
+      "id": "30_Entities/Topics/เศรษฐกิจและการเงิน-sme",
+      "title": "เศรษฐกิจและการเงิน SME",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/เศรษฐกิจและการเงิน-sme",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Topics/เศรษฐกิจและการเงินการคลัง",
       "title": "เศรษฐกิจและการเงินการคลัง",
       "kind": "entity",
@@ -152096,6 +152649,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและค่าครองชีพ",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/เศรษฐกิจและงบประมาณ",
+      "title": "เศรษฐกิจและงบประมาณ",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/เศรษฐกิจและงบประมาณ",
       "degree": 1
     },
     {
@@ -155292,7 +155862,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/nesdc-(สภาพัฒน์)",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Units/next-news-(nextnewsth.com)",
@@ -157995,7 +158565,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงการคลัง",
-      "degree": 41
+      "degree": 42
     },
     {
       "id": "30_Entities/Units/กระทรวงการคลัง-(การพิจารณาร่าง-พ.ร.บ.-งบประมาณ-2570)",
@@ -158420,7 +158990,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงเกษตรฯ",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Units/กระทรวงคมนาคม",
@@ -158437,7 +159007,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงคมนาคม",
-      "degree": 17
+      "degree": 18
     },
     {
       "id": "30_Entities/Units/กระทรวงคมนาคม-กรมทางหลวงชนบท",
@@ -162809,6 +163379,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Units/สกพอ.-(สำนักงานนโยบายเขตพัฒนาพิเศษภาคตะวันออก)",
+      "title": "สกพอ. (สำนักงานนโยบายเขตพัฒนาพิเศษภาคตะวันออก)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/สกพอ.-(สำนักงานนโยบายเขตพัฒนาพิเศษภาคตะวันออก)",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Units/สช.-สำนักงานส่งเสริมการศึกษาเอกชน",
       "title": "สช.-สำนักงานส่งเสริมการศึกษาเอกชน",
       "kind": "entity",
@@ -163384,7 +163971,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สำนักโฆษกประจำสำนักนายกรัฐมนตรี",
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "30_Entities/Units/สำนักโฆษกรัฐบาล",
@@ -244271,6 +244858,356 @@
       "source": "20_Posts/CABSEC-aggregator-2026-12-21-chavalit-dies-94-royal-bathing-rite",
       "target": "30_Entities/Tags/พระราชทานน้ำหลวงอาบศพ",
       "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-22-bts-green-gold-line-transfer-mrta",
+      "target": "30_Entities/Units/กระทรวงคมนาคม",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-22-bts-green-gold-line-transfer-mrta",
+      "target": "30_Entities/Topics/คมนาคมและโครงสร้างพื้นฐาน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-22-bts-green-gold-line-transfer-mrta",
+      "target": "30_Entities/Tags/รถไฟฟ้าสายสีเขียว",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-22-bts-green-gold-line-transfer-mrta",
+      "target": "30_Entities/Tags/รถไฟฟ้าสายสีทอง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-22-bts-green-gold-line-transfer-mrta",
+      "target": "30_Entities/Tags/รฟม.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-22-bts-green-gold-line-transfer-mrta",
+      "target": "30_Entities/Tags/กรุงเทพมหานคร",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-22-bts-green-gold-line-transfer-mrta",
+      "target": "30_Entities/Tags/ค่าโดยสาร-17-45-บาท",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-22-bts-green-gold-line-transfer-mrta",
+      "target": "30_Entities/Tags/btsc",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-22-bts-green-gold-line-transfer-mrta",
+      "target": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-22-bts-green-gold-line-transfer-mrta",
+      "target": "30_Entities/Sectors/ก่อสร้างและโครงสร้างพื้นฐาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-22-bts-green-gold-line-transfer-mrta",
+      "target": "30_Entities/Sectors/การเงินและตลาดทุน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-22-budget-framework-fy2028",
+      "target": "30_Entities/Units/nesdc-(สภาพัฒน์)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-22-budget-framework-fy2028",
+      "target": "30_Entities/Topics/เศรษฐกิจและงบประมาณ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-22-budget-framework-fy2028",
+      "target": "30_Entities/Tags/งบประมาณ-2571",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-22-budget-framework-fy2028",
+      "target": "30_Entities/Tags/กรอบวงเงินงบประมาณ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-22-budget-framework-fy2028",
+      "target": "30_Entities/Tags/ขาดดุลงบประมาณ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-22-budget-framework-fy2028",
+      "target": "30_Entities/Tags/รายจ่ายลงทุน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-22-budget-framework-fy2028",
+      "target": "30_Entities/Tags/สภาพัฒน์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-22-budget-framework-fy2028",
+      "target": "30_Entities/Tags/ศักยภาพการเติบโต",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-22-budget-framework-fy2028",
+      "target": "30_Entities/Sectors/ก่อสร้างและโครงสร้างพื้นฐาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-22-budget-framework-fy2028",
+      "target": "30_Entities/Sectors/การเงินและตลาดทุน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-22-budget-framework-fy2028",
+      "target": "30_Entities/Sectors/พลังงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-22-budget-framework-fy2028",
+      "target": "30_Entities/Sectors/ดิจิทัล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-22-southern-sme-soft-loans-6000m",
+      "target": "30_Entities/Units/กระทรวงการคลัง",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-22-southern-sme-soft-loans-6000m",
+      "target": "30_Entities/Topics/เศรษฐกิจและการเงิน-sme",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-22-southern-sme-soft-loans-6000m",
+      "target": "30_Entities/Tags/สินเชื่อดอกเบี้ยต่ำ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-22-southern-sme-soft-loans-6000m",
+      "target": "30_Entities/Tags/smes",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-22-southern-sme-soft-loans-6000m",
+      "target": "30_Entities/Tags/ภาคใต้",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-22-southern-sme-soft-loans-6000m",
+      "target": "30_Entities/Tags/สงขลา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-22-southern-sme-soft-loans-6000m",
+      "target": "30_Entities/Tags/ออมสิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-22-southern-sme-soft-loans-6000m",
+      "target": "30_Entities/Tags/ธ.ก.ส.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-22-southern-sme-soft-loans-6000m",
+      "target": "30_Entities/Tags/ari-score",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-22-southern-sme-soft-loans-6000m",
+      "target": "30_Entities/Sectors/การเงินและตลาดทุน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-22-southern-sme-soft-loans-6000m",
+      "target": "30_Entities/Sectors/sme-และการค้าปลีก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-22-southern-sme-soft-loans-6000m",
+      "target": "30_Entities/Sectors/ท่องเที่ยวและบริการ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-22-southern-sme-soft-loans-6000m",
+      "target": "30_Entities/Sectors/smes",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-22-pm-directives-facilitation-act-pollution",
+      "target": "30_Entities/Units/สำนักโฆษกประจำสำนักนายกรัฐมนตรี",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-22-pm-directives-facilitation-act-pollution",
+      "target": "30_Entities/Topics/นโยบายรัฐบาลและกฎหมาย",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-22-pm-directives-facilitation-act-pollution",
+      "target": "30_Entities/Tags/พ.ร.บ.อำนวยความสะดวก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-22-pm-directives-facilitation-act-pollution",
+      "target": "30_Entities/Tags/one-stop-service",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-22-pm-directives-facilitation-act-pollution",
+      "target": "30_Entities/Tags/มลพิษ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-22-pm-directives-facilitation-act-pollution",
+      "target": "30_Entities/Tags/ค้ามนุษย์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-22-pm-directives-facilitation-act-pollution",
+      "target": "30_Entities/Tags/แม่โขง-ล้านช้าง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-22-pm-directives-facilitation-act-pollution",
+      "target": "30_Entities/Tags/วันชุดไทยแห่งชาติ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-22-pm-directives-facilitation-act-pollution",
+      "target": "30_Entities/Sectors/ดิจิทัล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-22-pm-directives-facilitation-act-pollution",
+      "target": "30_Entities/Sectors/สิ่งแวดล้อมและพลังงานสะอาด",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-22-pm-directives-facilitation-act-pollution",
+      "target": "30_Entities/Sectors/sme-และการค้าปลีก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-22-feed-maize-wheat-import-2027",
+      "target": "30_Entities/Units/กระทรวงเกษตรฯ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-22-feed-maize-wheat-import-2027",
+      "target": "30_Entities/Topics/เกษตรและการค้า",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-22-feed-maize-wheat-import-2027",
+      "target": "30_Entities/Tags/ข้าวโพดเลี้ยงสัตว์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-22-feed-maize-wheat-import-2027",
+      "target": "30_Entities/Tags/ข้าวสาลี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-22-feed-maize-wheat-import-2027",
+      "target": "30_Entities/Tags/โควตา-wto",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-22-feed-maize-wheat-import-2027",
+      "target": "30_Entities/Tags/afta",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-22-feed-maize-wheat-import-2027",
+      "target": "30_Entities/Tags/มาตรการ-1-3",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-22-feed-maize-wheat-import-2027",
+      "target": "30_Entities/Tags/อาหารสัตว์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-22-feed-maize-wheat-import-2027",
+      "target": "30_Entities/Sectors/เกษตรและอาหาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-22-feed-maize-wheat-import-2027",
+      "target": "30_Entities/Sectors/ปศุสัตว์และอาหารสัตว์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOAC-aggregator-2026-12-22-feed-maize-wheat-import-2027",
+      "target": "30_Entities/Sectors/โลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/EEC-aggregator-2026-12-22-eeciti-ppp-72bn",
+      "target": "30_Entities/Units/สกพอ.-(สำนักงานนโยบายเขตพัฒนาพิเศษภาคตะวันออก)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/EEC-aggregator-2026-12-22-eeciti-ppp-72bn",
+      "target": "30_Entities/Topics/การลงทุนและโครงสร้างพื้นฐาน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/EEC-aggregator-2026-12-22-eeciti-ppp-72bn",
+      "target": "30_Entities/Tags/eec",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/EEC-aggregator-2026-12-22-eeciti-ppp-72bn",
+      "target": "30_Entities/Tags/eeciti",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/EEC-aggregator-2026-12-22-eeciti-ppp-72bn",
+      "target": "30_Entities/Tags/ppp",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/EEC-aggregator-2026-12-22-eeciti-ppp-72bn",
+      "target": "30_Entities/Tags/net-zero",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/EEC-aggregator-2026-12-22-eeciti-ppp-72bn",
+      "target": "30_Entities/Tags/สาธารณูปโภค",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/EEC-aggregator-2026-12-22-eeciti-ppp-72bn",
+      "target": "30_Entities/Tags/เมืองใหม่อัจฉริยะ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/EEC-aggregator-2026-12-22-eeciti-ppp-72bn",
+      "target": "30_Entities/Sectors/ก่อสร้างและโครงสร้างพื้นฐาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/EEC-aggregator-2026-12-22-eeciti-ppp-72bn",
+      "target": "30_Entities/Sectors/พลังงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/EEC-aggregator-2026-12-22-eeciti-ppp-72bn",
+      "target": "30_Entities/Sectors/น้ำและสิ่งแวดล้อม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/EEC-aggregator-2026-12-22-eeciti-ppp-72bn",
+      "target": "30_Entities/Sectors/อสังหาริมทรัพย์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
 }
