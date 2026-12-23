@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-22T13:00:07.471Z",
+  "generated_at": "2026-12-23T11:00:07.244Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 9078,
-    "edges": 15798,
+    "nodes": 9098,
+    "edges": 15883,
     "unresolved": 0,
     "by_kind": {
-      "case": 2056,
-      "entity": 7022
+      "case": 2064,
+      "entity": 7034
     },
     "by_entity_group": {
-      "ภาคส่วน": 638,
-      "แท็ก": 4521,
-      "หมวด": 1207,
+      "ภาคส่วน": 641,
+      "แท็ก": 4529,
+      "หมวด": 1208,
       "หน่วย": 656
     },
     "by_label": {
-      "เผยแพร่โดย": 2029,
-      "อยู่ในหมวด": 2043,
-      "แท็ก": 9962,
-      "เกี่ยวข้องกับภาคส่วน": 1764
+      "เผยแพร่โดย": 2037,
+      "อยู่ในหมวด": 2051,
+      "แท็ก": 10008,
+      "เกี่ยวข้องกับภาคส่วน": 1787
     }
   },
   "unresolved_samples": [],
@@ -5956,6 +5956,31 @@
       "degree": 7
     },
     {
+      "id": "20_Posts/BOT-aggregator-2026-12-23-mpc-holds-1pct",
+      "title": "กนง. คงอัตราดอกเบี้ยนโยบาย 1.00% เป็นครั้งที่ 5 ติดต่อกัน ปรับขึ้นประมาณการ GDP ปี 2569 เป็น 2.5% และปี 2570 เป็น 2.4%",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-23",
+      "case_id": "BOT-aggregator-2026-12-23-mpc-holds-1pct",
+      "crime_type": "เศรษฐกิจและการเงิน",
+      "bureau": "ธนาคารแห่งประเทศไทย",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กนง.",
+        "ดอกเบี้ยนโยบาย",
+        "ธปท.",
+        "GDP",
+        "เงินเฟ้อ",
+        "ส่งออก",
+        "ท่องเที่ยว"
+      ],
+      "excerpt": "คณะกรรมการนโยบายการเงิน (กนง.) ธนาคารแห่งประเทศไทย (ธปท.) มีมติเป็นเอกฉันท์เมื่อวันพุธที่ 23 ธันวาคม 2569 ให้คงอัตราดอกเบี้ยนโยบาย หรืออัตราดอกเบี้ยรับซื้อคืนพันธบัตรระยะ 1 วัน ไว้ที่ร้อยละ 1.00 ต่อปี เป็นการประชุมครั้งท",
+      "path": "20_Posts/BOT-aggregator-2026-12-23-mpc-holds-1pct",
+      "degree": 13
+    },
+    {
       "id": "20_Posts/bot-baht-stability-2026-06-18-a1b2c3d4",
       "title": "ธปท. ยืนยันเงินบาทมีเสถียรภาพ แม้แรงกดดันจากสงครามสหรัฐ-อิหร่าน",
       "kind": "case",
@@ -9189,6 +9214,29 @@
       "excerpt": "วันที่ 30 พฤศจิกายน 2569 หลังกรมอุตุนิยมวิทยาประกาศฉบับที่ 13 เรื่องฝนตกหนักถึงหนักมากในภาคใต้ หน่วยงานป้องกันและบรรเทาสาธารณภัยต้องเฝ้าระวังน้ำท่วมฉับพลันและน้ำป่าไหลหลากในพื้นที่ลาดเชิงเขาและที่ลุ่ม โดยเฉพาะชุมพร สุราษ",
       "path": "20_Posts/DDPM-aggregator-2026-11-30-south-flood-watch-with-tmd",
       "degree": 10
+    },
+    {
+      "id": "20_Posts/DDPM-aggregator-2026-12-23-high-tide-alert",
+      "title": "กรม ปภ. เตือนน้ำทะเลหนุนสูง กรุงเทพฯ และ 6 จังหวัดภาคกลาง ระหว่าง 23 ธ.ค. 69 - 1 ม.ค. 70",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-23",
+      "case_id": "DDPM-aggregator-2026-12-23-high-tide-alert",
+      "crime_type": "ภัยพิบัติและความปลอดภัยสาธารณะ",
+      "bureau": "กรม ปภ.",
+      "area": "",
+      "status": "",
+      "tags": [
+        "น้ำทะเลหนุน",
+        "กรม ปภ.",
+        "แม่น้ำเจ้าพระยา",
+        "เตือนภัย",
+        "กรุงเทพมหานคร"
+      ],
+      "excerpt": "กรมป้องกันและบรรเทาสาธารณภัย (ปภ.) แจ้งเตือนกรุงเทพมหานครและอีก 6 จังหวัดในภาคกลางให้เฝ้าระวังน้ำล้นตลิ่งจากน้ำทะเลหนุนสูง ระหว่างวันที่ 23 ธันวาคม 2569 ถึง 1 มกราคม 2570 ตามประกาศของกรมอุทกศาสตร์ กองทัพเรือ ซึ่งคาดการณ์",
+      "path": "20_Posts/DDPM-aggregator-2026-12-23-high-tide-alert",
+      "degree": 7
     },
     {
       "id": "20_Posts/DDPM-bangkokbiznews-2026-09-28-flood-status-27-provinces",
@@ -21043,6 +21091,29 @@
       "degree": 10
     },
     {
+      "id": "20_Posts/MFA-aggregator-2026-12-23-thais-recruited-russia",
+      "title": "รมว.ต่างประเทศ เผยพบคนไทย 36 คนถูกชักชวนไปรบให้รัสเซีย ตั้งช่องทางประสานกลาโหม-ผู้ช่วยทูตทหาร เข้มตรวจคนเดินทางไปรัสเซีย",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-23",
+      "case_id": "MFA-aggregator-2026-12-23-thais-recruited-russia",
+      "crime_type": "ต่างประเทศและความมั่นคง",
+      "bureau": "กระทรวงการต่างประเทศ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กระทรวงการต่างประเทศ",
+        "รัสเซีย",
+        "แรงงานไทยในต่างประเทศ",
+        "ค้ามนุษย์",
+        "สีหศักดิ์ พวงเกตุแก้ว"
+      ],
+      "excerpt": "นายสีหศักดิ์ พวงเกตุแก้ว รัฐมนตรีว่าการกระทรวงการต่างประเทศ แถลงข่าวร่วมกับนายเอฟเกนี โทมิกิน เอกอัครราชทูตรัสเซียประจำประเทศไทย หลังการหารือเมื่อวันที่ 23 ธันวาคม 2569 กรณีการชักชวนคนไทยเข้าร่วมรบในกองทัพรัสเซียในสงคราม",
+      "path": "20_Posts/MFA-aggregator-2026-12-23-thais-recruited-russia",
+      "degree": 8
+    },
+    {
       "id": "20_Posts/mfa-anutin-asean-vision-20260804",
       "title": "Anutin urges stronger ASEAN unity amid global challenges",
       "kind": "case",
@@ -23961,6 +24032,53 @@
       "degree": 13
     },
     {
+      "id": "20_Posts/MOC-aggregator-2026-12-23-ewaste-enforcement-mou",
+      "title": "พาณิชย์ผนึก 7 หน่วยงานลงนาม MOU 3 ปี ปราบลักลอบนำเข้าขยะอิเล็กทรอนิกส์และกากอุตสาหกรรมข้ามชาติ",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-23",
+      "case_id": "MOC-aggregator-2026-12-23-ewaste-enforcement-mou",
+      "crime_type": "การค้าระหว่างประเทศ",
+      "bureau": "กรมการค้าต่างประเทศ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ขยะอิเล็กทรอนิกส์",
+        "กากอุตสาหกรรม",
+        "MOU",
+        "กรมการค้าต่างประเทศ",
+        "กรมพัฒนาธุรกิจการค้า",
+        "ศุภจี สุธรรมพันธุ์"
+      ],
+      "excerpt": "นายอนุทิน ชาญวีรกูล นายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงมหาดไทย พร้อมด้วยนางศุภจี สุธรรมพันธุ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงพาณิชย์ ร่วมเป็นสักขีพยานในพิธีลงนามบันทึกข้อตกลงความร่วมมือ (MOU) ว่าด้วยการบูรณาการค",
+      "path": "20_Posts/MOC-aggregator-2026-12-23-ewaste-enforcement-mou",
+      "degree": 12
+    },
+    {
+      "id": "20_Posts/MOC-aggregator-2026-12-23-us-tariff-exemption-request",
+      "title": "พาณิชย์เตรียมยื่นสหรัฐฯ ภายใน 5 ม.ค. ขอยกเว้นภาษีเพิ่ม 6-7 กลุ่มสินค้า เน้นสินค้าเกษตร พร้อมโต้แย้งผล Section 301",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-23",
+      "case_id": "MOC-aggregator-2026-12-23-us-tariff-exemption-request",
+      "crime_type": "การค้าระหว่างประเทศ",
+      "bureau": "กระทรวงพาณิชย์",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ภาษีสหรัฐฯ",
+        "Section 301",
+        "สินค้าเกษตร",
+        "ข้อตกลงการค้าต่างตอบแทน",
+        "ศุภจี สุธรรมพันธุ์"
+      ],
+      "excerpt": "นางศุภจี สุธรรมพันธุ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงพาณิชย์ เปิดเผยเมื่อวันที่ 23 ธันวาคม 2569 ว่า กระทรวงพาณิชย์จะยื่นข้อโต้แย้งอย่างเป็นทางการต่อสหรัฐอเมริกาภายในวันที่ 5 มกราคม 2570 พร้อมรายการสินค้าเพิ่มเติม",
+      "path": "20_Posts/MOC-aggregator-2026-12-23-us-tariff-exemption-request",
+      "degree": 12
+    },
+    {
       "id": "20_Posts/moc-dft-nation-40067892-20260626",
       "title": "Three pillars reshape global trade as Commerce boosts FTA push and competitiveness",
       "kind": "case",
@@ -25634,6 +25752,30 @@
       "degree": 13
     },
     {
+      "id": "20_Posts/MOF-aggregator-2026-12-23-bnpl-licence-28pct-cap",
+      "title": "คลังออกประกาศคุม BNPL เป็นสินเชื่อส่วนบุคคลภายใต้การกำกับ เพดานรวม 28% ต่อปี มีผล 23 ธ.ค. 69 ธปท. คุมเข้มต่อ 1 ม.ค. 70",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-23",
+      "case_id": "MOF-aggregator-2026-12-23-bnpl-licence-28pct-cap",
+      "crime_type": "เศรษฐกิจและการเงิน",
+      "bureau": "กระทรวงการคลัง",
+      "area": "",
+      "status": "",
+      "tags": [
+        "BNPL",
+        "ซื้อก่อนจ่ายทีหลัง",
+        "สินเชื่อส่วนบุคคลภายใต้การกำกับ",
+        "ธปท.",
+        "หนี้ครัวเรือน",
+        "ราชกิจจานุเบกษา"
+      ],
+      "excerpt": "กระทรวงการคลังนำบริการซื้อก่อนจ่ายทีหลัง (Buy Now, Pay Later: BNPL) บนแพลตฟอร์มดิจิทัลขนาดใหญ่เข้าสู่ระบบการกำกับ \"สินเชื่อส่วนบุคคลภายใต้การกำกับ\" อย่างเป็นทางการ ตามประกาศกระทรวงการคลังที่ลงนามโดยนายเอกนิติ นิติทัณฑ์ปร",
+      "path": "20_Posts/MOF-aggregator-2026-12-23-bnpl-licence-28pct-cap",
+      "degree": 11
+    },
+    {
       "id": "20_Posts/MOF-customs.go.th-2026-08-19-bangkok-customs-office-inspection-policy",
       "title": "รักษาการที่ปรึกษาด้านพัฒนาการจัดเก็บภาษี กรมศุลกากร ตรวจเยี่ยมมอบนโยบายสำนักงานศุลกากรกรุงเทพ",
       "kind": "case",
@@ -26382,6 +26524,30 @@
       "excerpt": "สำนักงานตรวจคนเข้าเมืองประกาศหลักเกณฑ์ให้ผู้ถือหนังสือเดินทางจาก 33 ประเทศและเขตแดนสามารถใช้ช่องตรวจคนเข้าเมืองอัตโนมัติ (ABC) ที่ท่าอากาศยานสุวรรณภูมิได้ โดยต้องเป็นไปตามเงื่อนไขการเข้าเมืองของไทย รายชื่อประกอบด้วย ออสเ",
       "path": "20_Posts/MOI-aggregator-2026-12-17-abc-gates-33-nationalities",
       "degree": 10
+    },
+    {
+      "id": "20_Posts/MOI-aggregator-2026-12-23-citizen-solar-registrations",
+      "title": "โซลาร์ภาคประชาชนยอดลงทะเบียนพุ่งเป็น 1.5 แสนราย ขยายเวลาถึง มี.ค. 70 ชี้ระบบไม่เกิน 5 กิโลวัตต์ไม่ต้องสำรองจ่าย",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-23",
+      "case_id": "MOI-aggregator-2026-12-23-citizen-solar-registrations",
+      "crime_type": "พลังงานและสิ่งแวดล้อม",
+      "bureau": "กระทรวงมหาดไทย",
+      "area": "",
+      "status": "",
+      "tags": [
+        "โซลาร์ภาคประชาชน",
+        "โซลาร์รูฟท็อป",
+        "มหาดไทย",
+        "สมอ.",
+        "มาตรฐาน IEC",
+        "พลพีร์ สุวรรณฉวี"
+      ],
+      "excerpt": "นายพลพีร์ สุวรรณฉวี รัฐมนตรีช่วยว่าการกระทรวงมหาดไทย เปิดเผยความคืบหน้าโครงการโซลาร์ภาคประชาชนเมื่อวันที่ 22 ธันวาคม 2569 ว่า หลังปรับหลักเกณฑ์ ยอดลงทะเบียนสำเร็จเพิ่มจาก 76,000 ราย เป็น 150,000 ราย และคาดว่าก่อนสิ้นปีจะ",
+      "path": "20_Posts/MOI-aggregator-2026-12-23-citizen-solar-registrations",
+      "degree": 11
     },
     {
       "id": "20_Posts/moi-ddpm-national-disaster-insurance-20260915",
@@ -28621,6 +28787,30 @@
       ],
       "excerpt": "คณะรัฐมนตรีมีมติเมื่อวันอังคารที่ 22 ธันวาคม 2569 เห็นชอบการโอนโครงการรถไฟฟ้าสายสีเขียวและสายสีทองของกรุงเทพมหานคร (กทม.) ให้การรถไฟฟ้าขนส่งมวลชนแห่งประเทศไทย (รฟม.) โดยนายพิพัฒน์ รัชกิจประการ รองนายกรัฐมนตรีและรัฐมนตรีว",
       "path": "20_Posts/MOT-aggregator-2026-12-22-bts-green-gold-line-transfer-mrta",
+      "degree": 11
+    },
+    {
+      "id": "20_Posts/MOT-aggregator-2026-12-23-new-year-2027-transport-measures",
+      "title": "ครม. ไฟเขียวของขวัญปีใหม่ 2570 กระทรวงคมนาคม 6 มาตรการ ฟรีมอเตอร์เวย์-ทางด่วน ลดค่าโดยสาร บขส. 20% และตั๋วเครื่องบิน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-23",
+      "case_id": "MOT-aggregator-2026-12-23-new-year-2027-transport-measures",
+      "crime_type": "คมนาคมและโครงสร้างพื้นฐาน",
+      "bureau": "กระทรวงคมนาคม",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ของขวัญปีใหม่ 2570",
+        "มอเตอร์เวย์ M7 M9 M81",
+        "ทางด่วนฟรี",
+        "บขส.",
+        "รถไฟฟ้า 17-45 บาท",
+        "พิพัฒน์ รัชกิจประการ"
+      ],
+      "excerpt": "นายพิพัฒน์ รัชกิจประการ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงคมนาคม เปิดเผยหลังการประชุมคณะรัฐมนตรีเมื่อวันที่ 22 ธันวาคม 2569 ว่า ที่ประชุมพิจารณาโครงการของขวัญปีใหม่ พ.ศ. 2570 สำหรับประชาชนของกระทรวงคมนาคม ภายใต้แนวค",
+      "path": "20_Posts/MOT-aggregator-2026-12-23-new-year-2027-transport-measures",
       "degree": 11
     },
     {
@@ -49102,7 +49292,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ก่อสร้างและโครงสร้างพื้นฐาน",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Sectors/ก่อสร้างและติดตั้ง",
@@ -49170,7 +49360,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/กากอุตสาหกรรม",
-      "degree": 15
+      "degree": 16
     },
     {
       "id": "30_Entities/Sectors/การก่อสร้างและวิศวกรรม",
@@ -49527,7 +49717,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การเงินและธนาคาร",
-      "degree": 2
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/การเงินและสถาบันการเงิน",
@@ -49646,7 +49836,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การท่องเที่ยว",
-      "degree": 5
+      "degree": 7
     },
     {
       "id": "30_Entities/Sectors/การท่องเที่ยวเชิงนิเวศ",
@@ -50020,7 +50210,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การส่งออก",
-      "degree": 5
+      "degree": 7
     },
     {
       "id": "30_Entities/Sectors/กำกับดูแลการเงิน",
@@ -50326,7 +50516,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตรและอาหาร",
-      "degree": 16
+      "degree": 17
     },
     {
       "id": "30_Entities/Sectors/เกษตรและอาหารแปรรูป",
@@ -50428,7 +50618,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Sectors/ขนส่งสาธารณะ",
@@ -53828,7 +54018,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงานหมุนเวียน",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Sectors/พัฒนาฝีมือแรงงาน",
@@ -53896,7 +54086,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ฟินเทค",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Sectors/ฟินเทคเพื่อสังคม",
@@ -54542,7 +54732,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ภาษีสหรัฐฯ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/ภาษีหัก-ณ-ที่จ่าย",
@@ -55460,7 +55650,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/แรงงานไทยในต่างประเทศ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/แรงงานนอกระบบ",
@@ -55664,6 +55854,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โลจิสติกส์และคมนาคม",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/โลจิสติกส์และศุลกากร",
+      "title": "โลจิสติกส์และศุลกากร",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/โลจิสติกส์และศุลกากร",
       "degree": 1
     },
     {
@@ -56449,6 +56656,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/สิ่งแวดล้อมและการจัดการของเสีย",
+      "title": "สิ่งแวดล้อมและการจัดการของเสีย",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/สิ่งแวดล้อมและการจัดการของเสีย",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/สิ่งแวดล้อมและน้ำ",
       "title": "สิ่งแวดล้อมและน้ำ",
       "kind": "entity",
@@ -56548,7 +56772,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สินค้าเกษตร",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/สินค้าเกษตรนำเข้า",
@@ -57126,7 +57350,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อสังหาริมทรัพย์",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Sectors/อสังหาริมทรัพย์สำนักงาน",
@@ -57299,6 +57523,23 @@
       "degree": 4
     },
     {
+      "id": "30_Entities/Sectors/อีคอมเมิร์ซและค้าปลีก",
+      "title": "อีคอมเมิร์ซและค้าปลีก",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/อีคอมเมิร์ซและค้าปลีก",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/อีเวนต์และการจัดการฝูงชน",
       "title": "อีเวนต์และการจัดการฝูงชน",
       "kind": "entity",
@@ -57381,7 +57622,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อุตสาหกรรมการผลิต",
-      "degree": 3
+      "degree": 6
     },
     {
       "id": "30_Entities/Sectors/อุตสาหกรรมกุ้ง",
@@ -61954,7 +62195,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/bnpl",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/board-of-investment",
@@ -68890,7 +69131,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/gdp",
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "30_Entities/Tags/gdp-2570",
@@ -74245,7 +74486,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/mou",
-      "degree": 18
+      "degree": 19
     },
     {
       "id": "30_Entities/Tags/mou-2544",
@@ -78563,7 +78804,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/section-301",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/section301",
@@ -84751,7 +84992,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กนง.",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/กนอ",
@@ -85298,6 +85539,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/กรม-ปภ.",
+      "title": "กรม ปภ.",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/กรม-ปภ.",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/กรมการกงสุล",
       "title": "กรมการกงสุล",
       "kind": "entity",
@@ -85363,7 +85621,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมการค้าต่างประเทศ",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/กรมการค้าต่างประเทศ-(พาณิชย์)",
@@ -86026,7 +86284,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมพัฒนาธุรกิจการค้า",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Tags/กรมพัฒนาฝีมือแรงงาน",
@@ -86808,7 +87066,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงการต่างประเทศ",
-      "degree": 17
+      "degree": 18
     },
     {
       "id": "30_Entities/Tags/กระทรวงการท่องเที่ยว",
@@ -87386,7 +87644,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรุงเทพมหานคร",
-      "degree": 24
+      "degree": 25
     },
     {
       "id": "30_Entities/Tags/กรุงเทพฯ",
@@ -88372,7 +88630,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กากอุตสาหกรรม",
-      "degree": 15
+      "degree": 16
     },
     {
       "id": "30_Entities/Tags/ก๊าซชีวภาพ",
@@ -91160,7 +91418,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ขยะอิเล็กทรอนิกส์",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Tags/ขสมก.",
@@ -91194,6 +91452,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ของขวัญปีใหม่",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ของขวัญปีใหม่-2570",
+      "title": "ของขวัญปีใหม่ 2570",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ของขวัญปีใหม่-2570",
       "degree": 1
     },
     {
@@ -91279,7 +91554,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ข้อตกลงการค้าต่างตอบแทน",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ข้อพิพาทเขตทะเล",
@@ -95223,7 +95498,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ค้ามนุษย์",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/คาร์บอนเครดิต",
@@ -96991,7 +97266,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เงินเฟ้อ",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Tags/เงินเยน",
@@ -99136,6 +99411,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ซื้อก่อนจ่ายทีหลัง",
+      "title": "ซื้อก่อนจ่ายทีหลัง",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ซื้อก่อนจ่ายทีหลัง",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ซูเปอร์กระทรวง",
       "title": "ซูเปอร์กระทรวง",
       "kind": "entity",
@@ -99303,7 +99595,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/โซลาร์ภาคประชาชน",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/โซลาร์รูฟท็อป",
@@ -99320,7 +99612,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/โซลาร์รูฟท็อป",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/ไซเตส",
@@ -99592,7 +99884,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ดอกเบี้ยนโยบาย",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ดอกไม้จันทน์",
@@ -101377,7 +101669,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เตือนภัย",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/เตือนภัยล่วงหน้า",
@@ -102006,7 +102298,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ท่องเที่ยว",
-      "degree": 38
+      "degree": 39
     },
     {
       "id": "30_Entities/Tags/ท่องเที่ยวชุมชน",
@@ -102448,7 +102740,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ทางด่วนฟรี",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/ทางด่วนภูเก็ต",
@@ -104250,7 +104542,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ธปท.",
-      "degree": 45
+      "degree": 47
     },
     {
       "id": "30_Entities/Tags/ธรรมศาสตร์",
@@ -105848,7 +106140,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/น้ำทะเลหนุน",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/น้ำทะเลหนุนสูง",
@@ -106512,6 +106804,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/บกปภ.ช.",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/บขส.",
+      "title": "บขส.",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/บขส.",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/บช.น.",
@@ -112682,7 +112991,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/พลพีร์-สุวรรณฉวี",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/พลอยทะเล-ลักษมีแสงจันทร์",
@@ -113430,7 +113739,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/พิพัฒน์-รัชกิจประการ",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/พิษณุโลก",
@@ -115181,7 +115490,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ภาษีสหรัฐฯ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ภาษีหัก-ณ-ที่จ่าย",
@@ -115725,7 +116034,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/มหาดไทย",
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "30_Entities/Tags/มหาวิทยาลัย",
@@ -115912,6 +116221,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/มอเตอร์เวย์-m6",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/มอเตอร์เวย์-m7-m9-m81",
+      "title": "มอเตอร์เวย์ M7 M9 M81",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/มอเตอร์เวย์-m7-m9-m81",
       "degree": 1
     },
     {
@@ -116287,6 +116613,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/มาตรฐาน",
       "degree": 4
+    },
+    {
+      "id": "30_Entities/Tags/มาตรฐาน-iec",
+      "title": "มาตรฐาน IEC",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/มาตรฐาน-iec",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/มาตรฐาน-tis",
@@ -117034,7 +117377,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แม่น้ำเจ้าพระยา",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/แม่น้ำป่าสัก",
@@ -118329,6 +118672,23 @@
       "degree": 7
     },
     {
+      "id": "30_Entities/Tags/รถไฟฟ้า-17-45-บาท",
+      "title": "รถไฟฟ้า 17-45 บาท",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/รถไฟฟ้า-17-45-บาท",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/รถไฟฟ้าฟรี",
       "title": "รถไฟฟ้าฟรี",
       "kind": "entity",
@@ -119550,7 +119910,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รัสเซีย",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/ราคา",
@@ -119958,7 +120318,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ราชกิจจานุเบกษา",
-      "degree": 17
+      "degree": 18
     },
     {
       "id": "30_Entities/Tags/ราชบุรี",
@@ -120587,7 +120947,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แรงงานไทยในต่างประเทศ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/แรงงานนอกระบบ",
@@ -124055,7 +124415,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ศุภจี-สุธรรมพันธุ์",
-      "degree": 17
+      "degree": 19
     },
     {
       "id": "30_Entities/Tags/ศุภมาส",
@@ -124973,7 +125333,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ส่งออก",
-      "degree": 40
+      "degree": 41
     },
     {
       "id": "30_Entities/Tags/ส่งออกข้าว",
@@ -126367,7 +126727,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สมอ.",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/ส้มโอทับทิมสยามปากพนัง",
@@ -129223,7 +129583,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สินค้าเกษตร",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/สินค้าเกษตรนำเข้า",
@@ -129549,6 +129909,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/สินเชื่อส่วนบุคคลภายใต้การกำกับ",
+      "title": "สินเชื่อส่วนบุคคลภายใต้การกำกับ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/สินเชื่อส่วนบุคคลภายใต้การกำกับ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/สินเชื่อออนไลน์",
       "title": "สินเชื่อออนไลน์",
       "kind": "entity",
@@ -129733,7 +130110,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สีหศักดิ์-พวงเกตุแก้ว",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/สืบสวน",
@@ -130498,7 +130875,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/หนี้ครัวเรือน",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/หนี้นอกระบบ",
@@ -136635,7 +137012,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การค้าระหว่างประเทศ",
-      "degree": 17
+      "degree": 19
     },
     {
       "id": "30_Entities/Topics/การค้าระหว่างประเทศ-การส่งออก",
@@ -141990,7 +142367,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/คมนาคมและโครงสร้างพื้นฐาน",
-      "degree": 25
+      "degree": 26
     },
     {
       "id": "30_Entities/Topics/คมนาคมและท่าอากาศยาน",
@@ -145119,6 +145496,23 @@
       "excerpt": "",
       "path": "30_Entities/Topics/ต่างประเทศ-ความสัมพันธ์ระหว่างประเทศ",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Topics/ต่างประเทศและความมั่นคง",
+      "title": "ต่างประเทศและความมั่นคง",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/ต่างประเทศและความมั่นคง",
+      "degree": 1
     },
     {
       "id": "30_Entities/Topics/ต่างประเทศและความร่วมมือระหว่างประเทศ",
@@ -148773,7 +149167,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/พลังงานและสิ่งแวดล้อม",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Topics/พลังงานและอุตสาหกรรม",
@@ -149521,7 +149915,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/ภัยพิบัติและความปลอดภัยสาธารณะ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Topics/ภัยพิบัติและความมั่นคงสาธารณะ",
@@ -152564,7 +152958,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการเงิน",
-      "degree": 5
+      "degree": 7
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการเงิน-sme",
@@ -156712,7 +157106,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรม-ปภ.",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Units/กรม-ปภ.-(ddpm)",
@@ -156882,7 +157276,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมการค้าต่างประเทศ",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Units/กรมการค้าต่างประเทศ-(dft)",
@@ -158565,7 +158959,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงการคลัง",
-      "degree": 42
+      "degree": 43
     },
     {
       "id": "30_Entities/Units/กระทรวงการคลัง-(การพิจารณาร่าง-พ.ร.บ.-งบประมาณ-2570)",
@@ -158735,7 +159129,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงการต่างประเทศ",
-      "degree": 41
+      "degree": 42
     },
     {
       "id": "30_Entities/Units/กระทรวงการต่างประเทศ-ครม",
@@ -159007,7 +159401,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงคมนาคม",
-      "degree": 18
+      "degree": 19
     },
     {
       "id": "30_Entities/Units/กระทรวงคมนาคม-กรมทางหลวงชนบท",
@@ -159330,7 +159724,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงพาณิชย์",
-      "degree": 63
+      "degree": 64
     },
     {
       "id": "30_Entities/Units/กระทรวงพาณิชย์-(กรมการค้าต่างประเทศ)",
@@ -159534,7 +159928,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงมหาดไทย",
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "30_Entities/Units/กระทรวงมหาดไทย-(กรมการปกครอง)",
@@ -161948,7 +162342,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/ธนาคารแห่งประเทศไทย",
-      "degree": 37
+      "degree": 38
     },
     {
       "id": "30_Entities/Units/ธนาคารแห่งประเทศไทย-(bot)-—-คณะกรรมการนโยบายการเงิน-(กนง.)",
@@ -245207,6 +245601,431 @@
     {
       "source": "20_Posts/EEC-aggregator-2026-12-22-eeciti-ppp-72bn",
       "target": "30_Entities/Sectors/อสังหาริมทรัพย์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-23-mpc-holds-1pct",
+      "target": "30_Entities/Units/ธนาคารแห่งประเทศไทย",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-23-mpc-holds-1pct",
+      "target": "30_Entities/Topics/เศรษฐกิจและการเงิน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-23-mpc-holds-1pct",
+      "target": "30_Entities/Tags/กนง.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-23-mpc-holds-1pct",
+      "target": "30_Entities/Tags/ดอกเบี้ยนโยบาย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-23-mpc-holds-1pct",
+      "target": "30_Entities/Tags/ธปท.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-23-mpc-holds-1pct",
+      "target": "30_Entities/Tags/gdp",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-23-mpc-holds-1pct",
+      "target": "30_Entities/Tags/เงินเฟ้อ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-23-mpc-holds-1pct",
+      "target": "30_Entities/Tags/ส่งออก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-23-mpc-holds-1pct",
+      "target": "30_Entities/Tags/ท่องเที่ยว",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-23-mpc-holds-1pct",
+      "target": "30_Entities/Sectors/การเงินและธนาคาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-23-mpc-holds-1pct",
+      "target": "30_Entities/Sectors/อสังหาริมทรัพย์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-23-mpc-holds-1pct",
+      "target": "30_Entities/Sectors/การส่งออก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-23-mpc-holds-1pct",
+      "target": "30_Entities/Sectors/การท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-us-tariff-exemption-request",
+      "target": "30_Entities/Units/กระทรวงพาณิชย์",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-us-tariff-exemption-request",
+      "target": "30_Entities/Topics/การค้าระหว่างประเทศ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-us-tariff-exemption-request",
+      "target": "30_Entities/Tags/ภาษีสหรัฐฯ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-us-tariff-exemption-request",
+      "target": "30_Entities/Tags/section-301",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-us-tariff-exemption-request",
+      "target": "30_Entities/Tags/สินค้าเกษตร",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-us-tariff-exemption-request",
+      "target": "30_Entities/Tags/ข้อตกลงการค้าต่างตอบแทน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-us-tariff-exemption-request",
+      "target": "30_Entities/Tags/ศุภจี-สุธรรมพันธุ์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-us-tariff-exemption-request",
+      "target": "30_Entities/Sectors/การส่งออก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-us-tariff-exemption-request",
+      "target": "30_Entities/Sectors/เกษตรและอาหาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-us-tariff-exemption-request",
+      "target": "30_Entities/Sectors/อุตสาหกรรมการผลิต",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-us-tariff-exemption-request",
+      "target": "30_Entities/Sectors/ภาษีสหรัฐฯ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-us-tariff-exemption-request",
+      "target": "30_Entities/Sectors/สินค้าเกษตร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-23-high-tide-alert",
+      "target": "30_Entities/Units/กรม-ปภ.",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-23-high-tide-alert",
+      "target": "30_Entities/Topics/ภัยพิบัติและความปลอดภัยสาธารณะ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-23-high-tide-alert",
+      "target": "30_Entities/Tags/น้ำทะเลหนุน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-23-high-tide-alert",
+      "target": "30_Entities/Tags/กรม-ปภ.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-23-high-tide-alert",
+      "target": "30_Entities/Tags/แม่น้ำเจ้าพระยา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-23-high-tide-alert",
+      "target": "30_Entities/Tags/เตือนภัย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-23-high-tide-alert",
+      "target": "30_Entities/Tags/กรุงเทพมหานคร",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-23-bnpl-licence-28pct-cap",
+      "target": "30_Entities/Units/กระทรวงการคลัง",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-23-bnpl-licence-28pct-cap",
+      "target": "30_Entities/Topics/เศรษฐกิจและการเงิน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-23-bnpl-licence-28pct-cap",
+      "target": "30_Entities/Tags/bnpl",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-23-bnpl-licence-28pct-cap",
+      "target": "30_Entities/Tags/ซื้อก่อนจ่ายทีหลัง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-23-bnpl-licence-28pct-cap",
+      "target": "30_Entities/Tags/สินเชื่อส่วนบุคคลภายใต้การกำกับ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-23-bnpl-licence-28pct-cap",
+      "target": "30_Entities/Tags/ธปท.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-23-bnpl-licence-28pct-cap",
+      "target": "30_Entities/Tags/หนี้ครัวเรือน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-23-bnpl-licence-28pct-cap",
+      "target": "30_Entities/Tags/ราชกิจจานุเบกษา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-23-bnpl-licence-28pct-cap",
+      "target": "30_Entities/Sectors/การเงินและธนาคาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-23-bnpl-licence-28pct-cap",
+      "target": "30_Entities/Sectors/อีคอมเมิร์ซและค้าปลีก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-23-bnpl-licence-28pct-cap",
+      "target": "30_Entities/Sectors/ฟินเทค",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-23-thais-recruited-russia",
+      "target": "30_Entities/Units/กระทรวงการต่างประเทศ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-23-thais-recruited-russia",
+      "target": "30_Entities/Topics/ต่างประเทศและความมั่นคง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-23-thais-recruited-russia",
+      "target": "30_Entities/Tags/กระทรวงการต่างประเทศ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-23-thais-recruited-russia",
+      "target": "30_Entities/Tags/รัสเซีย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-23-thais-recruited-russia",
+      "target": "30_Entities/Tags/แรงงานไทยในต่างประเทศ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-23-thais-recruited-russia",
+      "target": "30_Entities/Tags/ค้ามนุษย์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-23-thais-recruited-russia",
+      "target": "30_Entities/Tags/สีหศักดิ์-พวงเกตุแก้ว",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-23-thais-recruited-russia",
+      "target": "30_Entities/Sectors/แรงงานไทยในต่างประเทศ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-23-new-year-2027-transport-measures",
+      "target": "30_Entities/Units/กระทรวงคมนาคม",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-23-new-year-2027-transport-measures",
+      "target": "30_Entities/Topics/คมนาคมและโครงสร้างพื้นฐาน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-23-new-year-2027-transport-measures",
+      "target": "30_Entities/Tags/ของขวัญปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-23-new-year-2027-transport-measures",
+      "target": "30_Entities/Tags/มอเตอร์เวย์-m7-m9-m81",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-23-new-year-2027-transport-measures",
+      "target": "30_Entities/Tags/ทางด่วนฟรี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-23-new-year-2027-transport-measures",
+      "target": "30_Entities/Tags/บขส.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-23-new-year-2027-transport-measures",
+      "target": "30_Entities/Tags/รถไฟฟ้า-17-45-บาท",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-23-new-year-2027-transport-measures",
+      "target": "30_Entities/Tags/พิพัฒน์-รัชกิจประการ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-23-new-year-2027-transport-measures",
+      "target": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-23-new-year-2027-transport-measures",
+      "target": "30_Entities/Sectors/การท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-23-new-year-2027-transport-measures",
+      "target": "30_Entities/Sectors/ก่อสร้างและโครงสร้างพื้นฐาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-23-citizen-solar-registrations",
+      "target": "30_Entities/Units/กระทรวงมหาดไทย",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-23-citizen-solar-registrations",
+      "target": "30_Entities/Topics/พลังงานและสิ่งแวดล้อม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-23-citizen-solar-registrations",
+      "target": "30_Entities/Tags/โซลาร์ภาคประชาชน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-23-citizen-solar-registrations",
+      "target": "30_Entities/Tags/โซลาร์รูฟท็อป",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-23-citizen-solar-registrations",
+      "target": "30_Entities/Tags/มหาดไทย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-23-citizen-solar-registrations",
+      "target": "30_Entities/Tags/สมอ.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-23-citizen-solar-registrations",
+      "target": "30_Entities/Tags/มาตรฐาน-iec",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-23-citizen-solar-registrations",
+      "target": "30_Entities/Tags/พลพีร์-สุวรรณฉวี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-23-citizen-solar-registrations",
+      "target": "30_Entities/Sectors/พลังงานหมุนเวียน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-23-citizen-solar-registrations",
+      "target": "30_Entities/Sectors/การเงินและธนาคาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-23-citizen-solar-registrations",
+      "target": "30_Entities/Sectors/อุตสาหกรรมการผลิต",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-ewaste-enforcement-mou",
+      "target": "30_Entities/Units/กรมการค้าต่างประเทศ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-ewaste-enforcement-mou",
+      "target": "30_Entities/Topics/การค้าระหว่างประเทศ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-ewaste-enforcement-mou",
+      "target": "30_Entities/Tags/ขยะอิเล็กทรอนิกส์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-ewaste-enforcement-mou",
+      "target": "30_Entities/Tags/กากอุตสาหกรรม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-ewaste-enforcement-mou",
+      "target": "30_Entities/Tags/mou",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-ewaste-enforcement-mou",
+      "target": "30_Entities/Tags/กรมการค้าต่างประเทศ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-ewaste-enforcement-mou",
+      "target": "30_Entities/Tags/กรมพัฒนาธุรกิจการค้า",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-ewaste-enforcement-mou",
+      "target": "30_Entities/Tags/ศุภจี-สุธรรมพันธุ์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-ewaste-enforcement-mou",
+      "target": "30_Entities/Sectors/สิ่งแวดล้อมและการจัดการของเสีย",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-ewaste-enforcement-mou",
+      "target": "30_Entities/Sectors/อุตสาหกรรมการผลิต",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-ewaste-enforcement-mou",
+      "target": "30_Entities/Sectors/โลจิสติกส์และศุลกากร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-23-ewaste-enforcement-mou",
+      "target": "30_Entities/Sectors/กากอุตสาหกรรม",
       "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
