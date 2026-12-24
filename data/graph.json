@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-23T13:00:07.392Z",
+  "generated_at": "2026-12-24T11:00:06.273Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 9098,
-    "edges": 15883,
+    "nodes": 9121,
+    "edges": 15949,
     "unresolved": 0,
     "by_kind": {
-      "case": 2064,
-      "entity": 7034
+      "case": 2069,
+      "entity": 7052
     },
     "by_entity_group": {
-      "ภาคส่วน": 641,
-      "แท็ก": 4529,
+      "ภาคส่วน": 645,
+      "แท็ก": 4543,
       "หมวด": 1208,
       "หน่วย": 656
     },
     "by_label": {
-      "เผยแพร่โดย": 2037,
-      "อยู่ในหมวด": 2051,
-      "แท็ก": 10008,
-      "เกี่ยวข้องกับภาคส่วน": 1787
+      "เผยแพร่โดย": 2042,
+      "อยู่ในหมวด": 2056,
+      "แท็ก": 10042,
+      "เกี่ยวข้องกับภาคส่วน": 1809
     }
   },
   "unresolved_samples": [],
@@ -5979,6 +5979,31 @@
       "excerpt": "คณะกรรมการนโยบายการเงิน (กนง.) ธนาคารแห่งประเทศไทย (ธปท.) มีมติเป็นเอกฉันท์เมื่อวันพุธที่ 23 ธันวาคม 2569 ให้คงอัตราดอกเบี้ยนโยบาย หรืออัตราดอกเบี้ยรับซื้อคืนพันธบัตรระยะ 1 วัน ไว้ที่ร้อยละ 1.00 ต่อปี เป็นการประชุมครั้งท",
       "path": "20_Posts/BOT-aggregator-2026-12-23-mpc-holds-1pct",
       "degree": 13
+    },
+    {
+      "id": "20_Posts/BOT-aggregator-2026-12-24-ai-cyber-circular",
+      "title": "ธปท. สั่งสถาบันการเงินและ SFIs เสริมความมั่นคงปลอดภัยไซเบอร์รับมือภัยคุกคามที่ใช้ AI เฝ้าระวังตลอด 24 ชั่วโมง",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-24",
+      "case_id": "BOT-aggregator-2026-12-24-ai-cyber-circular",
+      "crime_type": "เศรษฐกิจและการเงิน",
+      "bureau": "ธนาคารแห่งประเทศไทย",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ธปท.",
+        "ไซเบอร์",
+        "AI",
+        "สถาบันการเงิน",
+        "SFIs",
+        "ภัยคุกคามไซเบอร์",
+        "แก๊งมิจฉาชีพ"
+      ],
+      "excerpt": "ธนาคารแห่งประเทศไทย (ธปท.) ออกหนังสือเวียนเมื่อวันที่ 24 ธันวาคม 2569 สั่งให้สถาบันการเงินและสถาบันการเงินเฉพาะกิจ (SFIs) ยกระดับมาตรการรักษาความมั่นคงปลอดภัยไซเบอร์ เพื่อรับมือการใช้ปัญญาประดิษฐ์ (AI) ในการโจมตีทางไซเบอ",
+      "path": "20_Posts/BOT-aggregator-2026-12-24-ai-cyber-circular",
+      "degree": 14
     },
     {
       "id": "20_Posts/bot-baht-stability-2026-06-18-a1b2c3d4",
@@ -16954,6 +16979,30 @@
       "degree": 11
     },
     {
+      "id": "20_Posts/GSB-aggregator-2026-12-24-profit-forecast-20-8bn",
+      "title": "ออมสินคาดกำไรสุทธิปี 2569 ที่ 20,800 ล้านบาท สินเชื่อโต 10.3% ช่วยลูกหนี้กว่า 9 แสนบัญชี คาด NPL ราว 3.4%",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-24",
+      "case_id": "GSB-aggregator-2026-12-24-profit-forecast-20-8bn",
+      "crime_type": "เศรษฐกิจและการเงิน",
+      "bureau": "ธนาคารออมสิน",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ธนาคารออมสิน",
+        "กำไรสุทธิ",
+        "สินเชื่อ",
+        "แก้หนี้",
+        "NPL",
+        "SME"
+      ],
+      "excerpt": "ตามรายงานของ Thailand Business News ฉบับเช้าวันที่ 24 ธันวาคม 2569 ธนาคารออมสินคาดว่าจะมีกำไรสุทธิปี 2569 ที่ 20,800 ล้านบาท สูงกว่าเป้าหมายประมาณ 17,800 ล้านบาท โดยคาดว่าสินเชื่อรวมจะขยายตัวร้อยละ 10.3 ภาพรวมสะท้อนการเต",
+      "path": "20_Posts/GSB-aggregator-2026-12-24-profit-forecast-20-8bn",
+      "degree": 11
+    },
+    {
       "id": "20_Posts/h8i9j0k1-polchief-20260723",
       "title": "ก.ตร. เลือก พล.ต.อ.สำราญ นวลมา นั่ง ผบ.ตร. คนที่ 16",
       "kind": "case",
@@ -25074,6 +25123,31 @@
       "degree": 11
     },
     {
+      "id": "20_Posts/MOE-aggregator-2026-12-24-edupass-launch",
+      "title": "ศธ. เปิดตัว EduPass ซูเปอร์แอปการศึกษา เชื่อมข้อมูลผู้เรียนผ่าน Education ID/Learner ID ลดภาระครู ตามเด็กหลุดระบบ เตรียมใช้เอกสารไร้กระดาษ 1 ม.ค. 2570",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-24",
+      "case_id": "MOE-aggregator-2026-12-24-edupass-launch",
+      "crime_type": "การศึกษาและพัฒนาทุนมนุษย์",
+      "bureau": "กระทรวงศึกษาธิการ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "EduPass",
+        "ซูเปอร์แอป",
+        "Learner ID",
+        "Single Sign-on",
+        "ThaiD",
+        "เด็กหลุดระบบ",
+        "ดิจิทัล"
+      ],
+      "excerpt": "เมื่อวันที่ 23 ธันวาคม 2569 นายประเสริฐ จันทรรวงทอง รัฐมนตรีว่าการกระทรวงศึกษาธิการ (ศธ.) เป็นประธานเปิดงานประชุมเชิงปฏิบัติการขับเคลื่อนศูนย์รวมแอปพลิเคชันด้านการศึกษาของ ศธ. หรือ EduPass ที่โรงแรมมิราเคิล แกรนด์ คอนเวน",
+      "path": "20_Posts/MOE-aggregator-2026-12-24-edupass-launch",
+      "degree": 15
+    },
+    {
       "id": "20_Posts/MOE-moe.go.th-2026-08-18-school-safety-national-agenda-cabinet",
       "title": "ครม. ยกระดับ 'ความปลอดภัยในโรงเรียน' เป็นวาระแห่งชาติ หลังเหตุรุนแรงในสถานศึกษานนทบุรี",
       "kind": "case",
@@ -32525,6 +32599,32 @@
       "degree": 9
     },
     {
+      "id": "20_Posts/NEPC-aggregator-2026-12-24-nepc-solar-gas-ptt-4000m",
+      "title": "กพช. เห็นชอบรูปแบบขายไฟ Solar ภาคประชาชน รับซื้อ 2.20 บาท/หน่วย ไม่เกิน 700 หน่วย/เดือน รับทราบ ปตท. ช่วยลดราคาก๊าซ 4,000 ล้านบาท",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-24",
+      "case_id": "NEPC-aggregator-2026-12-24-nepc-solar-gas-ptt-4000m",
+      "crime_type": "พลังงานและสิ่งแวดล้อม",
+      "bureau": "กระทรวงพลังงาน",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กพช.",
+        "Solar ภาคประชาชน",
+        "Net Billing",
+        "ค่าไฟ",
+        "ก๊าซธรรมชาติ",
+        "ปตท.",
+        "กฟผ.",
+        "ค่า Ft"
+      ],
+      "excerpt": "เมื่อวันที่ 23 ธันวาคม 2569 นายเอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการคลัง เป็นประธานการประชุมคณะกรรมการนโยบายพลังงานแห่งชาติ (กพช.) ครั้งที่ 5/2569 (ครั้งที่ 179) ที่ประชุมเห็นชอบแนวทางบริหารจ",
+      "path": "20_Posts/NEPC-aggregator-2026-12-24-nepc-solar-gas-ptt-4000m",
+      "degree": 14
+    },
+    {
       "id": "20_Posts/nerc-20260625-data-center-electricity-license",
       "title": "กกพ. ขยับออกใบอนุญาตขายไฟ ดาต้าเซ็นเตอร์ คุมไม่ให้กระทบประชาชน",
       "kind": "case",
@@ -34876,6 +34976,30 @@
       "excerpt": "นายเอกภพ เพียรพิเศษ โฆษกประจำสำนักนายกรัฐมนตรี แถลงเมื่อวันที่ 22 ธันวาคม 2569 ว่านายอนุทิน ชาญวีรกูล นายกรัฐมนตรี มีข้อสั่งการในที่ประชุม ครม. 5 ประเด็น ประเด็นแรกคือให้ส่วนราชการเตรียมความพร้อมรับ พ.ร.บ.การอำนวยความสะด",
       "path": "20_Posts/PMO-aggregator-2026-12-22-pm-directives-facilitation-act-pollution",
       "degree": 11
+    },
+    {
+      "id": "20_Posts/PMO-aggregator-2026-12-24-anutin-border-not-reopening",
+      "title": "นายกฯ ย้ำยังไม่เปิดด่านไทย-กัมพูชา เป็นเรื่องพิจารณาสุดท้าย หลังลงพื้นที่ตราด ยืนยันเกาะกูดเป็นของไทย ใช้กลไก UNCLOS เจรจา",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-24",
+      "case_id": "PMO-aggregator-2026-12-24-anutin-border-not-reopening",
+      "crime_type": "ต่างประเทศและความมั่นคง",
+      "bureau": "นายกรัฐมนตรี",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ชายแดนไทย-กัมพูชา",
+        "เปิดด่าน",
+        "เกาะกูด",
+        "UNCLOS",
+        "อนุทิน",
+        "เยียวยาประชาชนชายแดน"
+      ],
+      "excerpt": "เมื่อเวลา 11.00 น. วันที่ 24 ธันวาคม 2569 ที่ทำเนียบรัฐบาล นายอนุทิน ชาญวีรกูล นายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงมหาดไทย ให้สัมภาษณ์ถึงความชัดเจนเรื่องการเปิดด่านไทย-กัมพูชา ภายหลังลงพื้นที่จังหวัดตราดและเกิดการวิพากษ์",
+      "path": "20_Posts/PMO-aggregator-2026-12-24-anutin-border-not-reopening",
+      "degree": 12
     },
     {
       "id": "20_Posts/PMO-bangkokbiznews-2026-09-22-cabinet-reshuffle-8-ministries",
@@ -48105,6 +48229,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Sectors/single-sign-on",
+      "title": "Single Sign-on",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/single-sign-on",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/single-social-registry",
       "title": "Single Social Registry",
       "kind": "entity",
@@ -48187,7 +48328,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/sme",
-      "degree": 36
+      "degree": 37
     },
     {
       "id": "30_Entities/Sectors/sme_support",
@@ -49496,7 +49637,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การค้าชายแดน",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Sectors/การค้าดิจิทัล",
@@ -49717,7 +49858,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การเงินและธนาคาร",
-      "degree": 5
+      "degree": 7
     },
     {
       "id": "30_Entities/Sectors/การเงินและสถาบันการเงิน",
@@ -49836,7 +49977,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การท่องเที่ยว",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Sectors/การท่องเที่ยวเชิงนิเวศ",
@@ -50159,7 +50300,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การศึกษา",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/การศึกษาและฝึกอบรม",
@@ -50516,7 +50657,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตรและอาหาร",
-      "degree": 17
+      "degree": 18
     },
     {
       "id": "30_Entities/Sectors/เกษตรและอาหารแปรรูป",
@@ -50927,6 +51068,23 @@
       "degree": 3
     },
     {
+      "id": "30_Entities/Sectors/ครัวเรือน",
+      "title": "ครัวเรือน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ครัวเรือน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/คลาวด์",
       "title": "คลาวด์",
       "kind": "entity",
@@ -51111,7 +51269,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ความมั่นคงปลอดภัยไซเบอร์",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/ความมั่นคงพลังงาน",
@@ -51743,6 +51901,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/ซอฟต์แวร์และไอที",
+      "title": "ซอฟต์แวร์และไอที",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ซอฟต์แวร์และไอที",
+      "degree": 2
+    },
+    {
       "id": "30_Entities/Sectors/ซีเมนต์และพลังงานทดแทน",
       "title": "ซีเมนต์และพลังงานทดแทน",
       "kind": "entity",
@@ -51893,7 +52068,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ดิจิทัล",
-      "degree": 38
+      "degree": 39
     },
     {
       "id": "30_Entities/Sectors/ดิจิทัลไทยแลนด์",
@@ -52777,7 +52952,24 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โทรคมนาคม",
-      "degree": 11
+      "degree": 12
+    },
+    {
+      "id": "30_Entities/Sectors/ธนาคาร",
+      "title": "ธนาคาร",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ธนาคาร",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/ธนาคารและการเงิน",
@@ -53865,7 +54057,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงาน",
-      "degree": 45
+      "degree": 46
     },
     {
       "id": "30_Entities/Sectors/พลังงานชีวภาพ",
@@ -54018,7 +54210,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงานหมุนเวียน",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Sectors/พัฒนาฝีมือแรงงาน",
@@ -54086,7 +54278,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ฟินเทค",
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "30_Entities/Sectors/ฟินเทคเพื่อสังคม",
@@ -55361,7 +55553,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/รัฐบาลดิจิทัล",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Sectors/รัฐมนตรีแรงงานอาเซียน",
@@ -55769,7 +55961,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โลจิสติกส์",
-      "degree": 28
+      "degree": 29
     },
     {
       "id": "30_Entities/Sectors/โลจิสติกส์ชายแดน",
@@ -56347,7 +56539,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สถาบันการเงิน",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/สถาบันการเงินเฉพาะกิจ",
@@ -57622,7 +57814,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อุตสาหกรรมการผลิต",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Sectors/อุตสาหกรรมกุ้ง",
@@ -59390,7 +59582,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ai",
-      "degree": 98
+      "degree": 99
     },
     {
       "id": "30_Entities/Tags/ai-2026",
@@ -66754,6 +66946,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/edupass",
+      "title": "EduPass",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/edupass",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/eec",
       "title": "EEC",
       "kind": "entity",
@@ -72789,6 +72998,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/learner-id",
+      "title": "Learner ID",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/learner-id",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/lemon-law",
       "title": "Lemon-Law",
       "kind": "entity",
@@ -75166,7 +75392,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/net-billing",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/net-zero",
@@ -75404,7 +75630,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/npl",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/nqf",
@@ -78977,6 +79203,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/sfis",
+      "title": "SFIs",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/sfis",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/sfis-share",
       "title": "SFIs Share",
       "kind": "entity",
@@ -79145,6 +79388,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/singapore",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/single-sign-on",
+      "title": "Single Sign-on",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/single-sign-on",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/single-social-registry",
@@ -79467,7 +79727,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/sme",
-      "degree": 33
+      "degree": 34
     },
     {
       "id": "30_Entities/Tags/sme_support",
@@ -79791,6 +80051,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/solar-rooftop",
       "degree": 4
+    },
+    {
+      "id": "30_Entities/Tags/solar-ภาคประชาชน",
+      "title": "Solar ภาคประชาชน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/solar-ภาคประชาชน",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/somhd",
@@ -81303,7 +81580,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/thaid",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/thaifex",
@@ -83003,7 +83280,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/unclos",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/unesco",
@@ -85162,7 +85439,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กพช.",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/กพท.",
@@ -85264,7 +85541,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กฟผ.",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/กฟภ",
@@ -88664,7 +88941,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ก๊าซธรรมชาติ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ก๊าซอ่าวไทย",
@@ -90452,6 +90729,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/กำไรสุทธิ",
+      "title": "กำไรสุทธิ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/กำไรสุทธิ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/กำลังการผลิตล้นเกิน",
       "title": "กำลังการผลิตล้นเกิน",
       "kind": "entity",
@@ -90979,6 +91273,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/เกาะกูด",
+      "title": "เกาะกูด",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เกาะกูด",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/เกาะเกิดศิลป์-แผ่นดินสยาม",
       "title": "เกาะเกิดศิลป์ แผ่นดินสยาม",
       "kind": "entity",
@@ -91045,6 +91356,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/แก๊งคอลเซ็นเตอร์",
       "degree": 4
+    },
+    {
+      "id": "30_Entities/Tags/แก๊งมิจฉาชีพ",
+      "title": "แก๊งมิจฉาชีพ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/แก๊งมิจฉาชีพ",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/แก๊งสแกมเมอร์",
@@ -91180,7 +91508,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แก้หนี้",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/โกง",
@@ -94974,6 +95302,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ค่า-ft",
+      "title": "ค่า Ft",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ค่า-ft",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ค่าครองชีพ",
       "title": "ค่าครองชีพ",
       "kind": "entity",
@@ -95447,7 +95792,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ค่าไฟ",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/ค่าไฟบ้าน",
@@ -98677,7 +99022,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ชายแดนไทย-กัมพูชา",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/ชายแดนไทย-เมียนมา",
@@ -99462,6 +99807,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ซูเปอร์แอป",
+      "title": "ซูเปอร์แอป",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ซูเปอร์แอป",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/เซมิคอนดักเตอร์",
       "title": "เซมิคอนดักเตอร์",
       "kind": "entity",
@@ -99646,7 +100008,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ไซเบอร์",
-      "degree": 17
+      "degree": 18
     },
     {
       "id": "30_Entities/Tags/ไซเบอร์ซีเคียวริตี้",
@@ -100224,7 +100586,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ดิจิทัล",
-      "degree": 33
+      "degree": 34
     },
     {
       "id": "30_Entities/Tags/ดิจิทัลไทยแลนด์",
@@ -100633,6 +100995,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/เด็กและเยาวชน",
       "degree": 3
+    },
+    {
+      "id": "30_Entities/Tags/เด็กหลุดระบบ",
+      "title": "เด็กหลุดระบบ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เด็กหลุดระบบ",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/เด่นชัย-เชียงของ",
@@ -104491,7 +104870,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ธนาคารออมสิน",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ธนารัตน์-กัววัฒนาพันธ์",
@@ -104542,7 +104921,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ธปท.",
-      "degree": 47
+      "degree": 48
     },
     {
       "id": "30_Entities/Tags/ธรรมศาสตร์",
@@ -108622,7 +109001,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ปตท.",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Tags/ปทุมธานี",
@@ -110527,6 +110906,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/เป๋าตัง",
       "degree": 6
+    },
+    {
+      "id": "30_Entities/Tags/เปิดด่าน",
+      "title": "เปิดด่าน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เปิดด่าน",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/เปิดตลาดสินค้าเกษตร",
@@ -114643,6 +115039,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ภัยคุกคามไซเบอร์",
+      "title": "ภัยคุกคามไซเบอร์",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ภัยคุกคามไซเบอร์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ภัยไซเบอร์",
       "title": "ภัยไซเบอร์",
       "kind": "entity",
@@ -118380,6 +118793,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เยียวยาน้ำท่วม",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/เยียวยาประชาชนชายแดน",
+      "title": "เยียวยาประชาชนชายแดน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เยียวยาประชาชนชายแดน",
       "degree": 1
     },
     {
@@ -125809,7 +126239,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สถาบันการเงิน",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/สถาบันการเงินเฉพาะกิจ",
@@ -129719,7 +130149,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สินเชื่อ",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/สินเชื่อ-sme",
@@ -131980,7 +132410,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อนุทิน",
-      "degree": 45
+      "degree": 46
     },
     {
       "id": "30_Entities/Tags/อนุทิน-ชาญวีรกูล",
@@ -140752,7 +141182,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การศึกษาและพัฒนาทุนมนุษย์",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Topics/การส่งเสริมการค้าระหว่างประเทศและความมั่นคงไซเบอร์ห่วงโซ่ความเย็น",
@@ -145512,7 +145942,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/ต่างประเทศและความมั่นคง",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Topics/ต่างประเทศและความร่วมมือระหว่างประเทศ",
@@ -149167,7 +149597,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/พลังงานและสิ่งแวดล้อม",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Topics/พลังงานและอุตสาหกรรม",
@@ -152958,7 +153388,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการเงิน",
-      "degree": 7
+      "degree": 9
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการเงิน-sme",
@@ -159605,7 +160035,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงพลังงาน",
-      "degree": 21
+      "degree": 22
     },
     {
       "id": "30_Entities/Units/กระทรวงพลังงาน-(moe)",
@@ -160098,7 +160528,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงศึกษาธิการ",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Units/กระทรวงศึกษาธิการ-ราชกิจจานุเบกษา",
@@ -162342,7 +162772,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/ธนาคารแห่งประเทศไทย",
-      "degree": 38
+      "degree": 39
     },
     {
       "id": "30_Entities/Units/ธนาคารแห่งประเทศไทย-(bot)-—-คณะกรรมการนโยบายการเงิน-(กนง.)",
@@ -162393,7 +162823,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/ธนาคารออมสิน",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Units/ธนาคารอาคารสงเคราะห์-(ธอส.)",
@@ -162478,7 +162908,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/นายกรัฐมนตรี",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Units/นายกรัฐมนตรี-(reinvent-thailand)",
@@ -246026,6 +246456,336 @@
     {
       "source": "20_Posts/MOC-aggregator-2026-12-23-ewaste-enforcement-mou",
       "target": "30_Entities/Sectors/กากอุตสาหกรรม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/GSB-aggregator-2026-12-24-profit-forecast-20-8bn",
+      "target": "30_Entities/Units/ธนาคารออมสิน",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/GSB-aggregator-2026-12-24-profit-forecast-20-8bn",
+      "target": "30_Entities/Topics/เศรษฐกิจและการเงิน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/GSB-aggregator-2026-12-24-profit-forecast-20-8bn",
+      "target": "30_Entities/Tags/ธนาคารออมสิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/GSB-aggregator-2026-12-24-profit-forecast-20-8bn",
+      "target": "30_Entities/Tags/กำไรสุทธิ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/GSB-aggregator-2026-12-24-profit-forecast-20-8bn",
+      "target": "30_Entities/Tags/สินเชื่อ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/GSB-aggregator-2026-12-24-profit-forecast-20-8bn",
+      "target": "30_Entities/Tags/แก้หนี้",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/GSB-aggregator-2026-12-24-profit-forecast-20-8bn",
+      "target": "30_Entities/Tags/npl",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/GSB-aggregator-2026-12-24-profit-forecast-20-8bn",
+      "target": "30_Entities/Tags/sme",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/GSB-aggregator-2026-12-24-profit-forecast-20-8bn",
+      "target": "30_Entities/Sectors/การเงินและธนาคาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/GSB-aggregator-2026-12-24-profit-forecast-20-8bn",
+      "target": "30_Entities/Sectors/sme",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/GSB-aggregator-2026-12-24-profit-forecast-20-8bn",
+      "target": "30_Entities/Sectors/ครัวเรือน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NEPC-aggregator-2026-12-24-nepc-solar-gas-ptt-4000m",
+      "target": "30_Entities/Units/กระทรวงพลังงาน",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/NEPC-aggregator-2026-12-24-nepc-solar-gas-ptt-4000m",
+      "target": "30_Entities/Topics/พลังงานและสิ่งแวดล้อม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/NEPC-aggregator-2026-12-24-nepc-solar-gas-ptt-4000m",
+      "target": "30_Entities/Tags/กพช.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NEPC-aggregator-2026-12-24-nepc-solar-gas-ptt-4000m",
+      "target": "30_Entities/Tags/solar-ภาคประชาชน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NEPC-aggregator-2026-12-24-nepc-solar-gas-ptt-4000m",
+      "target": "30_Entities/Tags/net-billing",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NEPC-aggregator-2026-12-24-nepc-solar-gas-ptt-4000m",
+      "target": "30_Entities/Tags/ค่าไฟ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NEPC-aggregator-2026-12-24-nepc-solar-gas-ptt-4000m",
+      "target": "30_Entities/Tags/ก๊าซธรรมชาติ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NEPC-aggregator-2026-12-24-nepc-solar-gas-ptt-4000m",
+      "target": "30_Entities/Tags/ปตท.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NEPC-aggregator-2026-12-24-nepc-solar-gas-ptt-4000m",
+      "target": "30_Entities/Tags/กฟผ.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NEPC-aggregator-2026-12-24-nepc-solar-gas-ptt-4000m",
+      "target": "30_Entities/Tags/ค่า-ft",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NEPC-aggregator-2026-12-24-nepc-solar-gas-ptt-4000m",
+      "target": "30_Entities/Sectors/พลังงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NEPC-aggregator-2026-12-24-nepc-solar-gas-ptt-4000m",
+      "target": "30_Entities/Sectors/อุตสาหกรรมการผลิต",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NEPC-aggregator-2026-12-24-nepc-solar-gas-ptt-4000m",
+      "target": "30_Entities/Sectors/พลังงานหมุนเวียน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NEPC-aggregator-2026-12-24-nepc-solar-gas-ptt-4000m",
+      "target": "30_Entities/Sectors/ธนาคาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOE-aggregator-2026-12-24-edupass-launch",
+      "target": "30_Entities/Units/กระทรวงศึกษาธิการ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOE-aggregator-2026-12-24-edupass-launch",
+      "target": "30_Entities/Topics/การศึกษาและพัฒนาทุนมนุษย์",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOE-aggregator-2026-12-24-edupass-launch",
+      "target": "30_Entities/Tags/edupass",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOE-aggregator-2026-12-24-edupass-launch",
+      "target": "30_Entities/Tags/ซูเปอร์แอป",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOE-aggregator-2026-12-24-edupass-launch",
+      "target": "30_Entities/Tags/learner-id",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOE-aggregator-2026-12-24-edupass-launch",
+      "target": "30_Entities/Tags/single-sign-on",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOE-aggregator-2026-12-24-edupass-launch",
+      "target": "30_Entities/Tags/thaid",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOE-aggregator-2026-12-24-edupass-launch",
+      "target": "30_Entities/Tags/เด็กหลุดระบบ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOE-aggregator-2026-12-24-edupass-launch",
+      "target": "30_Entities/Tags/ดิจิทัล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOE-aggregator-2026-12-24-edupass-launch",
+      "target": "30_Entities/Sectors/การศึกษา",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOE-aggregator-2026-12-24-edupass-launch",
+      "target": "30_Entities/Sectors/ซอฟต์แวร์และไอที",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOE-aggregator-2026-12-24-edupass-launch",
+      "target": "30_Entities/Sectors/โทรคมนาคม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOE-aggregator-2026-12-24-edupass-launch",
+      "target": "30_Entities/Sectors/รัฐบาลดิจิทัล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOE-aggregator-2026-12-24-edupass-launch",
+      "target": "30_Entities/Sectors/single-sign-on",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOE-aggregator-2026-12-24-edupass-launch",
+      "target": "30_Entities/Sectors/ดิจิทัล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-24-ai-cyber-circular",
+      "target": "30_Entities/Units/ธนาคารแห่งประเทศไทย",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-24-ai-cyber-circular",
+      "target": "30_Entities/Topics/เศรษฐกิจและการเงิน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-24-ai-cyber-circular",
+      "target": "30_Entities/Tags/ธปท.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-24-ai-cyber-circular",
+      "target": "30_Entities/Tags/ไซเบอร์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-24-ai-cyber-circular",
+      "target": "30_Entities/Tags/ai",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-24-ai-cyber-circular",
+      "target": "30_Entities/Tags/สถาบันการเงิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-24-ai-cyber-circular",
+      "target": "30_Entities/Tags/sfis",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-24-ai-cyber-circular",
+      "target": "30_Entities/Tags/ภัยคุกคามไซเบอร์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-24-ai-cyber-circular",
+      "target": "30_Entities/Tags/แก๊งมิจฉาชีพ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-24-ai-cyber-circular",
+      "target": "30_Entities/Sectors/การเงินและธนาคาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-24-ai-cyber-circular",
+      "target": "30_Entities/Sectors/ความมั่นคงปลอดภัยไซเบอร์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-24-ai-cyber-circular",
+      "target": "30_Entities/Sectors/ซอฟต์แวร์และไอที",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-24-ai-cyber-circular",
+      "target": "30_Entities/Sectors/ฟินเทค",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-24-ai-cyber-circular",
+      "target": "30_Entities/Sectors/สถาบันการเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-24-anutin-border-not-reopening",
+      "target": "30_Entities/Units/นายกรัฐมนตรี",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-24-anutin-border-not-reopening",
+      "target": "30_Entities/Topics/ต่างประเทศและความมั่นคง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-24-anutin-border-not-reopening",
+      "target": "30_Entities/Tags/ชายแดนไทย-กัมพูชา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-24-anutin-border-not-reopening",
+      "target": "30_Entities/Tags/เปิดด่าน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-24-anutin-border-not-reopening",
+      "target": "30_Entities/Tags/เกาะกูด",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-24-anutin-border-not-reopening",
+      "target": "30_Entities/Tags/unclos",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-24-anutin-border-not-reopening",
+      "target": "30_Entities/Tags/อนุทิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-24-anutin-border-not-reopening",
+      "target": "30_Entities/Tags/เยียวยาประชาชนชายแดน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-24-anutin-border-not-reopening",
+      "target": "30_Entities/Sectors/การค้าชายแดน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-24-anutin-border-not-reopening",
+      "target": "30_Entities/Sectors/การท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-24-anutin-border-not-reopening",
+      "target": "30_Entities/Sectors/เกษตรและอาหาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-24-anutin-border-not-reopening",
+      "target": "30_Entities/Sectors/โลจิสติกส์",
       "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
