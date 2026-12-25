@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-24T13:00:07.943Z",
+  "generated_at": "2026-12-25T11:00:08.739Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 9121,
-    "edges": 15949,
+    "nodes": 9135,
+    "edges": 16002,
     "unresolved": 0,
     "by_kind": {
-      "case": 2069,
-      "entity": 7052
+      "case": 2073,
+      "entity": 7062
     },
     "by_entity_group": {
-      "ภาคส่วน": 645,
-      "แท็ก": 4543,
+      "ภาคส่วน": 647,
+      "แท็ก": 4550,
       "หมวด": 1208,
-      "หน่วย": 656
+      "หน่วย": 657
     },
     "by_label": {
-      "เผยแพร่โดย": 2042,
-      "อยู่ในหมวด": 2056,
-      "แท็ก": 10042,
-      "เกี่ยวข้องกับภาคส่วน": 1809
+      "เผยแพร่โดย": 2046,
+      "อยู่ในหมวด": 2060,
+      "แท็ก": 10070,
+      "เกี่ยวข้องกับภาคส่วน": 1826
     }
   },
   "unresolved_samples": [],
@@ -25245,6 +25245,32 @@
       "degree": 3
     },
     {
+      "id": "20_Posts/MOEN-aggregator-2026-12-25-fuel-1baht-e20-b20",
+      "title": "กระทรวงพลังงานเตรียมลดราคาน้ำมันลิตรละ 1 บาทช่วงปีใหม่ พร้อมอุดหนุนดัดแปลงรถใช้ E20/B20",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-25",
+      "case_id": "MOEN-aggregator-2026-12-25-fuel-1baht-e20-b20",
+      "crime_type": "พลังงานและสิ่งแวดล้อม",
+      "bureau": "กระทรวงพลังงาน",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กระทรวงพลังงาน",
+        "ราคาน้ำมัน",
+        "E20",
+        "B20",
+        "ไบโอดีเซล",
+        "ปตท.",
+        "ค่าไฟ",
+        "ปีใหม่ 2570"
+      ],
+      "excerpt": "กระทรวงพลังงานเตรียมมาตรการบรรเทาค่าครองชีพด้านเชื้อเพลิงสำหรับช่วงเทศกาลปีใหม่ 2570 เป็นแพ็กเกจสองส่วน ได้แก่ ส่วนลดราคาขายปลีกชั่วคราวและเงินอุดหนุนสำหรับรถที่ดัดแปลงให้ใช้เชื้อเพลิงผสมชีวภาพ E20 หรือ B20 ตามรายงานของ ",
+      "path": "20_Posts/MOEN-aggregator-2026-12-25-fuel-1baht-e20-b20",
+      "degree": 15
+    },
+    {
       "id": "20_Posts/MOF-aggregator-2026-11-05-sp-affirms-thailand-bbb-plus-stable-nov5",
       "title": "S&P คงอันดับเครดิตไทย BBB+ มุมมองมีเสถียรภาพ คาด GDP ปี 2569 โต 2.3% คลังย้ำเดินหน้าวินัยการคลัง",
       "kind": "case",
@@ -28886,6 +28912,30 @@
       "excerpt": "นายพิพัฒน์ รัชกิจประการ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงคมนาคม เปิดเผยหลังการประชุมคณะรัฐมนตรีเมื่อวันที่ 22 ธันวาคม 2569 ว่า ที่ประชุมพิจารณาโครงการของขวัญปีใหม่ พ.ศ. 2570 สำหรับประชาชนของกระทรวงคมนาคม ภายใต้แนวค",
       "path": "20_Posts/MOT-aggregator-2026-12-23-new-year-2027-transport-measures",
       "degree": 11
+    },
+    {
+      "id": "20_Posts/MOT-aggregator-2026-12-25-suvarnabhumi-newyear-2-3m",
+      "title": "สุวรรณภูมิคาดผู้โดยสารเกิน 2.3 ล้านคนช่วงคริสต์มาส–ปีใหม่ ทอท. เตรียมจอดรถฟรีและเสริมรถรับส่ง",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-25",
+      "case_id": "MOT-aggregator-2026-12-25-suvarnabhumi-newyear-2-3m",
+      "crime_type": "คมนาคมและโครงสร้างพื้นฐาน",
+      "bureau": "ท่าอากาศยานไทย (ทอท.)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ทอท.",
+        "สุวรรณภูมิ",
+        "ผู้โดยสาร",
+        "ปีใหม่ 2570",
+        "ท่องเที่ยว",
+        "ขนส่งทางอากาศ"
+      ],
+      "excerpt": "ท่าอากาศยานสุวรรณภูมิ ซึ่งบริหารโดยบริษัท ท่าอากาศยานไทย จำกัด (มหาชน) หรือ ทอท. ภายใต้กระทรวงคมนาคม คาดว่าจะรองรับผู้โดยสารมากกว่า 2.3 ล้านคนในช่วง 11 วัน ตั้งแต่วันที่ 25 ธันวาคม 2569 ถึง 4 มกราคม 2570 เฉลี่ยวันละ 215,",
+      "path": "20_Posts/MOT-aggregator-2026-12-25-suvarnabhumi-newyear-2-3m",
+      "degree": 12
     },
     {
       "id": "20_Posts/MOT-dlt.go.th-2026-08-18-dlt-traffic-ticket-tax-renewal-policy-august-2026",
@@ -35002,6 +35052,31 @@
       "degree": 12
     },
     {
+      "id": "20_Posts/PMO-aggregator-2026-12-25-anutin-cambodia-border",
+      "title": "อนุทินยันยังไม่เปิดด่านชายแดนไทย–กัมพูชาเร็ว ๆ นี้ ปฏิเสธฟื้นความสัมพันธ์ทางการทูต",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-25",
+      "case_id": "PMO-aggregator-2026-12-25-anutin-cambodia-border",
+      "crime_type": "การเมืองและความมั่นคง",
+      "bureau": "นายกรัฐมนตรี",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ชายแดนไทย-กัมพูชา",
+        "ด่านชายแดน",
+        "อนุทิน ชาญวีรกูล",
+        "ปักปันเขตแดน",
+        "MoU 2543",
+        "UNCLOS",
+        "ตราด"
+      ],
+      "excerpt": "นายอนุทิน ชาญวีรกูล นายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงมหาดไทย ปฏิเสธว่ารัฐบาลกำลังเตรียมฟื้นความสัมพันธ์ทางการทูตกับกัมพูชา และย้ำว่าการเปิดด่านชายแดนจะเป็น \"เรื่องสุดท้าย\" ที่รัฐบาลพิจารณา ตามรายงานของเดอะเนชั่นเมื่อว",
+      "path": "20_Posts/PMO-aggregator-2026-12-25-anutin-cambodia-border",
+      "degree": 13
+    },
+    {
       "id": "20_Posts/PMO-bangkokbiznews-2026-09-22-cabinet-reshuffle-8-ministries",
       "title": "มติ ครม. วันนี้ (22 ก.ย. 69) แต่งตั้ง-โยกย้ายข้าราชการ 8 กระทรวงรวด",
       "kind": "case",
@@ -41086,6 +41161,31 @@
       "excerpt": "The Board of Investment (BOI) announced on June 22, 2026, an expanded incentive framework for renewable energy and sustainable technology projects. The new scheme offers extended corporate tax exemptions (up to 13 years ",
       "path": "20_Posts/tsr-20260622-001",
       "degree": 6
+    },
+    {
+      "id": "20_Posts/UTCC-aggregator-2026-12-25-newyear-spending-117bn",
+      "title": "ม.หอการค้าไทยคาดใช้จ่ายปีใหม่ 2570 เกิน 1.177 แสนล้านบาท โต 5.4% สูงสุดในรอบ 7 ปี จับตามาตรการ Shop ดี มีคืน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-25",
+      "case_id": "UTCC-aggregator-2026-12-25-newyear-spending-117bn",
+      "crime_type": "เศรษฐกิจและการคลัง",
+      "bureau": "The Nation",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ม.หอการค้าไทย",
+        "ใช้จ่ายปีใหม่",
+        "Shop ดี มีคืน",
+        "GDP",
+        "ค่าครองชีพ",
+        "K-shaped",
+        "กระทรวงการคลัง"
+      ],
+      "excerpt": "มหาวิทยาลัยหอการค้าไทยคาดว่าการใช้จ่ายช่วงเทศกาลปีใหม่ 2570 จะสูงกว่า 1.177 แสนล้านบาท เพิ่มขึ้นร้อยละ 5.4 จากปีก่อน ซึ่งเป็นยอดสูงสุดในรอบ 7 ปี ตามที่ ดร.ธนวรรธน์ พลวิชัย อธิการบดี ระบุ และรายงานโดยเดอะเนชั่นเมื่อวันที่",
+      "path": "20_Posts/UTCC-aggregator-2026-12-25-newyear-spending-117bn",
+      "degree": 13
     },
     {
       "id": "20_Posts/visa-revision-2026-06-18-d1e2f3g4",
@@ -49246,7 +49346,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/กระทรวงพลังงาน",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Sectors/กระทรวงแรงงาน",
@@ -49637,7 +49737,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การค้าชายแดน",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Sectors/การค้าดิจิทัล",
@@ -49807,6 +49907,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การเงินดิจิทัล",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/การเงินผู้บริโภค",
+      "title": "การเงินผู้บริโภค",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/การเงินผู้บริโภค",
       "degree": 1
     },
     {
@@ -50079,7 +50196,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การบิน",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Sectors/การบินและโลจิสติกส์",
@@ -50657,7 +50774,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตรและอาหาร",
-      "degree": 18
+      "degree": 19
     },
     {
       "id": "30_Entities/Sectors/เกษตรและอาหารแปรรูป",
@@ -50742,6 +50859,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ขนส่งทางทะเล",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ขนส่งภาคพื้นดิน",
+      "title": "ขนส่งภาคพื้นดิน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ขนส่งภาคพื้นดิน",
       "degree": 1
     },
     {
@@ -51201,7 +51335,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ความมั่นคง",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Sectors/ความมั่นคงชายแดน",
@@ -51354,7 +51488,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ค้าปลีก",
-      "degree": 12
+      "degree": 15
     },
     {
       "id": "30_Entities/Sectors/ค้าปลีกบริการ",
@@ -52459,7 +52593,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ท่องเที่ยว",
-      "degree": 26
+      "degree": 29
     },
     {
       "id": "30_Entities/Sectors/ท่องเที่ยวชุมชน",
@@ -52969,7 +53103,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ธนาคาร",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/ธนาคารและการเงิน",
@@ -54057,7 +54191,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงาน",
-      "degree": 46
+      "degree": 47
     },
     {
       "id": "30_Entities/Sectors/พลังงานชีวภาพ",
@@ -55162,7 +55296,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ยานยนต์",
-      "degree": 17
+      "degree": 18
     },
     {
       "id": "30_Entities/Sectors/ยานยนต์ไฟฟ้า",
@@ -55961,7 +56095,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โลจิสติกส์",
-      "degree": 29
+      "degree": 30
     },
     {
       "id": "30_Entities/Sectors/โลจิสติกส์ชายแดน",
@@ -61452,7 +61586,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/b20",
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "30_Entities/Tags/back-to-school",
@@ -66671,7 +66805,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/e20",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/eaeu",
@@ -69340,7 +69474,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/gdp",
-      "degree": 14
+      "degree": 15
     },
     {
       "id": "30_Entities/Tags/gdp-2570",
@@ -72454,6 +72588,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/k-shaped",
+      "title": "K-shaped",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/k-shaped",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/k-shaped-economy",
       "title": "K-shaped economy",
       "kind": "entity",
@@ -74713,6 +74864,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/mou",
       "degree": 19
+    },
+    {
+      "id": "30_Entities/Tags/mou-2543",
+      "title": "MoU 2543",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/mou-2543",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/mou-2544",
@@ -79288,6 +79456,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/shop-ดี-มีคืน",
+      "title": "Shop ดี มีคืน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/shop-ดี-มีคืน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/shopee",
       "title": "Shopee",
       "kind": "entity",
@@ -83280,7 +83465,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/unclos",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Tags/unesco",
@@ -87309,7 +87494,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงการคลัง",
-      "degree": 47
+      "degree": 48
     },
     {
       "id": "30_Entities/Tags/กระทรวงการคลัง-(สำนักงานเศรษฐกิจการคลัง)",
@@ -87615,7 +87800,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงพลังงาน",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Tags/กระทรวงพาณิชย์",
@@ -91664,6 +91849,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ขนส่งทางอากาศ",
+      "title": "ขนส่งทางอากาศ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ขนส่งทางอากาศ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ขบวนการเสรีไทย",
       "title": "ขบวนการเสรีไทย",
       "kind": "entity",
@@ -95333,7 +95535,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ค่าครองชีพ",
-      "degree": 15
+      "degree": 16
     },
     {
       "id": "30_Entities/Tags/ค่าคอมมิชชัน",
@@ -95792,7 +95994,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ค่าไฟ",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/ค่าไฟบ้าน",
@@ -99022,7 +99224,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ชายแดนไทย-กัมพูชา",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/ชายแดนไทย-เมียนมา",
@@ -99515,6 +99717,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เชื่อมข้อมูล",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ใช้จ่ายปีใหม่",
+      "title": "ใช้จ่ายปีใหม่",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ใช้จ่ายปีใหม่",
       "degree": 1
     },
     {
@@ -100487,6 +100706,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ด่านชายแดน",
+      "title": "ด่านชายแดน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ด่านชายแดน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ด่านชุมชน",
       "title": "ด่านชุมชน",
       "kind": "entity",
@@ -101368,7 +101604,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ตราด",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ตรึงราคา",
@@ -102677,7 +102913,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ท่องเที่ยว",
-      "degree": 39
+      "degree": 40
     },
     {
       "id": "30_Entities/Tags/ท่องเที่ยวชุมชน",
@@ -102830,7 +103066,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ทอท.",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ทะเบียนรถ",
@@ -108678,7 +108914,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ไบโอดีเซล",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ป.ป.ช",
@@ -109001,7 +109237,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ปตท.",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Tags/ปทุมธานี",
@@ -110378,7 +110614,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ปักปันเขตแดน",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ปัณณ์-อนันอภิบุตร",
@@ -110769,7 +111005,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ปีใหม่-2570",
-      "degree": 4
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/ปุ๋ย",
@@ -111296,7 +111532,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ผู้โดยสาร",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/ผู้ตรวจการแผ่นดิน",
@@ -116042,6 +116278,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ม.หอการค้าไทย",
+      "title": "ม.หอการค้าไทย",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ม.หอการค้าไทย",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/มกอช.",
       "title": "มกอช.",
       "kind": "entity",
@@ -120425,7 +120678,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ราคาน้ำมัน",
-      "degree": 22
+      "degree": 23
     },
     {
       "id": "30_Entities/Tags/ราคาน้ำมันอากาศยาน",
@@ -130948,7 +131201,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สุวรรณภูมิ",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/สูตร-care",
@@ -132427,7 +132680,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อนุทิน-ชาญวีรกูล",
-      "degree": 22
+      "degree": 23
     },
     {
       "id": "30_Entities/Tags/อนุภูมิภาคแม่โขง",
@@ -140434,7 +140687,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การเมืองและความมั่นคง",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Topics/การเมืองและธรรมาภิบาล",
@@ -142797,7 +143050,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/คมนาคมและโครงสร้างพื้นฐาน",
-      "degree": 26
+      "degree": 27
     },
     {
       "id": "30_Entities/Topics/คมนาคมและท่าอากาศยาน",
@@ -149597,7 +149850,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/พลังงานและสิ่งแวดล้อม",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Topics/พลังงานและอุตสาหกรรม",
@@ -153320,7 +153573,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการคลัง",
-      "degree": 21
+      "degree": 22
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการค้า",
@@ -157162,7 +157415,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/the-nation",
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "30_Entities/Units/the-nation-(nation-thailand)",
@@ -160035,7 +160288,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงพลังงาน",
-      "degree": 22
+      "degree": 23
     },
     {
       "id": "30_Entities/Units/กระทรวงพลังงาน-(moe)",
@@ -162588,6 +162841,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Units/ท่าอากาศยานไทย-(ทอท.)",
+      "title": "ท่าอากาศยานไทย (ทอท.)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/ท่าอากาศยานไทย-(ทอท.)",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Units/ทำเนียบรัฐบาล-(govchannel)",
       "title": "ทำเนียบรัฐบาล (GovChannel)",
       "kind": "entity",
@@ -162908,7 +163178,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/นายกรัฐมนตรี",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Units/นายกรัฐมนตรี-(reinvent-thailand)",
@@ -246786,6 +247056,271 @@
     {
       "source": "20_Posts/PMO-aggregator-2026-12-24-anutin-border-not-reopening",
       "target": "30_Entities/Sectors/โลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOEN-aggregator-2026-12-25-fuel-1baht-e20-b20",
+      "target": "30_Entities/Units/กระทรวงพลังงาน",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOEN-aggregator-2026-12-25-fuel-1baht-e20-b20",
+      "target": "30_Entities/Topics/พลังงานและสิ่งแวดล้อม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOEN-aggregator-2026-12-25-fuel-1baht-e20-b20",
+      "target": "30_Entities/Tags/กระทรวงพลังงาน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOEN-aggregator-2026-12-25-fuel-1baht-e20-b20",
+      "target": "30_Entities/Tags/ราคาน้ำมัน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOEN-aggregator-2026-12-25-fuel-1baht-e20-b20",
+      "target": "30_Entities/Tags/e20",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOEN-aggregator-2026-12-25-fuel-1baht-e20-b20",
+      "target": "30_Entities/Tags/b20",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOEN-aggregator-2026-12-25-fuel-1baht-e20-b20",
+      "target": "30_Entities/Tags/ไบโอดีเซล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOEN-aggregator-2026-12-25-fuel-1baht-e20-b20",
+      "target": "30_Entities/Tags/ปตท.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOEN-aggregator-2026-12-25-fuel-1baht-e20-b20",
+      "target": "30_Entities/Tags/ค่าไฟ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOEN-aggregator-2026-12-25-fuel-1baht-e20-b20",
+      "target": "30_Entities/Tags/ปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOEN-aggregator-2026-12-25-fuel-1baht-e20-b20",
+      "target": "30_Entities/Sectors/พลังงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOEN-aggregator-2026-12-25-fuel-1baht-e20-b20",
+      "target": "30_Entities/Sectors/ยานยนต์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOEN-aggregator-2026-12-25-fuel-1baht-e20-b20",
+      "target": "30_Entities/Sectors/เกษตรและอาหาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOEN-aggregator-2026-12-25-fuel-1baht-e20-b20",
+      "target": "30_Entities/Sectors/ค้าปลีก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOEN-aggregator-2026-12-25-fuel-1baht-e20-b20",
+      "target": "30_Entities/Sectors/กระทรวงพลังงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-25-anutin-cambodia-border",
+      "target": "30_Entities/Units/นายกรัฐมนตรี",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-25-anutin-cambodia-border",
+      "target": "30_Entities/Topics/การเมืองและความมั่นคง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-25-anutin-cambodia-border",
+      "target": "30_Entities/Tags/ชายแดนไทย-กัมพูชา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-25-anutin-cambodia-border",
+      "target": "30_Entities/Tags/ด่านชายแดน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-25-anutin-cambodia-border",
+      "target": "30_Entities/Tags/อนุทิน-ชาญวีรกูล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-25-anutin-cambodia-border",
+      "target": "30_Entities/Tags/ปักปันเขตแดน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-25-anutin-cambodia-border",
+      "target": "30_Entities/Tags/mou-2543",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-25-anutin-cambodia-border",
+      "target": "30_Entities/Tags/unclos",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-25-anutin-cambodia-border",
+      "target": "30_Entities/Tags/ตราด",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-25-anutin-cambodia-border",
+      "target": "30_Entities/Sectors/การค้าชายแดน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-25-anutin-cambodia-border",
+      "target": "30_Entities/Sectors/ท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-25-anutin-cambodia-border",
+      "target": "30_Entities/Sectors/โลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-25-anutin-cambodia-border",
+      "target": "30_Entities/Sectors/ความมั่นคง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-25-suvarnabhumi-newyear-2-3m",
+      "target": "30_Entities/Units/ท่าอากาศยานไทย-(ทอท.)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-25-suvarnabhumi-newyear-2-3m",
+      "target": "30_Entities/Topics/คมนาคมและโครงสร้างพื้นฐาน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-25-suvarnabhumi-newyear-2-3m",
+      "target": "30_Entities/Tags/ทอท.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-25-suvarnabhumi-newyear-2-3m",
+      "target": "30_Entities/Tags/สุวรรณภูมิ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-25-suvarnabhumi-newyear-2-3m",
+      "target": "30_Entities/Tags/ผู้โดยสาร",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-25-suvarnabhumi-newyear-2-3m",
+      "target": "30_Entities/Tags/ปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-25-suvarnabhumi-newyear-2-3m",
+      "target": "30_Entities/Tags/ท่องเที่ยว",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-25-suvarnabhumi-newyear-2-3m",
+      "target": "30_Entities/Tags/ขนส่งทางอากาศ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-25-suvarnabhumi-newyear-2-3m",
+      "target": "30_Entities/Sectors/การบิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-25-suvarnabhumi-newyear-2-3m",
+      "target": "30_Entities/Sectors/ท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-25-suvarnabhumi-newyear-2-3m",
+      "target": "30_Entities/Sectors/ขนส่งภาคพื้นดิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-25-suvarnabhumi-newyear-2-3m",
+      "target": "30_Entities/Sectors/ค้าปลีก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/UTCC-aggregator-2026-12-25-newyear-spending-117bn",
+      "target": "30_Entities/Units/the-nation",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/UTCC-aggregator-2026-12-25-newyear-spending-117bn",
+      "target": "30_Entities/Topics/เศรษฐกิจและการคลัง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/UTCC-aggregator-2026-12-25-newyear-spending-117bn",
+      "target": "30_Entities/Tags/ม.หอการค้าไทย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/UTCC-aggregator-2026-12-25-newyear-spending-117bn",
+      "target": "30_Entities/Tags/ใช้จ่ายปีใหม่",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/UTCC-aggregator-2026-12-25-newyear-spending-117bn",
+      "target": "30_Entities/Tags/shop-ดี-มีคืน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/UTCC-aggregator-2026-12-25-newyear-spending-117bn",
+      "target": "30_Entities/Tags/gdp",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/UTCC-aggregator-2026-12-25-newyear-spending-117bn",
+      "target": "30_Entities/Tags/ค่าครองชีพ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/UTCC-aggregator-2026-12-25-newyear-spending-117bn",
+      "target": "30_Entities/Tags/k-shaped",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/UTCC-aggregator-2026-12-25-newyear-spending-117bn",
+      "target": "30_Entities/Tags/กระทรวงการคลัง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/UTCC-aggregator-2026-12-25-newyear-spending-117bn",
+      "target": "30_Entities/Sectors/ค้าปลีก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/UTCC-aggregator-2026-12-25-newyear-spending-117bn",
+      "target": "30_Entities/Sectors/ท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/UTCC-aggregator-2026-12-25-newyear-spending-117bn",
+      "target": "30_Entities/Sectors/ธนาคาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/UTCC-aggregator-2026-12-25-newyear-spending-117bn",
+      "target": "30_Entities/Sectors/การเงินผู้บริโภค",
       "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
