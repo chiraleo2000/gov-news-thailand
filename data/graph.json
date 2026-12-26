@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-25T13:00:07.795Z",
+  "generated_at": "2026-12-26T11:00:07.429Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 9135,
-    "edges": 16002,
+    "nodes": 9143,
+    "edges": 16042,
     "unresolved": 0,
     "by_kind": {
-      "case": 2073,
-      "entity": 7062
+      "case": 2076,
+      "entity": 7067
     },
     "by_entity_group": {
-      "ภาคส่วน": 647,
-      "แท็ก": 4550,
+      "ภาคส่วน": 648,
+      "แท็ก": 4553,
       "หมวด": 1208,
-      "หน่วย": 657
+      "หน่วย": 658
     },
     "by_label": {
-      "เผยแพร่โดย": 2046,
-      "อยู่ในหมวด": 2060,
-      "แท็ก": 10070,
-      "เกี่ยวข้องกับภาคส่วน": 1826
+      "เผยแพร่โดย": 2049,
+      "อยู่ในหมวด": 2063,
+      "แท็ก": 10091,
+      "เกี่ยวข้องกับภาคส่วน": 1839
     }
   },
   "unresolved_samples": [],
@@ -24128,6 +24128,31 @@
       "degree": 12
     },
     {
+      "id": "20_Posts/MOC-aggregator-2026-12-26-nov-exports-29-7pct-trade-deficit",
+      "title": "ส่งออกไทยเดือนพฤศจิกายนโต 29.7% สูงสุดรอบกว่า 5 ปี แต่นำเข้าพุ่งทำสถิติขาดดุลการค้ารายเดือน 14,770 ล้านดอลลาร์",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-26",
+      "case_id": "MOC-aggregator-2026-12-26-nov-exports-29-7pct-trade-deficit",
+      "crime_type": "เศรษฐกิจและการค้า",
+      "bureau": "สำนักนโยบายและยุทธศาสตร์การค้า",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กระทรวงพาณิชย์",
+        "การส่งออก",
+        "ดุลการค้า",
+        "อิเล็กทรอนิกส์",
+        "AI",
+        "ศูนย์ข้อมูล",
+        "สนค."
+      ],
+      "excerpt": "ข้อมูลการค้าระหว่างประเทศของไทยเดือนพฤศจิกายน 2569 จากสำนักงานนโยบายและยุทธศาสตร์การค้า กระทรวงพาณิชย์ ซึ่งสรุปไว้ในรายงานเช้าวันที่ 26 ธันวาคม 2569 ของ Thailand Business News ระบุว่ามูลค่าการส่งออกเพิ่มขึ้นร้อยละ 29.7 จ",
+      "path": "20_Posts/MOC-aggregator-2026-12-26-nov-exports-29-7pct-trade-deficit",
+      "degree": 13
+    },
+    {
       "id": "20_Posts/moc-dft-nation-40067892-20260626",
       "title": "Three pillars reshape global trade as Commerce boosts FTA push and competitiveness",
       "kind": "case",
@@ -25874,6 +25899,31 @@
       "excerpt": "กระทรวงการคลังนำบริการซื้อก่อนจ่ายทีหลัง (Buy Now, Pay Later: BNPL) บนแพลตฟอร์มดิจิทัลขนาดใหญ่เข้าสู่ระบบการกำกับ \"สินเชื่อส่วนบุคคลภายใต้การกำกับ\" อย่างเป็นทางการ ตามประกาศกระทรวงการคลังที่ลงนามโดยนายเอกนิติ นิติทัณฑ์ปร",
       "path": "20_Posts/MOF-aggregator-2026-12-23-bnpl-licence-28pct-cap",
       "degree": 11
+    },
+    {
+      "id": "20_Posts/MOF-aggregator-2026-12-26-no-vat-hike-revenue-above-target",
+      "title": "คลังชี้ยังไม่จำเป็นต้องขึ้น VAT หลังรายได้ปีงบ 2569 เกินเป้า 27,500 ล้านบาท พร้อมเปิดตัวเลขภาระรายจ่ายด้านสุขภาพ",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-26",
+      "case_id": "MOF-aggregator-2026-12-26-no-vat-hike-revenue-above-target",
+      "crime_type": "การคลังและงบประมาณ",
+      "bureau": "กระทรวงการคลัง",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กระทรวงการคลัง",
+        "VAT",
+        "รายได้รัฐบาล",
+        "สศค.",
+        "วินิจ วิเศษสุวรรณภูมิ",
+        "เอกนิติ นิติทัณฑ์ประภาศ",
+        "ค่ารักษาพยาบาล"
+      ],
+      "excerpt": "กระทรวงการคลังเห็นว่ายังไม่มีความจำเป็นเร่งด่วนที่จะปรับขึ้นภาษีมูลค่าเพิ่ม (VAT) หลังรายได้รัฐบาลสุทธิปีงบประมาณ 2569 อยู่ที่ 2.948 ล้านล้านบาท สูงกว่าเป้าหมาย 27,500 ล้านบาท และรายได้เดือนตุลาคม 2569 ซึ่งเป็นเดือนแรกขอ",
+      "path": "20_Posts/MOF-aggregator-2026-12-26-no-vat-hike-revenue-above-target",
+      "degree": 13
     },
     {
       "id": "20_Posts/MOF-customs.go.th-2026-08-19-bangkok-customs-office-inspection-policy",
@@ -28936,6 +28986,31 @@
       "excerpt": "ท่าอากาศยานสุวรรณภูมิ ซึ่งบริหารโดยบริษัท ท่าอากาศยานไทย จำกัด (มหาชน) หรือ ทอท. ภายใต้กระทรวงคมนาคม คาดว่าจะรองรับผู้โดยสารมากกว่า 2.3 ล้านคนในช่วง 11 วัน ตั้งแต่วันที่ 25 ธันวาคม 2569 ถึง 4 มกราคม 2570 เฉลี่ยวันละ 215,",
       "path": "20_Posts/MOT-aggregator-2026-12-25-suvarnabhumi-newyear-2-3m",
       "degree": 12
+    },
+    {
+      "id": "20_Posts/MOT-aggregator-2026-12-26-roadworks-halt-m6-24h",
+      "title": "คมนาคมสั่งหยุดงานก่อสร้างถนนทั่วประเทศ 26 ธ.ค.–4 ม.ค. เปิด M6 ตลอด 24 ชั่วโมง พร้อมงดเก็บค่าผ่านทางช่วงปีใหม่",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-26",
+      "case_id": "MOT-aggregator-2026-12-26-roadworks-halt-m6-24h",
+      "crime_type": "คมนาคมและโลจิสติกส์",
+      "bureau": "กระทรวงคมนาคม",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กระทรวงคมนาคม",
+        "กรมทางหลวง",
+        "มอเตอร์เวย์ M6",
+        "ปีใหม่ 2570",
+        "งดเก็บค่าผ่านทาง",
+        "ความปลอดภัยทางถนน",
+        "กทพ."
+      ],
+      "excerpt": "นายพิพัฒน์ รัชกิจประการ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงคมนาคม แถลงเมื่อวันที่ 25 ธันวาคม 2569 ว่าจะระงับงานก่อสร้างถนนทั่วประเทศตั้งแต่วันที่ 26 ธันวาคม 2569 ถึงวันที่ 4 มกราคม 2570 เพื่อให้การจราจรคล่องตัวและลดค",
+      "path": "20_Posts/MOT-aggregator-2026-12-26-roadworks-halt-m6-24h",
+      "degree": 14
     },
     {
       "id": "20_Posts/MOT-dlt.go.th-2026-08-18-dlt-traffic-ticket-tax-renewal-policy-august-2026",
@@ -49261,7 +49336,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/กระทรวงคมนาคม",
-      "degree": 17
+      "degree": 18
     },
     {
       "id": "30_Entities/Sectors/กระทรวงดิจิทัล",
@@ -49499,7 +49574,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ก่อสร้าง",
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "30_Entities/Sectors/ก่อสร้าง-ซ่อมแซม",
@@ -49686,7 +49761,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การคลัง",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/การคลังและงบประมาณ",
@@ -49856,7 +49931,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การเงิน",
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "30_Entities/Sectors/การเงินการคลัง",
@@ -51131,7 +51206,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/คมนาคม",
-      "degree": 20
+      "degree": 21
     },
     {
       "id": "30_Entities/Sectors/คมนาคม-จราจร",
@@ -52593,7 +52668,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ท่องเที่ยว",
-      "degree": 29
+      "degree": 30
     },
     {
       "id": "30_Entities/Sectors/ท่องเที่ยวชุมชน",
@@ -54616,7 +54691,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ภาษี",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Sectors/ภาษี-e20-b20",
@@ -56095,7 +56170,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โลจิสติกส์",
-      "degree": 30
+      "degree": 32
     },
     {
       "id": "30_Entities/Sectors/โลจิสติกส์ชายแดน",
@@ -56489,6 +56564,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/ศูนย์ข้อมูล",
+      "title": "ศูนย์ข้อมูล",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ศูนย์ข้อมูล",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ศูนย์ดิจิทัลชุมชน",
       "title": "ศูนย์ดิจิทัลชุมชน",
       "kind": "entity",
@@ -56639,7 +56731,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ส่งออก",
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "30_Entities/Sectors/ส่งออกไลฟ์สไตล์",
@@ -56911,7 +57003,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สาธารณสุข",
-      "degree": 23
+      "degree": 24
     },
     {
       "id": "30_Entities/Sectors/สาธารณสุขดิจิทัล",
@@ -57829,7 +57921,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อิเล็กทรอนิกส์",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Sectors/อีคอมเมิร์ซ",
@@ -59716,7 +59808,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ai",
-      "degree": 99
+      "degree": 100
     },
     {
       "id": "30_Entities/Tags/ai-2026",
@@ -83873,7 +83965,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/vat",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/vector-borne-disease",
@@ -85403,7 +85495,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กทพ.",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/กทม",
@@ -86457,7 +86549,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมทางหลวง",
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "30_Entities/Tags/กรมทางหลวงชนบท",
@@ -87494,7 +87586,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงการคลัง",
-      "degree": 48
+      "degree": 49
     },
     {
       "id": "30_Entities/Tags/กระทรวงการคลัง-(สำนักงานเศรษฐกิจการคลัง)",
@@ -87664,7 +87756,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงคมนาคม",
-      "degree": 17
+      "degree": 18
     },
     {
       "id": "30_Entities/Tags/กระทรวงดิจิทัล",
@@ -87817,7 +87909,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงพาณิชย์",
-      "degree": 32
+      "degree": 33
     },
     {
       "id": "30_Entities/Tags/กระทรวงมหาดไทย",
@@ -90656,7 +90748,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/การส่งออก",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/การส่งออกอาหาร",
@@ -94702,7 +94794,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ความปลอดภัยทางถนน",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/ความปลอดภัยทางรังสี",
@@ -96082,6 +96174,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ค่ารักษาพยาบาล",
+      "title": "ค่ารักษาพยาบาล",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ค่ารักษาพยาบาล",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ค่าแรกเข้า",
       "title": "ค่าแรกเข้า",
       "kind": "entity",
@@ -97235,6 +97344,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/โฆษณาออนไลน์",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/งดเก็บค่าผ่านทาง",
+      "title": "งดเก็บค่าผ่านทาง",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/งดเก็บค่าผ่านทาง",
       "degree": 1
     },
     {
@@ -101111,7 +101237,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ดุลการค้า",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/ดูงาน",
@@ -111005,7 +111131,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ปีใหม่-2570",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/ปุ๋ย",
@@ -116887,7 +117013,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/มอเตอร์เวย์-m6",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/มอเตอร์เวย์-m7-m9-m81",
@@ -121205,7 +121331,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รายได้รัฐบาล",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/รายได้เสริม",
@@ -124319,6 +124445,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/วินิจ-วิเศษสุวรรณภูมิ",
+      "title": "วินิจ วิเศษสุวรรณภูมิ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/วินิจ-วิเศษสุวรรณภูมิ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/วิปรัฐบาล",
       "title": "วิปรัฐบาล",
       "kind": "entity",
@@ -125183,7 +125326,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ศูนย์ข้อมูล",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ศูนย์ข้อมูลน้ำแห่งชาติ",
@@ -126696,7 +126839,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สนค.",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/สนธิสัญญาภาษี",
@@ -128192,7 +128335,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สศค.",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Tags/สศช",
@@ -134261,7 +134404,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อิเล็กทรอนิกส์",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/อิสราเอล",
@@ -134941,7 +135084,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เอกนิติ-นิติทัณฑ์ประภาศ",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/เอกนิติ-นิติทัณฑ์ประภาส",
@@ -137372,7 +137515,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การคลังและงบประมาณ",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Topics/การคลังและภาษี",
@@ -143101,7 +143244,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/คมนาคมและโลจิสติกส์",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Topics/ครม.-ต่ออายุยกเว้นค่าธรรมเนียมโรงงานชายแดนใต้อีก-5-ปี",
@@ -153590,7 +153733,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการค้า",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการค้าปลีก",
@@ -159642,7 +159785,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงการคลัง",
-      "degree": 43
+      "degree": 44
     },
     {
       "id": "30_Entities/Units/กระทรวงการคลัง-(การพิจารณาร่าง-พ.ร.บ.-งบประมาณ-2570)",
@@ -160084,7 +160227,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงคมนาคม",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "30_Entities/Units/กระทรวงคมนาคม-กรมทางหลวงชนบท",
@@ -166783,6 +166926,23 @@
       "excerpt": "",
       "path": "30_Entities/Units/สำนักงานหลักประกันสุขภาพแห่งชาติ-(สปสช.)",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Units/สำนักนโยบายและยุทธศาสตร์การค้า",
+      "title": "สำนักนโยบายและยุทธศาสตร์การค้า",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/สำนักนโยบายและยุทธศาสตร์การค้า",
+      "degree": 1
     },
     {
       "id": "30_Entities/Units/สำนักนายกรัฐมนตรี",
@@ -247321,6 +247481,206 @@
     {
       "source": "20_Posts/UTCC-aggregator-2026-12-25-newyear-spending-117bn",
       "target": "30_Entities/Sectors/การเงินผู้บริโภค",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-26-roadworks-halt-m6-24h",
+      "target": "30_Entities/Units/กระทรวงคมนาคม",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-26-roadworks-halt-m6-24h",
+      "target": "30_Entities/Topics/คมนาคมและโลจิสติกส์",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-26-roadworks-halt-m6-24h",
+      "target": "30_Entities/Tags/กระทรวงคมนาคม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-26-roadworks-halt-m6-24h",
+      "target": "30_Entities/Tags/กรมทางหลวง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-26-roadworks-halt-m6-24h",
+      "target": "30_Entities/Tags/มอเตอร์เวย์-m6",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-26-roadworks-halt-m6-24h",
+      "target": "30_Entities/Tags/ปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-26-roadworks-halt-m6-24h",
+      "target": "30_Entities/Tags/งดเก็บค่าผ่านทาง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-26-roadworks-halt-m6-24h",
+      "target": "30_Entities/Tags/ความปลอดภัยทางถนน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-26-roadworks-halt-m6-24h",
+      "target": "30_Entities/Tags/กทพ.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-26-roadworks-halt-m6-24h",
+      "target": "30_Entities/Sectors/คมนาคม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-26-roadworks-halt-m6-24h",
+      "target": "30_Entities/Sectors/ท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-26-roadworks-halt-m6-24h",
+      "target": "30_Entities/Sectors/โลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-26-roadworks-halt-m6-24h",
+      "target": "30_Entities/Sectors/ก่อสร้าง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-26-roadworks-halt-m6-24h",
+      "target": "30_Entities/Sectors/กระทรวงคมนาคม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-26-nov-exports-29-7pct-trade-deficit",
+      "target": "30_Entities/Units/สำนักนโยบายและยุทธศาสตร์การค้า",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-26-nov-exports-29-7pct-trade-deficit",
+      "target": "30_Entities/Topics/เศรษฐกิจและการค้า",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-26-nov-exports-29-7pct-trade-deficit",
+      "target": "30_Entities/Tags/กระทรวงพาณิชย์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-26-nov-exports-29-7pct-trade-deficit",
+      "target": "30_Entities/Tags/การส่งออก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-26-nov-exports-29-7pct-trade-deficit",
+      "target": "30_Entities/Tags/ดุลการค้า",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-26-nov-exports-29-7pct-trade-deficit",
+      "target": "30_Entities/Tags/อิเล็กทรอนิกส์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-26-nov-exports-29-7pct-trade-deficit",
+      "target": "30_Entities/Tags/ai",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-26-nov-exports-29-7pct-trade-deficit",
+      "target": "30_Entities/Tags/ศูนย์ข้อมูล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-26-nov-exports-29-7pct-trade-deficit",
+      "target": "30_Entities/Tags/สนค.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-26-nov-exports-29-7pct-trade-deficit",
+      "target": "30_Entities/Sectors/อิเล็กทรอนิกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-26-nov-exports-29-7pct-trade-deficit",
+      "target": "30_Entities/Sectors/ศูนย์ข้อมูล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-26-nov-exports-29-7pct-trade-deficit",
+      "target": "30_Entities/Sectors/ส่งออก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-aggregator-2026-12-26-nov-exports-29-7pct-trade-deficit",
+      "target": "30_Entities/Sectors/โลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-26-no-vat-hike-revenue-above-target",
+      "target": "30_Entities/Units/กระทรวงการคลัง",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-26-no-vat-hike-revenue-above-target",
+      "target": "30_Entities/Topics/การคลังและงบประมาณ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-26-no-vat-hike-revenue-above-target",
+      "target": "30_Entities/Tags/กระทรวงการคลัง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-26-no-vat-hike-revenue-above-target",
+      "target": "30_Entities/Tags/vat",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-26-no-vat-hike-revenue-above-target",
+      "target": "30_Entities/Tags/รายได้รัฐบาล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-26-no-vat-hike-revenue-above-target",
+      "target": "30_Entities/Tags/สศค.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-26-no-vat-hike-revenue-above-target",
+      "target": "30_Entities/Tags/วินิจ-วิเศษสุวรรณภูมิ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-26-no-vat-hike-revenue-above-target",
+      "target": "30_Entities/Tags/เอกนิติ-นิติทัณฑ์ประภาศ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-26-no-vat-hike-revenue-above-target",
+      "target": "30_Entities/Tags/ค่ารักษาพยาบาล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-26-no-vat-hike-revenue-above-target",
+      "target": "30_Entities/Sectors/การคลัง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-26-no-vat-hike-revenue-above-target",
+      "target": "30_Entities/Sectors/สาธารณสุข",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-26-no-vat-hike-revenue-above-target",
+      "target": "30_Entities/Sectors/การเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-26-no-vat-hike-revenue-above-target",
+      "target": "30_Entities/Sectors/ภาษี",
       "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
