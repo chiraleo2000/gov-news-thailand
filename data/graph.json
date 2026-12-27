@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-26T13:00:07.408Z",
+  "generated_at": "2026-12-27T11:00:09.803Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 9143,
-    "edges": 16042,
+    "nodes": 9167,
+    "edges": 16120,
     "unresolved": 0,
     "by_kind": {
-      "case": 2076,
-      "entity": 7067
+      "case": 2082,
+      "entity": 7085
     },
     "by_entity_group": {
-      "ภาคส่วน": 648,
-      "แท็ก": 4553,
-      "หมวด": 1208,
-      "หน่วย": 658
+      "ภาคส่วน": 652,
+      "แท็ก": 4563,
+      "หมวด": 1210,
+      "หน่วย": 660
     },
     "by_label": {
-      "เผยแพร่โดย": 2049,
-      "อยู่ในหมวด": 2063,
-      "แท็ก": 10091,
-      "เกี่ยวข้องกับภาคส่วน": 1839
+      "เผยแพร่โดย": 2055,
+      "อยู่ในหมวด": 2069,
+      "แท็ก": 10129,
+      "เกี่ยวข้องกับภาคส่วน": 1867
     }
   },
   "unresolved_samples": [],
@@ -25926,6 +25926,31 @@
       "degree": 13
     },
     {
+      "id": "20_Posts/MOF-aggregator-2026-12-27-vehicle-trade-in-rules",
+      "title": "สรรพสามิตร่างเกณฑ์โครงการเก่าแลกใหม่ 6,000 ล้านบาท รับสิทธิ์ 4 ม.ค.–30 ก.ย. 2570 ลดอย่างน้อย 80,000 บาทต่อคัน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-27",
+      "case_id": "MOF-aggregator-2026-12-27-vehicle-trade-in-rules",
+      "crime_type": "เศรษฐกิจและการคลัง",
+      "bureau": "กรมสรรพสามิต",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กรมสรรพสามิต",
+        "เก่าแลกใหม่",
+        "ช่วยไทยพลัส",
+        "รถกระบะ",
+        "รถยนต์ไฟฟ้า",
+        "มาตรการกระตุ้นเศรษฐกิจ",
+        "ThaID"
+      ],
+      "excerpt": "กรมสรรพสามิต กระทรวงการคลัง ร่างหลักเกณฑ์โครงการ \"เก่าแลกใหม่ ช่วยไทยพลัส\" วงเงินไม่เกิน 6,000 ล้านบาท ซึ่งคณะรัฐมนตรีอนุมัติไปแล้วเมื่อวันที่ 15 ธันวาคม 2569 โดยใช้เงินกู้เพื่อรับมือวิกฤตพลังงาน ตามรายงานของเดอะเนชั่นที",
+      "path": "20_Posts/MOF-aggregator-2026-12-27-vehicle-trade-in-rules",
+      "degree": 13
+    },
+    {
       "id": "20_Posts/MOF-customs.go.th-2026-08-19-bangkok-customs-office-inspection-policy",
       "title": "รักษาการที่ปรึกษาด้านพัฒนาการจัดเก็บภาษี กรมศุลกากร ตรวจเยี่ยมมอบนโยบายสำนักงานศุลกากรกรุงเทพ",
       "kind": "case",
@@ -26698,6 +26723,30 @@
       "excerpt": "นายพลพีร์ สุวรรณฉวี รัฐมนตรีช่วยว่าการกระทรวงมหาดไทย เปิดเผยความคืบหน้าโครงการโซลาร์ภาคประชาชนเมื่อวันที่ 22 ธันวาคม 2569 ว่า หลังปรับหลักเกณฑ์ ยอดลงทะเบียนสำเร็จเพิ่มจาก 76,000 ราย เป็น 150,000 ราย และคาดว่าก่อนสิ้นปีจะ",
       "path": "20_Posts/MOI-aggregator-2026-12-23-citizen-solar-registrations",
       "degree": 11
+    },
+    {
+      "id": "20_Posts/MOI-aggregator-2026-12-27-road-safety-centre-new-year-2570",
+      "title": "มหาดไทยเปิดศูนย์อำนวยการความปลอดภัยทางถนน 7 วันอันตรายปีใหม่ 29 ธ.ค.–4 ม.ค. เข้มเมาแล้วขับ",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-27",
+      "case_id": "MOI-aggregator-2026-12-27-road-safety-centre-new-year-2570",
+      "crime_type": "ความมั่นคงและความปลอดภัยสาธารณะ",
+      "bureau": "กรม ปภ.",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กรม ปภ.",
+        "ความปลอดภัยทางถนน",
+        "7 วันอันตราย",
+        "ปีใหม่ 2570",
+        "เมาแล้วขับ",
+        "กระทรวงมหาดไทย"
+      ],
+      "excerpt": "กระทรวงมหาดไทยเปิดศูนย์อำนวยการความปลอดภัยทางถนนเพื่อประสานงานป้องกันและลดอุบัติเหตุช่วงเทศกาลปีใหม่ 2570 โดยนายวรศิษฎ์ เลียงประสิทธิ์ รัฐมนตรีช่วยว่าการกระทรวงมหาดไทย เป็นประธานพิธีเปิดที่กรมป้องกันและบรรเทาสาธารณภัย (ป",
+      "path": "20_Posts/MOI-aggregator-2026-12-27-road-safety-centre-new-year-2570",
+      "degree": 12
     },
     {
       "id": "20_Posts/moi-ddpm-national-disaster-insurance-20260915",
@@ -27939,6 +27988,29 @@
       "degree": 9
     },
     {
+      "id": "20_Posts/MOPH-aggregator-2026-12-27-dms-blood-alcohol-testing",
+      "title": "รัฐบาลเข้มป้องกันเมาแล้วขับปีใหม่ 70 กรมวิทยาศาสตร์การแพทย์รับตรวจแอลกอฮอล์ในเลือดทุกวัน 29 ธ.ค.–4 ม.ค. รู้ผลใน 24 ชม.",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-27",
+      "case_id": "MOPH-aggregator-2026-12-27-dms-blood-alcohol-testing",
+      "crime_type": "สาธารณสุขและความปลอดภัย",
+      "bureau": "กรมวิทยาศาสตร์การแพทย์",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กรมวิทยาศาสตร์การแพทย์",
+        "เมาแล้วขับ",
+        "แอลกอฮอล์ในเลือด",
+        "ปีใหม่ 2570",
+        "กระทรวงสาธารณสุข"
+      ],
+      "excerpt": "นางสาวลลิดา เพริศวิวัฒนา รองโฆษกประจำสำนักนายกรัฐมนตรี เปิดเผยเมื่อวันที่ 27 ธันวาคม 2569 ว่ารัฐบาลภายใต้การนำของนายอนุทิน ชาญวีรกูล ให้ความสำคัญกับความปลอดภัยในการเดินทางช่วงเทศกาลปีใหม่ 2570 โดยเฉพาะการป้องกันและลดอุบั",
+      "path": "20_Posts/MOPH-aggregator-2026-12-27-dms-blood-alcohol-testing",
+      "degree": 10
+    },
+    {
       "id": "20_Posts/MOPH-anamai.moph.go.th-2026-08-19-vector-borne-disease-excellence-2026",
       "title": "กรมอนามัยเข้าร่วมกิจกรรมรณรงค์รวมพลังภาคี ขับเคลื่อนประเทศไทยสู่ความเป็นเลิศด้านการป้องกันโรคติดต่อที่นำโดยแมลง",
       "kind": "case",
@@ -29011,6 +29083,30 @@
       "excerpt": "นายพิพัฒน์ รัชกิจประการ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงคมนาคม แถลงเมื่อวันที่ 25 ธันวาคม 2569 ว่าจะระงับงานก่อสร้างถนนทั่วประเทศตั้งแต่วันที่ 26 ธันวาคม 2569 ถึงวันที่ 4 มกราคม 2570 เพื่อให้การจราจรคล่องตัวและลดค",
       "path": "20_Posts/MOT-aggregator-2026-12-26-roadworks-halt-m6-24h",
       "degree": 14
+    },
+    {
+      "id": "20_Posts/MOT-aggregator-2026-12-27-bus-checking-points-18",
+      "title": "รัฐบาลตั้งจุดตรวจรถโดยสารสาธารณะ 18 จุดทั่วไทยช่วงปีใหม่ ขู่โทษสูงสุดหากเกิดอุบัติเหตุร้ายแรง",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-27",
+      "case_id": "MOT-aggregator-2026-12-27-bus-checking-points-18",
+      "crime_type": "คมนาคมและโลจิสติกส์",
+      "bureau": "กรมการขนส่งทางบก",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กรมการขนส่งทางบก",
+        "รถโดยสารสาธารณะ",
+        "Checking Point",
+        "ปีใหม่ 2570",
+        "สายด่วน 1584",
+        "กระทรวงคมนาคม"
+      ],
+      "excerpt": "นางสาวพลอยทะเล ลักษมีแสงจันทร์ รองโฆษกประจำสำนักนายกรัฐมนตรี เปิดเผยเมื่อวันที่ 27 ธันวาคม 2569 ว่ารัฐบาลยกระดับความปลอดภัยการเดินทางด้วยรถโดยสารสาธารณะช่วงเทศกาลปีใหม่ โดยกำหนดจุดตรวจรถโดยสารสาธารณะ (Checking Point) จำน",
+      "path": "20_Posts/MOT-aggregator-2026-12-27-bus-checking-points-18",
+      "degree": 12
     },
     {
       "id": "20_Posts/MOT-dlt.go.th-2026-08-18-dlt-traffic-ticket-tax-renewal-policy-august-2026",
@@ -35150,6 +35246,56 @@
       "excerpt": "นายอนุทิน ชาญวีรกูล นายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงมหาดไทย ปฏิเสธว่ารัฐบาลกำลังเตรียมฟื้นความสัมพันธ์ทางการทูตกับกัมพูชา และย้ำว่าการเปิดด่านชายแดนจะเป็น \"เรื่องสุดท้าย\" ที่รัฐบาลพิจารณา ตามรายงานของเดอะเนชั่นเมื่อว",
       "path": "20_Posts/PMO-aggregator-2026-12-25-anutin-cambodia-border",
       "degree": 13
+    },
+    {
+      "id": "20_Posts/PMO-aggregator-2026-12-27-anutin-mekong-lancang-guilin",
+      "title": "อนุทินนำคณะร่วมประชุมผู้นำแม่โขง–ล้านช้างครั้งที่ 5 ที่กุ้ยหลิน 27–29 ธ.ค. หารือมลพิษข้ามแดน โลจิสติกส์ และ AI",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-27",
+      "case_id": "PMO-aggregator-2026-12-27-anutin-mekong-lancang-guilin",
+      "crime_type": "ความสัมพันธ์ระหว่างประเทศ",
+      "bureau": "สำนักโฆษก",
+      "area": "",
+      "status": "",
+      "tags": [
+        "แม่โขง-ล้านช้าง",
+        "MLC",
+        "อนุทิน",
+        "จีน",
+        "มลพิษข้ามแดน",
+        "โลจิสติกส์",
+        "AI"
+      ],
+      "excerpt": "นายเอกภพ เพียรพิเศษ โฆษกรัฐบาล แถลงว่านายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงมหาดไทย นายอนุทิน ชาญวีรกูล จะนำคณะผู้แทนไทยเข้าร่วมการประชุมผู้นำความร่วมมือแม่โขง–ล้านช้าง (MLC) ครั้งที่ 5 ณ นครกุ้ยหลิน เขตปกครองตนเองกว่างซีจ",
+      "path": "20_Posts/PMO-aggregator-2026-12-27-anutin-mekong-lancang-guilin",
+      "degree": 14
+    },
+    {
+      "id": "20_Posts/PMO-aggregator-2026-12-27-reinvent-thailand-targets",
+      "title": "แผน Reinvent Thailand ตั้งเป้าเศรษฐกิจโตเกิน 3% ต่อปี ลงทุน 30% ของ GDP และสร้างรายได้เพิ่ม 5.4 ล้านล้านบาทภายในปี 2573",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-27",
+      "case_id": "PMO-aggregator-2026-12-27-reinvent-thailand-targets",
+      "crime_type": "เศรษฐกิจและการคลัง",
+      "bureau": "คณะกรรมการร่วมภาครัฐและเอกชน (กรอ.)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "Reinvent Thailand",
+        "กรอ.",
+        "Quick Big Wins",
+        "7 อุตสาหกรรม",
+        "การลงทุน",
+        "ปฏิรูปกฎหมาย",
+        "ค่าไฟ"
+      ],
+      "excerpt": "รัฐบาลของนายกรัฐมนตรีอนุทิน ชาญวีรกูล และภาคเอกชนร่วมกันกำหนดกรอบ \"Reinvent Thailand\" ผ่านคณะกรรมการร่วมภาครัฐและเอกชนเพื่อแก้ไขปัญหาทางเศรษฐกิจ (กรอ.) ตามรายงานของเดอะเนชั่นเมื่อวันที่ 27 ธันวาคม 2569 โดยตั้งเป้าหมายระด",
+      "path": "20_Posts/PMO-aggregator-2026-12-27-reinvent-thailand-targets",
+      "degree": 17
     },
     {
       "id": "20_Posts/PMO-bangkokbiznews-2026-09-22-cabinet-reshuffle-8-ministries",
@@ -47347,7 +47493,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/7-อุตสาหกรรม",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/890000-visitors",
@@ -49336,7 +49482,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/กระทรวงคมนาคม",
-      "degree": 18
+      "degree": 19
     },
     {
       "id": "30_Entities/Sectors/กระทรวงดิจิทัล",
@@ -49812,7 +49958,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การค้าชายแดน",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Sectors/การค้าดิจิทัล",
@@ -49931,7 +50077,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การเงิน",
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "30_Entities/Sectors/การเงินการคลัง",
@@ -50169,7 +50315,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การท่องเที่ยว",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Sectors/การท่องเที่ยวเชิงนิเวศ",
@@ -50390,7 +50536,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การแพทย์และสุขภาพ",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/การเมือง",
@@ -50441,7 +50587,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การลงทุน",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Sectors/การลงทุนต่างประเทศ",
@@ -50849,7 +50995,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตรและอาหาร",
-      "degree": 19
+      "degree": 21
     },
     {
       "id": "30_Entities/Sectors/เกษตรและอาหารแปรรูป",
@@ -50934,6 +51080,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ขนส่งทางทะเล",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ขนส่งผู้โดยสาร",
+      "title": "ขนส่งผู้โดยสาร",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ขนส่งผู้โดยสาร",
       "degree": 1
     },
     {
@@ -51206,7 +51369,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/คมนาคม",
-      "degree": 21
+      "degree": 22
     },
     {
       "id": "30_Entities/Sectors/คมนาคม-จราจร",
@@ -51376,6 +51539,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ความปลอดภัยดิจิทัล",
+      "degree": 2
+    },
+    {
+      "id": "30_Entities/Sectors/ความปลอดภัยสาธารณะ",
+      "title": "ความปลอดภัยสาธารณะ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ความปลอดภัยสาธารณะ",
       "degree": 2
     },
     {
@@ -51563,7 +51743,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ค้าปลีก",
-      "degree": 15
+      "degree": 16
     },
     {
       "id": "30_Entities/Sectors/ค้าปลีกบริการ",
@@ -52668,7 +52848,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ท่องเที่ยว",
-      "degree": 30
+      "degree": 32
     },
     {
       "id": "30_Entities/Sectors/ท่องเที่ยวชุมชน",
@@ -52974,6 +53154,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เทคโนโลยี",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/เทคโนโลยี-ai",
+      "title": "เทคโนโลยี AI",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/เทคโนโลยี-ai",
       "degree": 1
     },
     {
@@ -53756,7 +53953,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ประกันภัย",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Sectors/ประกันภัยไซเบอร์",
@@ -54266,7 +54463,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงาน",
-      "degree": 47
+      "degree": 48
     },
     {
       "id": "30_Entities/Sectors/พลังงานชีวภาพ",
@@ -55371,7 +55568,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ยานยนต์",
-      "degree": 18
+      "degree": 20
     },
     {
       "id": "30_Entities/Sectors/ยานยนต์ไฟฟ้า",
@@ -56170,7 +56367,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โลจิสติกส์",
-      "degree": 32
+      "degree": 33
     },
     {
       "id": "30_Entities/Sectors/โลจิสติกส์ชายแดน",
@@ -56697,7 +56894,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เศรษฐกิจสร้างสรรค์",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/เศรษฐกิจสุขภาพ",
@@ -57003,7 +57200,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สาธารณสุข",
-      "degree": 24
+      "degree": 26
     },
     {
       "id": "30_Entities/Sectors/สาธารณสุขดิจิทัล",
@@ -57054,7 +57251,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สิ่งแวดล้อม",
-      "degree": 46
+      "degree": 47
     },
     {
       "id": "30_Entities/Sectors/สิ่งแวดล้อมและการจัดการกากของเสีย",
@@ -57564,7 +57761,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ห้องปฏิบัติการ",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/ห้องปฏิบัติการและการตรวจวิเคราะห์",
@@ -57922,6 +58119,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/อิเล็กทรอนิกส์",
       "degree": 11
+    },
+    {
+      "id": "30_Entities/Sectors/อิเล็กทรอนิกส์อัจฉริยะ",
+      "title": "อิเล็กทรอนิกส์อัจฉริยะ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/อิเล็กทรอนิกส์อัจฉริยะ",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/อีคอมเมิร์ซ",
@@ -59284,6 +59498,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/7-วันอันตราย",
+      "title": "7 วันอันตราย",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/7-วันอันตราย",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/7-อุตสาหกรรม",
       "title": "7 อุตสาหกรรม",
       "kind": "entity",
@@ -59298,7 +59529,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/7-อุตสาหกรรม",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/7-อุตสาหกรรมเป้าหมาย",
@@ -59808,7 +60039,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ai",
-      "degree": 100
+      "degree": 101
     },
     {
       "id": "30_Entities/Tags/ai-2026",
@@ -63803,6 +64034,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/charging-infrastructure",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/checking-point",
+      "title": "Checking Point",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/checking-point",
       "degree": 1
     },
     {
@@ -74703,6 +74951,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/mlc",
+      "title": "MLC",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/mlc",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/mmr",
       "title": "MMR",
       "kind": "entity",
@@ -78137,6 +78402,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/quick-big-wins",
+      "title": "Quick Big Wins",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/quick-big-wins",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/quick-wins",
       "title": "Quick Wins",
       "kind": "entity",
@@ -78542,7 +78824,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/reinvent-thailand",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/remittances",
@@ -81857,7 +82139,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/thaid",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/thaifex",
@@ -86107,7 +86389,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรม-ปภ.",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/กรมการกงสุล",
@@ -86141,7 +86423,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมการขนส่งทางบก",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/กรมการขนส่งทางราง",
@@ -86974,7 +87256,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมวิทยาศาสตร์การแพทย์",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/กรมศิลปากร",
@@ -87144,7 +87426,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมสรรพสามิต",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/กรมสรรพสามิต-กระทรวงการคลัง",
@@ -87382,7 +87664,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรอ.",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/กรอบเจรจา",
@@ -87756,7 +88038,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงคมนาคม",
-      "degree": 18
+      "degree": 19
     },
     {
       "id": "30_Entities/Tags/กระทรวงดิจิทัล",
@@ -87926,7 +88208,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงมหาดไทย",
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "30_Entities/Tags/กระทรวงมหาดไทย-(กรมส่งเสริมการปกครองท้องถิ่น)",
@@ -88028,7 +88310,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงสาธารณสุข",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Tags/กระทรวงอว.",
@@ -90595,7 +90877,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/การลงทุน",
-      "degree": 28
+      "degree": 29
     },
     {
       "id": "30_Entities/Tags/การลงทุน-ai",
@@ -91548,6 +91830,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/เกษียณอายุราชการ",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/เก่าแลกใหม่",
+      "title": "เก่าแลกใหม่",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เก่าแลกใหม่",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/เกาะกูด",
@@ -94794,7 +95093,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ความปลอดภัยทางถนน",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/ความปลอดภัยทางรังสี",
@@ -96086,7 +96385,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ค่าไฟ",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/ค่าไฟบ้าน",
@@ -98483,7 +98782,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/จีน",
-      "degree": 25
+      "degree": 26
     },
     {
       "id": "30_Entities/Tags/จีน-อาเซียน",
@@ -99010,6 +99309,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ช่วยดาวน์",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ช่วยไทยพลัส",
+      "title": "ช่วยไทยพลัส",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ช่วยไทยพลัส",
       "degree": 1
     },
     {
@@ -109193,7 +109509,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ปฏิรูปกฎหมาย",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ปฏิรูปกระทรวง",
@@ -111131,7 +111447,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ปีใหม่-2570",
-      "degree": 7
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/ปุ๋ย",
@@ -116707,7 +117023,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/มลพิษข้ามแดน",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/มลพิษข้ามพรมแดน",
@@ -117268,7 +117584,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/มาตรการกระตุ้นเศรษฐกิจ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/มาตรการแก้หนี้-2570",
@@ -117968,6 +118284,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/เมาแล้วขับ",
+      "title": "เมาแล้วขับ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เมาแล้วขับ",
+      "degree": 2
+    },
+    {
       "id": "30_Entities/Tags/เมียนมา",
       "title": "เมียนมา",
       "kind": "entity",
@@ -118101,7 +118434,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แม่โขง-ล้านช้าง",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/แม่น้ำกก",
@@ -119308,7 +119641,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รถกระบะ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/รถเก่าแลกรถใหม่",
@@ -119359,6 +119692,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รถโดยสารประจำทาง",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/รถโดยสารสาธารณะ",
+      "title": "รถโดยสารสาธารณะ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/รถโดยสารสาธารณะ",
       "degree": 1
     },
     {
@@ -119665,7 +120015,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รถยนต์ไฟฟ้า",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/รถรับจ้างผ่านแอป",
@@ -123354,7 +123704,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/โลจิสติกส์",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Tags/โลมาอิรวดี",
@@ -129426,6 +129776,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/สายด่วน-1584",
+      "title": "สายด่วน 1584",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/สายด่วน-1584",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/สายด่วน-1880",
       "title": "สายด่วน 1880",
       "kind": "entity",
@@ -132806,7 +133173,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อนุทิน",
-      "degree": 46
+      "degree": 47
     },
     {
       "id": "30_Entities/Tags/อนุทิน-ชาญวีรกูล",
@@ -135509,6 +135876,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แอลกอฮอล์",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/แอลกอฮอล์ในเลือด",
+      "title": "แอลกอฮอล์ในเลือด",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/แอลกอฮอล์ในเลือด",
       "degree": 1
     },
     {
@@ -143244,7 +143628,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/คมนาคมและโลจิสติกส์",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Topics/ครม.-ต่ออายุยกเว้นค่าธรรมเนียมโรงงานชายแดนใต้อีก-5-ปี",
@@ -144335,6 +144719,23 @@
       "degree": 4
     },
     {
+      "id": "30_Entities/Topics/ความมั่นคงและความปลอดภัยสาธารณะ",
+      "title": "ความมั่นคงและความปลอดภัยสาธารณะ",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/ความมั่นคงและความปลอดภัยสาธารณะ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Topics/ความมั่นคงและชายแดน",
       "title": "ความมั่นคงและชายแดน",
       "kind": "entity",
@@ -144587,7 +144988,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/ความสัมพันธ์ระหว่างประเทศ",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Topics/ความสัมพันธ์ระหว่างประเทศ-โครงสร้างพื้นฐาน",
@@ -153716,7 +154117,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการคลัง",
-      "degree": 22
+      "degree": 24
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการค้า",
@@ -154957,6 +155358,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/สาธารณสุขและควบคุมโรค",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/สาธารณสุขและความปลอดภัย",
+      "title": "สาธารณสุขและความปลอดภัย",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/สาธารณสุขและความปลอดภัย",
       "degree": 1
     },
     {
@@ -157932,7 +158350,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรม-ปภ.",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Units/กรม-ปภ.-(ddpm)",
@@ -158017,7 +158435,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมการขนส่งทางบก",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Units/กรมการขนส่งทางบก-(dlt)",
@@ -159193,6 +159611,23 @@
       "degree": 5
     },
     {
+      "id": "30_Entities/Units/กรมวิทยาศาสตร์การแพทย์",
+      "title": "กรมวิทยาศาสตร์การแพทย์",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/กรมวิทยาศาสตร์การแพทย์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Units/กรมศุลกากร",
       "title": "กรมศุลกากร",
       "kind": "entity",
@@ -159411,7 +159846,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมสรรพสามิต",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Units/กรมสรรพสามิต-กระทรวงการคลัง",
@@ -162338,6 +162773,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Units/คณะกรรมการร่วมภาครัฐและเอกชน-(กรอ.)",
+      "title": "คณะกรรมการร่วมภาครัฐและเอกชน (กรอ.)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/คณะกรรมการร่วมภาครัฐและเอกชน-(กรอ.)",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Units/คณะกรรมการร่วมภาครัฐและเอกชนเพื่อแก้ไขปัญหาเศรษฐกิจ",
       "title": "คณะกรรมการร่วมภาครัฐและเอกชนเพื่อแก้ไขปัญหาเศรษฐกิจ",
       "kind": "entity",
@@ -165140,7 +165592,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สำนักโฆษก",
-      "degree": 15
+      "degree": 16
     },
     {
       "id": "30_Entities/Units/สำนักโฆษก-(ค่าธรรมเนียมนักท่องเที่ยวต่างชาติ)",
@@ -247681,6 +248133,396 @@
     {
       "source": "20_Posts/MOF-aggregator-2026-12-26-no-vat-hike-revenue-above-target",
       "target": "30_Entities/Sectors/ภาษี",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-27-vehicle-trade-in-rules",
+      "target": "30_Entities/Units/กรมสรรพสามิต",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-27-vehicle-trade-in-rules",
+      "target": "30_Entities/Topics/เศรษฐกิจและการคลัง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-27-vehicle-trade-in-rules",
+      "target": "30_Entities/Tags/กรมสรรพสามิต",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-27-vehicle-trade-in-rules",
+      "target": "30_Entities/Tags/เก่าแลกใหม่",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-27-vehicle-trade-in-rules",
+      "target": "30_Entities/Tags/ช่วยไทยพลัส",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-27-vehicle-trade-in-rules",
+      "target": "30_Entities/Tags/รถกระบะ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-27-vehicle-trade-in-rules",
+      "target": "30_Entities/Tags/รถยนต์ไฟฟ้า",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-27-vehicle-trade-in-rules",
+      "target": "30_Entities/Tags/มาตรการกระตุ้นเศรษฐกิจ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-27-vehicle-trade-in-rules",
+      "target": "30_Entities/Tags/thaid",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-27-vehicle-trade-in-rules",
+      "target": "30_Entities/Sectors/ยานยนต์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-27-vehicle-trade-in-rules",
+      "target": "30_Entities/Sectors/การเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-27-vehicle-trade-in-rules",
+      "target": "30_Entities/Sectors/พลังงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-aggregator-2026-12-27-vehicle-trade-in-rules",
+      "target": "30_Entities/Sectors/ค้าปลีก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-27-road-safety-centre-new-year-2570",
+      "target": "30_Entities/Units/กรม-ปภ.",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-27-road-safety-centre-new-year-2570",
+      "target": "30_Entities/Topics/ความมั่นคงและความปลอดภัยสาธารณะ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-27-road-safety-centre-new-year-2570",
+      "target": "30_Entities/Tags/กรม-ปภ.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-27-road-safety-centre-new-year-2570",
+      "target": "30_Entities/Tags/ความปลอดภัยทางถนน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-27-road-safety-centre-new-year-2570",
+      "target": "30_Entities/Tags/7-วันอันตราย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-27-road-safety-centre-new-year-2570",
+      "target": "30_Entities/Tags/ปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-27-road-safety-centre-new-year-2570",
+      "target": "30_Entities/Tags/เมาแล้วขับ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-27-road-safety-centre-new-year-2570",
+      "target": "30_Entities/Tags/กระทรวงมหาดไทย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-27-road-safety-centre-new-year-2570",
+      "target": "30_Entities/Sectors/ความปลอดภัยสาธารณะ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-27-road-safety-centre-new-year-2570",
+      "target": "30_Entities/Sectors/การท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-27-road-safety-centre-new-year-2570",
+      "target": "30_Entities/Sectors/สาธารณสุข",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOI-aggregator-2026-12-27-road-safety-centre-new-year-2570",
+      "target": "30_Entities/Sectors/ประกันภัย",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOPH-aggregator-2026-12-27-dms-blood-alcohol-testing",
+      "target": "30_Entities/Units/กรมวิทยาศาสตร์การแพทย์",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOPH-aggregator-2026-12-27-dms-blood-alcohol-testing",
+      "target": "30_Entities/Topics/สาธารณสุขและความปลอดภัย",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOPH-aggregator-2026-12-27-dms-blood-alcohol-testing",
+      "target": "30_Entities/Tags/กรมวิทยาศาสตร์การแพทย์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOPH-aggregator-2026-12-27-dms-blood-alcohol-testing",
+      "target": "30_Entities/Tags/เมาแล้วขับ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOPH-aggregator-2026-12-27-dms-blood-alcohol-testing",
+      "target": "30_Entities/Tags/แอลกอฮอล์ในเลือด",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOPH-aggregator-2026-12-27-dms-blood-alcohol-testing",
+      "target": "30_Entities/Tags/ปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOPH-aggregator-2026-12-27-dms-blood-alcohol-testing",
+      "target": "30_Entities/Tags/กระทรวงสาธารณสุข",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOPH-aggregator-2026-12-27-dms-blood-alcohol-testing",
+      "target": "30_Entities/Sectors/สาธารณสุข",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOPH-aggregator-2026-12-27-dms-blood-alcohol-testing",
+      "target": "30_Entities/Sectors/ห้องปฏิบัติการ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOPH-aggregator-2026-12-27-dms-blood-alcohol-testing",
+      "target": "30_Entities/Sectors/ความปลอดภัยสาธารณะ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-27-bus-checking-points-18",
+      "target": "30_Entities/Units/กรมการขนส่งทางบก",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-27-bus-checking-points-18",
+      "target": "30_Entities/Topics/คมนาคมและโลจิสติกส์",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-27-bus-checking-points-18",
+      "target": "30_Entities/Tags/กรมการขนส่งทางบก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-27-bus-checking-points-18",
+      "target": "30_Entities/Tags/รถโดยสารสาธารณะ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-27-bus-checking-points-18",
+      "target": "30_Entities/Tags/checking-point",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-27-bus-checking-points-18",
+      "target": "30_Entities/Tags/ปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-27-bus-checking-points-18",
+      "target": "30_Entities/Tags/สายด่วน-1584",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-27-bus-checking-points-18",
+      "target": "30_Entities/Tags/กระทรวงคมนาคม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-27-bus-checking-points-18",
+      "target": "30_Entities/Sectors/คมนาคม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-27-bus-checking-points-18",
+      "target": "30_Entities/Sectors/ขนส่งผู้โดยสาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-27-bus-checking-points-18",
+      "target": "30_Entities/Sectors/ท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-27-bus-checking-points-18",
+      "target": "30_Entities/Sectors/กระทรวงคมนาคม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-reinvent-thailand-targets",
+      "target": "30_Entities/Units/คณะกรรมการร่วมภาครัฐและเอกชน-(กรอ.)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-reinvent-thailand-targets",
+      "target": "30_Entities/Topics/เศรษฐกิจและการคลัง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-reinvent-thailand-targets",
+      "target": "30_Entities/Tags/reinvent-thailand",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-reinvent-thailand-targets",
+      "target": "30_Entities/Tags/กรอ.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-reinvent-thailand-targets",
+      "target": "30_Entities/Tags/quick-big-wins",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-reinvent-thailand-targets",
+      "target": "30_Entities/Tags/7-อุตสาหกรรม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-reinvent-thailand-targets",
+      "target": "30_Entities/Tags/การลงทุน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-reinvent-thailand-targets",
+      "target": "30_Entities/Tags/ปฏิรูปกฎหมาย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-reinvent-thailand-targets",
+      "target": "30_Entities/Tags/ค่าไฟ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-reinvent-thailand-targets",
+      "target": "30_Entities/Sectors/การลงทุน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-reinvent-thailand-targets",
+      "target": "30_Entities/Sectors/การแพทย์และสุขภาพ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-reinvent-thailand-targets",
+      "target": "30_Entities/Sectors/ยานยนต์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-reinvent-thailand-targets",
+      "target": "30_Entities/Sectors/อิเล็กทรอนิกส์อัจฉริยะ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-reinvent-thailand-targets",
+      "target": "30_Entities/Sectors/ท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-reinvent-thailand-targets",
+      "target": "30_Entities/Sectors/เกษตรและอาหาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-reinvent-thailand-targets",
+      "target": "30_Entities/Sectors/เศรษฐกิจสร้างสรรค์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-reinvent-thailand-targets",
+      "target": "30_Entities/Sectors/7-อุตสาหกรรม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-anutin-mekong-lancang-guilin",
+      "target": "30_Entities/Units/สำนักโฆษก",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-anutin-mekong-lancang-guilin",
+      "target": "30_Entities/Topics/ความสัมพันธ์ระหว่างประเทศ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-anutin-mekong-lancang-guilin",
+      "target": "30_Entities/Tags/แม่โขง-ล้านช้าง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-anutin-mekong-lancang-guilin",
+      "target": "30_Entities/Tags/mlc",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-anutin-mekong-lancang-guilin",
+      "target": "30_Entities/Tags/อนุทิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-anutin-mekong-lancang-guilin",
+      "target": "30_Entities/Tags/จีน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-anutin-mekong-lancang-guilin",
+      "target": "30_Entities/Tags/มลพิษข้ามแดน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-anutin-mekong-lancang-guilin",
+      "target": "30_Entities/Tags/โลจิสติกส์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-anutin-mekong-lancang-guilin",
+      "target": "30_Entities/Tags/ai",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-anutin-mekong-lancang-guilin",
+      "target": "30_Entities/Sectors/โลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-anutin-mekong-lancang-guilin",
+      "target": "30_Entities/Sectors/เทคโนโลยี-ai",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-anutin-mekong-lancang-guilin",
+      "target": "30_Entities/Sectors/สิ่งแวดล้อม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-anutin-mekong-lancang-guilin",
+      "target": "30_Entities/Sectors/เกษตรและอาหาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/PMO-aggregator-2026-12-27-anutin-mekong-lancang-guilin",
+      "target": "30_Entities/Sectors/การค้าชายแดน",
       "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
