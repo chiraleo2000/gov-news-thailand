@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-27T13:00:07.417Z",
+  "generated_at": "2026-12-28T07:06:30.706Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 9167,
-    "edges": 16120,
+    "nodes": 9188,
+    "edges": 16180,
     "unresolved": 0,
     "by_kind": {
-      "case": 2082,
-      "entity": 7085
+      "case": 2088,
+      "entity": 7100
     },
     "by_entity_group": {
-      "ภาคส่วน": 652,
-      "แท็ก": 4563,
-      "หมวด": 1210,
-      "หน่วย": 660
+      "ภาคส่วน": 655,
+      "แท็ก": 4571,
+      "หมวด": 1212,
+      "หน่วย": 662
     },
     "by_label": {
-      "เผยแพร่โดย": 2055,
-      "อยู่ในหมวด": 2069,
-      "แท็ก": 10129,
-      "เกี่ยวข้องกับภาคส่วน": 1867
+      "เผยแพร่โดย": 2061,
+      "อยู่ในหมวด": 2075,
+      "แท็ก": 10158,
+      "เกี่ยวข้องกับภาคส่วน": 1886
     }
   },
   "unresolved_samples": [],
@@ -5333,6 +5333,28 @@
       "excerpt": "สถานการณ์ฝุ่น PM2.5 ในกรุงเทพมหานครกลับมาน่ากังวลอีกครั้ง โดยนายพรพรหม วิกิตเศรษฐ์ รองผู้ว่าราชการกรุงเทพมหานคร แจ้งเมื่อวันที่ 18 ธันวาคม 2569 ว่าค่าเฉลี่ย PM2.5 24 ชั่วโมงทั่วกรุงเทพฯ เวลา 07.00 น. อยู่ที่ 37.6 ไมโครกร",
       "path": "20_Posts/BMA-aggregator-2026-12-18-pm25-orange-bangkok",
       "degree": 11
+    },
+    {
+      "id": "20_Posts/BMA-aggregator-2026-12-28-king-taksin-258th-anniversary",
+      "title": "กทม. และหน่วยงานรัฐจัดพิธีบวงสรวงวันสมเด็จพระเจ้าตากสินมหาราช ครบรอบ 258 ปี ณ วงเวียนใหญ่และวัดอรุณฯ",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-28",
+      "case_id": "BMA-aggregator-2026-12-28-king-taksin-258th-anniversary",
+      "crime_type": "สังคมและวัฒนธรรม",
+      "bureau": "สำนักปลัด",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กรุงเทพมหานคร",
+        "วงเวียนใหญ่",
+        "วัดอรุณ",
+        "พิธีสำคัญ"
+      ],
+      "excerpt": "วันที่ 28 ธันวาคม 2569 กรุงเทพมหานครร่วมกับหน่วยงานภาครัฐและภาคประชาชนจัดพิธีบวงสรวงดวงพระวิญญาณสมเด็จพระเจ้าตากสินมหาราช เนื่องในวันคล้ายวันปราบดาภิเษกครบรอบ 258 ปี ณ ลานพระบรมราชานุสาวรีย์สมเด็จพระเจ้าตากสินมหาราช (วงเ",
+      "path": "20_Posts/BMA-aggregator-2026-12-28-king-taksin-258th-anniversary",
+      "degree": 6
     },
     {
       "id": "20_Posts/BMA-nationthailand-2026-10-07-bangkok-100bn-flood-defence-plan",
@@ -21163,6 +21185,29 @@
       "degree": 8
     },
     {
+      "id": "20_Posts/MFA-aggregator-2026-12-28-thailand-myanmar-kok-sai-pollution",
+      "title": "นายกฯ หารือทวิภาคีเมียนมา ส่งมอบภาพถ่ายดาวเทียม 33 พื้นที่เหมืองต้นตอมลพิษแม่น้ำกก–สาย และเร่งช่วยคนไทย 827 คน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-28",
+      "case_id": "MFA-aggregator-2026-12-28-thailand-myanmar-kok-sai-pollution",
+      "crime_type": "ความสัมพันธ์ระหว่างประเทศ",
+      "bureau": "สำนักงานรัฐมนตรี",
+      "area": "",
+      "status": "",
+      "tags": [
+        "เมียนมา",
+        "แม่น้ำกก",
+        "ภาพถ่ายดาวเทียม",
+        "มลพิษข้ามแดน",
+        "สแกมเมอร์"
+      ],
+      "excerpt": "นายอนุทิน ชาญวีรกูล นายกรัฐมนตรี พร้อมด้วยรองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวง อว. รัฐมนตรีว่าการกระทรวงทรัพยากรธรรมชาติและสิ่งแวดล้อม และรัฐมนตรีว่าการกระทรวงกลาโหม เข้าหารือทวิภาคีกับ พล.อ.อาวุโส มิน อ่อง ไหล่ ผู้นำ",
+      "path": "20_Posts/MFA-aggregator-2026-12-28-thailand-myanmar-kok-sai-pollution",
+      "degree": 11
+    },
+    {
       "id": "20_Posts/mfa-anutin-asean-vision-20260804",
       "title": "Anutin urges stronger ASEAN unity amid global challenges",
       "kind": "case",
@@ -33322,6 +33367,29 @@
       "degree": 8
     },
     {
+      "id": "20_Posts/OAG-aggregator-2026-12-28-supreme-court-senate-collusion-hearing",
+      "title": "ศาลฎีกานัดฟังคำสั่งรับฟ้องคดีฮั้วเลือก สว. 28 ธ.ค. ผู้ถูกกล่าวหา 77 คนรวม สว. ปัจจุบัน 26 คน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-28",
+      "case_id": "OAG-aggregator-2026-12-28-supreme-court-senate-collusion-hearing",
+      "crime_type": "กฎหมายและการเมือง",
+      "bureau": "คณะกรรมการการเลือกตั้ง",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กกต.",
+        "ศาลฎีกา",
+        "ฮั้ว สว.",
+        "วุฒิสภา",
+        "กฎหมายเลือกตั้ง"
+      ],
+      "excerpt": "บ้านเมืองรายงานว่าในวันที่ 28 ธันวาคม 2569 ศาลฎีกานัดฟังคำสั่งว่าจะรับคำร้องคดีทุจริตการเลือกสมาชิกวุฒิสภา (ฮั้ว สว.) ตามที่คณะกรรมการการเลือกตั้ง (กกต.) ยื่นฟ้องผู้ถูกกล่าวหารวมทั้งสิ้น 77 คน โดยในจำนวนนี้มีสมาชิกวุฒิสภ",
+      "path": "20_Posts/OAG-aggregator-2026-12-28-supreme-court-senate-collusion-hearing",
+      "degree": 10
+    },
+    {
       "id": "20_Posts/OAP-aggregator-2026-11-21-oap-public-hearing-national-policy-radioactive-waste-spent-fuel-nov21",
       "title": "ปส. เปิดเวทีรับฟังความเห็นร่างนโยบายแห่งชาติว่าด้วยการจัดการกากกัมมันตรังสีและเชื้อเพลิงนิวเคลียร์ใช้แล้ว วางรากฐานความปลอดภัยระยะยาว",
       "kind": "case",
@@ -38684,6 +38752,29 @@
       "degree": 12
     },
     {
+      "id": "20_Posts/TAT-direct-2026-12-28-amazing-thailand-countdown-2027",
+      "title": "รัฐบาลและ ททท. เปิดงานเคานต์ดาวน์ปีใหม่ 2570 ณ อยุธยาและวัดอรุณฯ หนุนเศรษฐกิจกลางคืนและท่องเที่ยวปลายปี",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-28",
+      "case_id": "TAT-direct-2026-12-28-amazing-thailand-countdown-2027",
+      "crime_type": "เศรษฐกิจและการท่องเที่ยว",
+      "bureau": "ททท.",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ททท.",
+        "เคานต์ดาวน์ 2570",
+        "อยุธยา",
+        "วัดอรุณ",
+        "เศรษฐกิจกลางคืน"
+      ],
+      "excerpt": "เว็บไซต์ทำเนียบรัฐบาลเผยแพร่ประชาสัมพันธ์กิจกรรมส่งเสริมการท่องเที่ยวช่วงส่งท้ายปีเก่าต้อนรับปีใหม่ 2570 โดยการท่องเที่ยวแห่งประเทศไทย (ททท.) ร่วมกับหน่วยงานภาครัฐและเอกชนจัดงานใหญ่ในพื้นที่แลนด์มาร์กสำคัญ ได้แก่ งาน “Am",
+      "path": "20_Posts/TAT-direct-2026-12-28-amazing-thailand-countdown-2027",
+      "degree": 11
+    },
+    {
       "id": "20_Posts/tat-nationth-40067960-20260627",
       "title": "Foreign travellers drive 96.6% of Thailand's mid-year hotel bookings",
       "kind": "case",
@@ -38971,6 +39062,29 @@
       "excerpt": "ที่ประชุมคณะรัฐมนตรีเมื่อวันที่ 24 พฤศจิกายน 2569 เห็นชอบวิธีการทางอิเล็กทรอนิกส์สำหรับการแปลงเอกสารให้อยู่ในรูปแบบอิเล็กทรอนิกส์ตามพระราชบัญญัติการปฏิบัติราชการทางอิเล็กทรอนิกส์ พ.ศ. 2565 และหลักการจัดเก็บเอกสารอิเล็กทร",
       "path": "20_Posts/THAIGOV-aggregator-2026-11-24-thaigov-cabinet-e-document-conversion-standard-long-term-archive-opdc-nov24",
       "degree": 13
+    },
+    {
+      "id": "20_Posts/THAIGOV-aggregator-2026-12-28-mlc5-lmc2-guilin",
+      "title": "นายกฯ อนุทินร่วมประชุมผู้นำแม่โขง–ล้านช้าง ครั้งที่ 5 ณ กุ้ยหลิน ผลักดันกรอบ “LMC 2.0” สู่ทศวรรษใหม่",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-28",
+      "case_id": "THAIGOV-aggregator-2026-12-28-mlc5-lmc2-guilin",
+      "crime_type": "ความสัมพันธ์ระหว่างประเทศ",
+      "bureau": "สำนักโฆษก",
+      "area": "",
+      "status": "",
+      "tags": [
+        "MLC 2.0",
+        "นายกรัฐมนตรี",
+        "แม่โขง-ล้านช้าง",
+        "จีน",
+        "เศรษฐกิจชายแดน"
+      ],
+      "excerpt": "นายอนุทิน ชาญวีรกูล นายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงมหาดไทย นำคณะผู้แทนไทยเข้าร่วมการประชุมผู้นำกรอบความร่วมมือแม่โขง–ล้านช้าง (Lancang-Mekong Cooperation: MLC) ครั้งที่ 5 ณ นครกุ้ยหลิน สาธารณรัฐประชาชนจีน ระหว่างวัน",
+      "path": "20_Posts/THAIGOV-aggregator-2026-12-28-mlc5-lmc2-guilin",
+      "degree": 11
     },
     {
       "id": "20_Posts/thailand-host-global-finance-oct-2569-20260727",
@@ -40480,6 +40594,29 @@
       "excerpt": "กรมอุตุนิยมวิทยาออกประกาศฉบับที่ 4 เตือนสภาพอากาศแปรปรวนในพื้นที่ประเทศไทยตอนบน โดยมีผลระหว่างวันที่ 9 ถึง 11 ธันวาคม 2569 สาเหตุเกิดจากมวลอากาศเย็นกำลังแรงปานกลางจากประเทศจีนแผ่ลงมาปกคลุมภาคตะวันออกเฉียงเหนือและทะเลจีนใ",
       "path": "20_Posts/TMD-aggregator-2026-12-09-weather-notice-4-23-provinces",
       "degree": 8
+    },
+    {
+      "id": "20_Posts/TMD-aggregator-2026-12-28-cold-wave-warning-3-8c",
+      "title": "กรมอุตุนิยมวิทยาเตือนมวลอากาศเย็นกำลังแรงทำอุณหภูมิลดลง 3–8 องศาฯ คลื่นลมแรงอ่าวไทยสูง 2–4 เมตร",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-28",
+      "case_id": "TMD-aggregator-2026-12-28-cold-wave-warning-3-8c",
+      "crime_type": "สิ่งแวดล้อมและภัยพิบัติ",
+      "bureau": "กรมอุตุนิยมวิทยา",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กรมอุตุนิยมวิทยา",
+        "อากาศหนาว",
+        "คลื่นลมแรง",
+        "อ่าวไทย",
+        "เตือนภัย"
+      ],
+      "excerpt": "กรมอุตุนิยมวิทยาออกประกาศเตือนสภาพอากาศในช่วงวันที่ 26–29 ธันวาคม 2569 โดยระบุว่ามวลอากาศเย็นกำลังแรงจากประเทศจีนแผ่ลงมาปกคลุมประเทศไทยตอนบน ส่งผลให้ภาคเหนือ ภาคตะวันออกเฉียงเหนือ ภาคกลาง รวมถึงกรุงเทพมหานครและปริมณฑล มี",
+      "path": "20_Posts/TMD-aggregator-2026-12-28-cold-wave-warning-3-8c",
+      "degree": 11
     },
     {
       "id": "20_Posts/tmd-bavi-typhoon-20260705-001",
@@ -49159,7 +49296,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/กฎหมาย",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/กฎหมายและกระบวนการยุติธรรม",
@@ -49944,6 +50081,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/การค้า",
+      "title": "การค้า",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/การค้า",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/การค้าชายแดน",
       "title": "การค้าชายแดน",
       "kind": "entity",
@@ -50587,7 +50741,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การลงทุน",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Sectors/การลงทุนต่างประเทศ",
@@ -50774,7 +50928,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตร",
-      "degree": 44
+      "degree": 46
     },
     {
       "id": "30_Entities/Sectors/เกษตร-ปศุสัตว์",
@@ -51369,7 +51523,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/คมนาคม",
-      "degree": 22
+      "degree": 23
     },
     {
       "id": "30_Entities/Sectors/คมนาคม-จราจร",
@@ -51590,7 +51744,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ความมั่นคง",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Sectors/ความมั่นคงชายแดน",
@@ -51743,7 +51897,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ค้าปลีก",
-      "degree": 16
+      "degree": 17
     },
     {
       "id": "30_Entities/Sectors/ค้าปลีกบริการ",
@@ -52848,7 +53002,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ท่องเที่ยว",
-      "degree": 32
+      "degree": 34
     },
     {
       "id": "30_Entities/Sectors/ท่องเที่ยวชุมชน",
@@ -53154,7 +53308,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เทคโนโลยี",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/เทคโนโลยี-ai",
@@ -53528,7 +53682,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/นโยบายสาธารณะ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/นวัตกรรมและเทคโนโลยี",
@@ -55350,6 +55504,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/ภูมิสารสนเทศ",
+      "title": "ภูมิสารสนเทศ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ภูมิสารสนเทศ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ภูมิสารสนเทศและดาวเทียม",
       "title": "ภูมิสารสนเทศและดาวเทียม",
       "kind": "entity",
@@ -56367,7 +56538,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โลจิสติกส์",
-      "degree": 33
+      "degree": 35
     },
     {
       "id": "30_Entities/Sectors/โลจิสติกส์ชายแดน",
@@ -57200,7 +57371,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สาธารณสุข",
-      "degree": 26
+      "degree": 27
     },
     {
       "id": "30_Entities/Sectors/สาธารณสุขดิจิทัล",
@@ -57251,7 +57422,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สิ่งแวดล้อม",
-      "degree": 47
+      "degree": 49
     },
     {
       "id": "30_Entities/Sectors/สิ่งแวดล้อมและการจัดการกากของเสีย",
@@ -58169,6 +58340,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อีคอมเมิร์ซและค้าปลีก",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/อีเวนต์",
+      "title": "อีเวนต์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/อีเวนต์",
       "degree": 1
     },
     {
@@ -74968,6 +75156,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/mlc-2.0",
+      "title": "MLC 2.0",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/mlc-2.0",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/mmr",
       "title": "MMR",
       "kind": "entity",
@@ -85420,7 +85625,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กกต.",
-      "degree": 18
+      "degree": 19
     },
     {
       "id": "30_Entities/Tags/กกต.ประกันสังคม",
@@ -85743,7 +85948,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กฎหมายเลือกตั้ง",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/กฎหมายใหม่",
@@ -87528,7 +87733,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมอุตุนิยมวิทยา",
-      "degree": 43
+      "degree": 44
     },
     {
       "id": "30_Entities/Tags/กรมอุตุฯ",
@@ -88480,7 +88685,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรุงเทพมหานคร",
-      "degree": 25
+      "degree": 26
     },
     {
       "id": "30_Entities/Tags/กรุงเทพฯ",
@@ -94940,7 +95145,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/คลื่นลมแรง",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Tags/ควบคุมการเดินเรือ",
@@ -97306,6 +97511,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/เคานต์ดาวน์-2570",
+      "title": "เคานต์ดาวน์ 2570",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เคานต์ดาวน์-2570",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/เคาะประตูบ้าน",
       "title": "เคาะประตูบ้าน",
       "kind": "entity",
@@ -98782,7 +99004,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/จีน",
-      "degree": 26
+      "degree": 27
     },
     {
       "id": "30_Entities/Tags/จีน-อาเซียน",
@@ -102726,7 +102948,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เตือนภัย",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/เตือนภัยล่วงหน้า",
@@ -103066,7 +103288,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ททท.",
-      "degree": 15
+      "degree": 16
     },
     {
       "id": "30_Entities/Tags/ทบทวนมติ",
@@ -106857,7 +107079,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/นายกรัฐมนตรี",
-      "degree": 35
+      "degree": 36
     },
     {
       "id": "30_Entities/Tags/นายกฯ",
@@ -114782,6 +115004,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/พิธีสำคัญ",
+      "title": "พิธีสำคัญ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/พิธีสำคัญ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/พิพัฒน์",
       "title": "พิพัฒน์",
       "kind": "entity",
@@ -116057,6 +116296,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ภาพถ่ายดาวเทียม",
+      "title": "ภาพถ่ายดาวเทียม",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ภาพถ่ายดาวเทียม",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ภาพรวมพลังงาน",
       "title": "ภาพรวมพลังงาน",
       "kind": "entity",
@@ -117023,7 +117279,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/มลพิษข้ามแดน",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/มลพิษข้ามพรมแดน",
@@ -118315,7 +118571,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เมียนมา",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "30_Entities/Tags/เมียวดี",
@@ -118434,7 +118690,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แม่โขง-ล้านช้าง",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/แม่น้ำกก",
@@ -118451,7 +118707,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แม่น้ำกก",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "30_Entities/Tags/แม่น้ำกระบุรี",
@@ -123772,7 +124028,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/วงเวียนใหญ่",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/วช",
@@ -124096,6 +124352,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/วัดพระมหาธาตุ",
       "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/วัดอรุณ",
+      "title": "วัดอรุณ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/วัดอรุณ",
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/วัตถุเจือปนอาหาร",
@@ -124945,7 +125218,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/วุฒิสภา",
-      "degree": 15
+      "degree": 16
     },
     {
       "id": "30_Entities/Tags/เวนคืน",
@@ -125336,7 +125609,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ศาลฎีกา",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/ศาลฎีกาแผนกคดีอาญาของผู้ดำรงตำแหน่งทางการเมือง",
@@ -125866,6 +126139,23 @@
       "degree": 24
     },
     {
+      "id": "30_Entities/Tags/เศรษฐกิจกลางคืน",
+      "title": "เศรษฐกิจกลางคืน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เศรษฐกิจกลางคืน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/เศรษฐกิจข้อมูล",
       "title": "เศรษฐกิจข้อมูล",
       "kind": "entity",
@@ -125897,6 +126187,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เศรษฐกิจคาร์บอนต่ำ",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/เศรษฐกิจชายแดน",
+      "title": "เศรษฐกิจชายแดน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เศรษฐกิจชายแดน",
       "degree": 1
     },
     {
@@ -126322,7 +126629,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สแกมเมอร์",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Tags/สคต.",
@@ -133530,7 +133837,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อยุธยา",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/อรรถนันท์",
@@ -134159,7 +134466,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อากาศหนาว",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/อาคาร-สตง.-ถล่ม",
@@ -134465,7 +134772,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อ่าวไทย",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/อาวุธทำลายล้างสูง",
@@ -135981,6 +136288,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ฮั้ว-สว.",
+      "title": "ฮั้ว สว.",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ฮั้ว-สว.",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ฮั้วเลือกตั้ง",
       "title": "ฮั้วเลือกตั้ง",
       "kind": "entity",
@@ -136641,6 +136965,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/กฎหมายและการต่อต้านการทุจริต",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/กฎหมายและการเมือง",
+      "title": "กฎหมายและการเมือง",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/กฎหมายและการเมือง",
       "degree": 1
     },
     {
@@ -144988,7 +145329,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/ความสัมพันธ์ระหว่างประเทศ",
-      "degree": 5
+      "degree": 7
     },
     {
       "id": "30_Entities/Topics/ความสัมพันธ์ระหว่างประเทศ-โครงสร้างพื้นฐาน",
@@ -154239,6 +154580,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Topics/เศรษฐกิจและการท่องเที่ยว",
+      "title": "เศรษฐกิจและการท่องเที่ยว",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/เศรษฐกิจและการท่องเที่ยว",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Topics/เศรษฐกิจและการลงทุน",
       "title": "เศรษฐกิจและการลงทุน",
       "kind": "entity",
@@ -155154,7 +155512,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/สังคมและวัฒนธรรม",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Topics/สังคมและสวัสดิการ",
@@ -155834,7 +156192,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/สิ่งแวดล้อมและภัยพิบัติ",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Topics/สิ่งแวดล้อมและมลพิษ",
@@ -159999,7 +160357,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมอุตุนิยมวิทยา",
-      "degree": 37
+      "degree": 38
     },
     {
       "id": "30_Entities/Units/กรมอุตุนิยมวิทยา-(tmd)",
@@ -162600,7 +162958,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/คณะกรรมการการเลือกตั้ง",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Units/คณะกรรมการการเลือกตั้ง-(กกต.)",
@@ -163399,7 +163757,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/ททท.",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Units/ทส.",
@@ -165592,7 +165950,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สำนักโฆษก",
-      "degree": 16
+      "degree": 17
     },
     {
       "id": "30_Entities/Units/สำนักโฆษก-(ค่าธรรมเนียมนักท่องเที่ยวต่างชาติ)",
@@ -167074,6 +167432,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Units/สำนักงานรัฐมนตรี",
+      "title": "สำนักงานรัฐมนตรี",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/สำนักงานรัฐมนตรี",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Units/สำนักงานเลขาธิการสภาการศึกษา",
       "title": "สำนักงานเลขาธิการสภาการศึกษา",
       "kind": "entity",
@@ -167582,6 +167957,23 @@
       "excerpt": "",
       "path": "30_Entities/Units/สำนักนายกฯ",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Units/สำนักปลัด",
+      "title": "สำนักปลัด",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/สำนักปลัด",
+      "degree": 1
     },
     {
       "id": "30_Entities/Units/สำนักเลขาธิการคณะรัฐมนตรี",
@@ -248524,6 +248916,306 @@
       "source": "20_Posts/PMO-aggregator-2026-12-27-anutin-mekong-lancang-guilin",
       "target": "30_Entities/Sectors/การค้าชายแดน",
       "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/THAIGOV-aggregator-2026-12-28-mlc5-lmc2-guilin",
+      "target": "30_Entities/Units/สำนักโฆษก",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/THAIGOV-aggregator-2026-12-28-mlc5-lmc2-guilin",
+      "target": "30_Entities/Topics/ความสัมพันธ์ระหว่างประเทศ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/THAIGOV-aggregator-2026-12-28-mlc5-lmc2-guilin",
+      "target": "30_Entities/Tags/mlc-2.0",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/THAIGOV-aggregator-2026-12-28-mlc5-lmc2-guilin",
+      "target": "30_Entities/Tags/นายกรัฐมนตรี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/THAIGOV-aggregator-2026-12-28-mlc5-lmc2-guilin",
+      "target": "30_Entities/Tags/แม่โขง-ล้านช้าง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/THAIGOV-aggregator-2026-12-28-mlc5-lmc2-guilin",
+      "target": "30_Entities/Tags/จีน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/THAIGOV-aggregator-2026-12-28-mlc5-lmc2-guilin",
+      "target": "30_Entities/Tags/เศรษฐกิจชายแดน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/THAIGOV-aggregator-2026-12-28-mlc5-lmc2-guilin",
+      "target": "30_Entities/Sectors/โลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/THAIGOV-aggregator-2026-12-28-mlc5-lmc2-guilin",
+      "target": "30_Entities/Sectors/การค้า",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/THAIGOV-aggregator-2026-12-28-mlc5-lmc2-guilin",
+      "target": "30_Entities/Sectors/เทคโนโลยี",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/THAIGOV-aggregator-2026-12-28-mlc5-lmc2-guilin",
+      "target": "30_Entities/Sectors/สิ่งแวดล้อม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-28-thailand-myanmar-kok-sai-pollution",
+      "target": "30_Entities/Units/สำนักงานรัฐมนตรี",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-28-thailand-myanmar-kok-sai-pollution",
+      "target": "30_Entities/Topics/ความสัมพันธ์ระหว่างประเทศ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-28-thailand-myanmar-kok-sai-pollution",
+      "target": "30_Entities/Tags/เมียนมา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-28-thailand-myanmar-kok-sai-pollution",
+      "target": "30_Entities/Tags/แม่น้ำกก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-28-thailand-myanmar-kok-sai-pollution",
+      "target": "30_Entities/Tags/ภาพถ่ายดาวเทียม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-28-thailand-myanmar-kok-sai-pollution",
+      "target": "30_Entities/Tags/มลพิษข้ามแดน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-28-thailand-myanmar-kok-sai-pollution",
+      "target": "30_Entities/Tags/สแกมเมอร์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-28-thailand-myanmar-kok-sai-pollution",
+      "target": "30_Entities/Sectors/สิ่งแวดล้อม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-28-thailand-myanmar-kok-sai-pollution",
+      "target": "30_Entities/Sectors/ภูมิสารสนเทศ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-28-thailand-myanmar-kok-sai-pollution",
+      "target": "30_Entities/Sectors/ความมั่นคง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2026-12-28-thailand-myanmar-kok-sai-pollution",
+      "target": "30_Entities/Sectors/เกษตร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TAT-direct-2026-12-28-amazing-thailand-countdown-2027",
+      "target": "30_Entities/Units/ททท.",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/TAT-direct-2026-12-28-amazing-thailand-countdown-2027",
+      "target": "30_Entities/Topics/เศรษฐกิจและการท่องเที่ยว",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/TAT-direct-2026-12-28-amazing-thailand-countdown-2027",
+      "target": "30_Entities/Tags/ททท.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TAT-direct-2026-12-28-amazing-thailand-countdown-2027",
+      "target": "30_Entities/Tags/เคานต์ดาวน์-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TAT-direct-2026-12-28-amazing-thailand-countdown-2027",
+      "target": "30_Entities/Tags/อยุธยา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TAT-direct-2026-12-28-amazing-thailand-countdown-2027",
+      "target": "30_Entities/Tags/วัดอรุณ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TAT-direct-2026-12-28-amazing-thailand-countdown-2027",
+      "target": "30_Entities/Tags/เศรษฐกิจกลางคืน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TAT-direct-2026-12-28-amazing-thailand-countdown-2027",
+      "target": "30_Entities/Sectors/ท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TAT-direct-2026-12-28-amazing-thailand-countdown-2027",
+      "target": "30_Entities/Sectors/ค้าปลีก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TAT-direct-2026-12-28-amazing-thailand-countdown-2027",
+      "target": "30_Entities/Sectors/คมนาคม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TAT-direct-2026-12-28-amazing-thailand-countdown-2027",
+      "target": "30_Entities/Sectors/อีเวนต์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-28-cold-wave-warning-3-8c",
+      "target": "30_Entities/Units/กรมอุตุนิยมวิทยา",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-28-cold-wave-warning-3-8c",
+      "target": "30_Entities/Topics/สิ่งแวดล้อมและภัยพิบัติ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-28-cold-wave-warning-3-8c",
+      "target": "30_Entities/Tags/กรมอุตุนิยมวิทยา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-28-cold-wave-warning-3-8c",
+      "target": "30_Entities/Tags/อากาศหนาว",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-28-cold-wave-warning-3-8c",
+      "target": "30_Entities/Tags/คลื่นลมแรง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-28-cold-wave-warning-3-8c",
+      "target": "30_Entities/Tags/อ่าวไทย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-28-cold-wave-warning-3-8c",
+      "target": "30_Entities/Tags/เตือนภัย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-28-cold-wave-warning-3-8c",
+      "target": "30_Entities/Sectors/ท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-28-cold-wave-warning-3-8c",
+      "target": "30_Entities/Sectors/โลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-28-cold-wave-warning-3-8c",
+      "target": "30_Entities/Sectors/เกษตร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2026-12-28-cold-wave-warning-3-8c",
+      "target": "30_Entities/Sectors/สาธารณสุข",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/OAG-aggregator-2026-12-28-supreme-court-senate-collusion-hearing",
+      "target": "30_Entities/Units/คณะกรรมการการเลือกตั้ง",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/OAG-aggregator-2026-12-28-supreme-court-senate-collusion-hearing",
+      "target": "30_Entities/Topics/กฎหมายและการเมือง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/OAG-aggregator-2026-12-28-supreme-court-senate-collusion-hearing",
+      "target": "30_Entities/Tags/กกต.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/OAG-aggregator-2026-12-28-supreme-court-senate-collusion-hearing",
+      "target": "30_Entities/Tags/ศาลฎีกา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/OAG-aggregator-2026-12-28-supreme-court-senate-collusion-hearing",
+      "target": "30_Entities/Tags/ฮั้ว-สว.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/OAG-aggregator-2026-12-28-supreme-court-senate-collusion-hearing",
+      "target": "30_Entities/Tags/วุฒิสภา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/OAG-aggregator-2026-12-28-supreme-court-senate-collusion-hearing",
+      "target": "30_Entities/Tags/กฎหมายเลือกตั้ง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/OAG-aggregator-2026-12-28-supreme-court-senate-collusion-hearing",
+      "target": "30_Entities/Sectors/กฎหมาย",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/OAG-aggregator-2026-12-28-supreme-court-senate-collusion-hearing",
+      "target": "30_Entities/Sectors/นโยบายสาธารณะ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/OAG-aggregator-2026-12-28-supreme-court-senate-collusion-hearing",
+      "target": "30_Entities/Sectors/การลงทุน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-28-king-taksin-258th-anniversary",
+      "target": "30_Entities/Units/สำนักปลัด",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-28-king-taksin-258th-anniversary",
+      "target": "30_Entities/Topics/สังคมและวัฒนธรรม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-28-king-taksin-258th-anniversary",
+      "target": "30_Entities/Tags/กรุงเทพมหานคร",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-28-king-taksin-258th-anniversary",
+      "target": "30_Entities/Tags/วงเวียนใหญ่",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-28-king-taksin-258th-anniversary",
+      "target": "30_Entities/Tags/วัดอรุณ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BMA-aggregator-2026-12-28-king-taksin-258th-anniversary",
+      "target": "30_Entities/Tags/พิธีสำคัญ",
+      "label": "แท็ก"
     }
   ]
 }
