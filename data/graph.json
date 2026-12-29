@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-28T13:00:08.917Z",
+  "generated_at": "2026-12-29T11:00:07.650Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 9188,
-    "edges": 16180,
+    "nodes": 9217,
+    "edges": 16272,
     "unresolved": 0,
     "by_kind": {
-      "case": 2088,
-      "entity": 7100
+      "case": 2095,
+      "entity": 7122
     },
     "by_entity_group": {
-      "ภาคส่วน": 655,
-      "แท็ก": 4571,
+      "ภาคส่วน": 661,
+      "แท็ก": 4585,
       "หมวด": 1212,
-      "หน่วย": 662
+      "หน่วย": 664
     },
     "by_label": {
-      "เผยแพร่โดย": 2061,
-      "อยู่ในหมวด": 2075,
-      "แท็ก": 10158,
-      "เกี่ยวข้องกับภาคส่วน": 1886
+      "เผยแพร่โดย": 2068,
+      "อยู่ในหมวด": 2082,
+      "แท็ก": 10200,
+      "เกี่ยวข้องกับภาคส่วน": 1922
     }
   },
   "unresolved_samples": [],
@@ -6028,6 +6028,31 @@
       "degree": 14
     },
     {
+      "id": "20_Posts/BOT-aggregator-2026-12-29-economy-nov-2026-improves",
+      "title": "ธปท. เผยเศรษฐกิจไทยเดือน พ.ย. 2569 ปรับดีขึ้น ส่งออก-ท่องเที่ยว-บริโภคเอกชนหนุน แต่ฟื้นตัวยังไม่ทั่วถึง",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-29",
+      "case_id": "BOT-aggregator-2026-12-29-economy-nov-2026-improves",
+      "crime_type": "เศรษฐกิจและการคลัง",
+      "bureau": "ธนาคารแห่งประเทศไทย",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ธปท.",
+        "เศรษฐกิจไทย",
+        "ส่งออก",
+        "AI",
+        "ท่องเที่ยว",
+        "เงินบาท",
+        "เอลนีโญ"
+      ],
+      "excerpt": "นางสาวชญาวดี ชัยอนันต์ ผู้ช่วยผู้ว่าการและโฆษกธนาคารแห่งประเทศไทย (ธปท.) แถลงภาวะเศรษฐกิจไทยเดือนพฤศจิกายน 2569 เมื่อวันที่ 29 ธันวาคม 2569 ว่าเศรษฐกิจโดยรวมปรับดีขึ้นจากเดือนก่อน โดยการส่งออกสินค้าไม่รวมทองคำและการลงทุน",
+      "path": "20_Posts/BOT-aggregator-2026-12-29-economy-nov-2026-improves",
+      "degree": 15
+    },
+    {
       "id": "20_Posts/bot-baht-stability-2026-06-18-a1b2c3d4",
       "title": "ธปท. ยืนยันเงินบาทมีเสถียรภาพ แม้แรงกดดันจากสงครามสหรัฐ-อิหร่าน",
       "kind": "case",
@@ -9284,6 +9309,30 @@
       "excerpt": "กรมป้องกันและบรรเทาสาธารณภัย (ปภ.) แจ้งเตือนกรุงเทพมหานครและอีก 6 จังหวัดในภาคกลางให้เฝ้าระวังน้ำล้นตลิ่งจากน้ำทะเลหนุนสูง ระหว่างวันที่ 23 ธันวาคม 2569 ถึง 1 มกราคม 2570 ตามประกาศของกรมอุทกศาสตร์ กองทัพเรือ ซึ่งคาดการณ์",
       "path": "20_Posts/DDPM-aggregator-2026-12-23-high-tide-alert",
       "degree": 7
+    },
+    {
+      "id": "20_Posts/DDPM-aggregator-2026-12-29-new-year-fire-safety-alert",
+      "title": "ปภ. สั่งเฝ้าระวังทั่วประเทศช่วงปีใหม่ 2570 ตรวจสถานที่เสี่ยงเพลิงไหม้ คุมพลุ-ประทัด-โคมลอย เสริมชุดเผชิญเหตุเร็ว",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-29",
+      "case_id": "DDPM-aggregator-2026-12-29-new-year-fire-safety-alert",
+      "crime_type": "สิ่งแวดล้อมและภัยพิบัติ",
+      "bureau": "กรม ปภ.",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กรม ปภ.",
+        "ปีใหม่ 2570",
+        "อัคคีภัย",
+        "ความปลอดภัยทางถนน",
+        "พลุประทัด",
+        "อนุทิน"
+      ],
+      "excerpt": "กรมป้องกันและบรรเทาสาธารณภัย (ปภ.) แถลงเมื่อวันที่ 29 ธันวาคม 2569 ว่าหน่วยงานทั่วประเทศอยู่ในสถานะเฝ้าระวังสูงสุดเพื่อบังคับใช้มาตรการป้องกันอัคคีภัยและความปลอดภัยทางถนนตลอดช่วงปีใหม่ 2570 ตามข้อสั่งการของนายอนุทิน ชาญว",
+      "path": "20_Posts/DDPM-aggregator-2026-12-29-new-year-fire-safety-alert",
+      "degree": 12
     },
     {
       "id": "20_Posts/DDPM-bangkokbiznews-2026-09-28-flood-status-27-provinces",
@@ -16188,6 +16237,30 @@
       "excerpt": "กระทรวงการคลังกำลังเตรียมทบทวนแผนแม่บทการเข้าถึงบริการทางการเงินระยะ 5-10 ปี โดยมีเป้าหมายลดปัญหาหนี้นอกระบบ และขยายการให้สินเชื่อแก่ครัวเรือนรายได้น้อยและผู้ประกอบการขนาดกลางและขนาดย่อมหรือ SME โดยเฉพาะกลุ่มที่ไม่มีหลัก",
       "path": "20_Posts/FPO-aggregator-2026-12-09-financial-access-master-plan-review",
       "degree": 14
+    },
+    {
+      "id": "20_Posts/FPO-aggregator-2026-12-29-six-areas-spending-cuts-2028-31",
+      "title": "คลังเล็งลดรายจ่ายประจำ 6 ด้านในแผนการคลังระยะปานกลาง 2571–2574 ตั้งเป้าขาดดุลต่ำกว่า 3% ของ GDP ปีงบ 2572",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-29",
+      "case_id": "FPO-aggregator-2026-12-29-six-areas-spending-cuts-2028-31",
+      "crime_type": "เศรษฐกิจและการคลัง",
+      "bureau": "สำนักงานเศรษฐกิจการคลัง",
+      "area": "",
+      "status": "",
+      "tags": [
+        "แผนการคลังระยะปานกลาง",
+        "ลดรายจ่ายประจำ",
+        "สศค.",
+        "งบประมาณ",
+        "ขาดดุลการคลัง",
+        "มาตรา 28"
+      ],
+      "excerpt": "กระทรวงการคลังกำหนดเป้าหมายลดรายจ่ายที่ไม่จำเป็นใน 6 ด้าน ภายใต้แผนการคลังระยะปานกลาง พ.ศ. 2571–2574 ตามที่นายวินิจ วิเศษสุวรรณภูมิ ผู้อำนวยการสำนักงานเศรษฐกิจการคลัง (สศค.) และโฆษกกระทรวงการคลัง ให้ข้อมูลเมื่อวันที่ 29 ",
+      "path": "20_Posts/FPO-aggregator-2026-12-29-six-areas-spending-cuts-2028-31",
+      "degree": 13
     },
     {
       "id": "20_Posts/fti-car-output-cut-20260801",
@@ -24293,6 +24366,30 @@
       "degree": 7
     },
     {
+      "id": "20_Posts/MOC-DIP-aggregator-2026-12-29-patent-act-amendment-hague",
+      "title": "ครม. เห็นชอบร่างแก้ไข พ.ร.บ.สิทธิบัตร ขยายคุ้มครองการออกแบบสูงสุด 15 ปี เตรียมเข้าร่วมความตกลงเฮก",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-29",
+      "case_id": "MOC-DIP-aggregator-2026-12-29-patent-act-amendment-hague",
+      "crime_type": "กฎหมายและการเมือง",
+      "bureau": "กรมทรัพย์สินทางปัญญา",
+      "area": "",
+      "status": "",
+      "tags": [
+        "พ.ร.บ.สิทธิบัตร",
+        "ทรัพย์สินทางปัญญา",
+        "ความตกลงเฮก",
+        "WIPO",
+        "สิทธิบัตรการออกแบบ",
+        "SME"
+      ],
+      "excerpt": "คณะรัฐมนตรีเมื่อวันที่ 29 ธันวาคม 2569 เห็นชอบร่างพระราชบัญญัติสิทธิบัตร (ฉบับที่ ..) พ.ศ. .... ตามที่กระทรวงพาณิชย์เสนอ หลังผ่านการตรวจพิจารณาของสำนักงานคณะกรรมการกฤษฎีกาแล้ว นางสาวลลิดา เพริศวิวัฒนา รองโฆษกรัฐบาล แถลงว",
+      "path": "20_Posts/MOC-DIP-aggregator-2026-12-29-patent-act-amendment-hague",
+      "degree": 13
+    },
+    {
       "id": "20_Posts/MOC-DIP-official-2026-10-02-global-innovation-index-2026-rank44",
       "title": "กรมทรัพย์สินทางปัญญาชี้ไทยขยับขึ้นอันดับ 44 ของโลกในดัชนีนวัตกรรมโลก 2569",
       "kind": "case",
@@ -27408,6 +27505,29 @@
       "excerpt": "รัฐมนตรีว่าการกระทรวงแรงงาน นายจุลพันธ์ ส่งโฆษกกระทรวงแรงงานรับฟังข้อคิดเห็นจากกลุ่มเครือข่ายแรงงาน เกี่ยวกับกรณีการปรับสูตรคำนวณบำนาญชราภาพ CARE (Comprehensive Aging Retirement Enhancement) ซึ่งเป็นประเด็นที่ได้รับความส",
       "path": "20_Posts/mol-care-pension-reform-network-20260803",
       "degree": 7
+    },
+    {
+      "id": "20_Posts/MOL-DLPW-aggregator-2026-12-29-four-day-new-year-break",
+      "title": "กระทรวงแรงงานขอนายจ้างพิจารณาหยุดต่อเนื่อง 4 วัน 31 ธ.ค.–3 ม.ค. พร้อมย้ำกติกาชั่วโมงขับรถ",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-29",
+      "case_id": "MOL-DLPW-aggregator-2026-12-29-four-day-new-year-break",
+      "crime_type": "สังคมและวัฒนธรรม",
+      "bureau": "กรมสวัสดิการและคุ้มครองแรงงาน",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กระทรวงแรงงาน",
+        "วันหยุดปีใหม่",
+        "คุ้มครองแรงงาน",
+        "ความปลอดภัยทางถนน",
+        "ชั่วโมงขับรถ"
+      ],
+      "excerpt": "กระทรวงแรงงานเรียกร้องให้นายจ้างและผู้ประกอบการพิจารณาให้ลูกจ้างหยุดต่อเนื่อง 4 วัน ตั้งแต่วันที่ 31 ธันวาคม 2569 ถึง 3 มกราคม 2570 เพื่อให้ลูกจ้างเดินทางกลับภูมิลำเนาในช่วงปีใหม่ พร้อมกระตุ้นการท่องเที่ยวและการใช้จ่ายภา",
+      "path": "20_Posts/MOL-DLPW-aggregator-2026-12-29-four-day-new-year-break",
+      "degree": 13
     },
     {
       "id": "20_Posts/mol-hongkong-careworker-20260618",
@@ -33084,6 +33204,30 @@
       "degree": 12
     },
     {
+      "id": "20_Posts/NESDC-aggregator-2026-12-29-inflation-target-2027",
+      "title": "ครม. คงกรอบเป้าหมายเงินเฟ้อทั่วไป 1–3% ต่อปี สำหรับปี 2570 และระยะปานกลาง มีผล 1 ม.ค. 2570",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-29",
+      "case_id": "NESDC-aggregator-2026-12-29-inflation-target-2027",
+      "crime_type": "เศรษฐกิจและการคลัง",
+      "bureau": "สภาพัฒน์ (NESDC)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "เป้าหมายเงินเฟ้อ",
+        "นโยบายการเงิน",
+        "กนง.",
+        "ธปท.",
+        "กระทรวงการคลัง",
+        "สภาพัฒน์"
+      ],
+      "excerpt": "คณะรัฐมนตรีมีมติเมื่อวันที่ 29 ธันวาคม 2569 เห็นชอบให้คงเป้าหมายของนโยบายการเงินด้านอัตราเงินเฟ้อทั่วไปไว้ที่ร้อยละ 1–3 ต่อปี สำหรับปี 2570 และระยะปานกลาง ตามข้อตกลงร่วมกันระหว่างคณะกรรมการนโยบายการเงิน (กนง.) กับรัฐมนตร",
+      "path": "20_Posts/NESDC-aggregator-2026-12-29-inflation-target-2027",
+      "degree": 13
+    },
+    {
       "id": "20_Posts/nesdc-invest-gdp-20260804",
       "title": "Thailand targets 30% investment share to push GDP growth beyond 3%",
       "kind": "case",
@@ -34018,6 +34162,30 @@
       "excerpt": "บริษัท ปตท. น้ำมันและการค้าปลีก จำกัด (มหาชน) หรือ OR เปิดเผยผลการดำเนินงานครึ่งปีแรก 2569 (1H/2569) มีรายได้จากการขายและให้บริการรวม 381,793 ล้านบาท เพิ่มขึ้น 32,205 ล้านบาท หรือ 9.2% เมื่อเทียบกับช่วงเดียวกันของปีก่อน ",
       "path": "20_Posts/or-h1-2026-revenue-381b",
       "degree": 9
+    },
+    {
+      "id": "20_Posts/OSMEP-aggregator-2026-12-29-thai-marketplace-5pct",
+      "title": "รัฐเปิดตลาดออนไลน์ไทย คิดค่าคอมมิชชัน 5% เปิดลงทะเบียนผู้ขาย 30 ธ.ค. 69 เริ่มขายเต็มรูปแบบ พ.ค. 70",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-29",
+      "case_id": "OSMEP-aggregator-2026-12-29-thai-marketplace-5pct",
+      "crime_type": "เศรษฐกิจและการคลัง",
+      "bureau": "สำนักงานส่งเสริมวิสาหกิจขนาดกลางและขนาดย่อม (สสว.)",
+      "area": "",
+      "status": "",
+      "tags": [
+        "สสว.",
+        "ตลาดออนไลน์",
+        "อีคอมเมิร์ซ",
+        "SME",
+        "ค่าคอมมิชชัน",
+        "ไลฟ์สตรีม"
+      ],
+      "excerpt": "นายนภินทร ศรีสรรพางค์ รัฐมนตรีประจำสำนักนายกรัฐมนตรี ประกาศเมื่อวันที่ 29 ธันวาคม 2569 ว่ารัฐบาลเตรียมเปิดตลาดออนไลน์ของไทยที่คิดค่าคอมมิชชันจากผู้ขายเพียงร้อยละ 5 เป็นทางเลือกต้นทุนต่ำแทนแพลตฟอร์มต่างประเทศ ซึ่งเป็นหนึ่",
+      "path": "20_Posts/OSMEP-aggregator-2026-12-29-thai-marketplace-5pct",
+      "degree": 13
     },
     {
       "id": "20_Posts/OSMEP-ryt9.com-2026-08-24-osmep-sme-one-id-8-agency-integration",
@@ -48786,7 +48954,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/sme",
-      "degree": 37
+      "degree": 39
     },
     {
       "id": "30_Entities/Sectors/sme_support",
@@ -48939,6 +49107,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/sme-และการเงิน",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/sme-และสตาร์ทอัป",
+      "title": "SME และสตาร์ทอัป",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/sme-และสตาร์ทอัป",
       "degree": 1
     },
     {
@@ -49721,7 +49906,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/กระทรวงแรงงาน",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "30_Entities/Sectors/กระทรวงอุตสาหกรรม",
@@ -49942,6 +50127,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ก่อสร้างและรับเหมา",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ก่อสร้างและอาคาร",
+      "title": "ก่อสร้างและอาคาร",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ก่อสร้างและอาคาร",
       "degree": 1
     },
     {
@@ -50231,7 +50433,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การเงิน",
-      "degree": 14
+      "degree": 17
     },
     {
       "id": "30_Entities/Sectors/การเงินการคลัง",
@@ -50741,7 +50943,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การลงทุน",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Sectors/การลงทุนต่างประเทศ",
@@ -50792,7 +50994,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การศึกษา",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Sectors/การศึกษาและฝึกอบรม",
@@ -50928,7 +51130,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตร",
-      "degree": 46
+      "degree": 47
     },
     {
       "id": "30_Entities/Sectors/เกษตร-ปศุสัตว์",
@@ -51285,7 +51487,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Sectors/ขนส่งสาธารณะ",
@@ -51710,7 +51912,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ความปลอดภัยสาธารณะ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/ความปลอดภัยอาหาร",
@@ -51897,7 +52099,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ค้าปลีก",
-      "degree": 17
+      "degree": 19
     },
     {
       "id": "30_Entities/Sectors/ค้าปลีกบริการ",
@@ -51982,6 +52184,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/คุ้มครองผู้บริโภคทางการเงิน",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/คุ้มครองแรงงาน",
+      "title": "คุ้มครองแรงงาน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/คุ้มครองแรงงาน",
       "degree": 1
     },
     {
@@ -52611,7 +52830,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ดิจิทัล",
-      "degree": 39
+      "degree": 40
     },
     {
       "id": "30_Entities/Sectors/ดิจิทัลไทยแลนด์",
@@ -52781,6 +53000,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ดิจิทัลเฮลท์",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ดีไซน์และอุตสาหกรรมสร้างสรรค์",
+      "title": "ดีไซน์และอุตสาหกรรมสร้างสรรค์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ดีไซน์และอุตสาหกรรมสร้างสรรค์",
       "degree": 1
     },
     {
@@ -53002,7 +53238,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ท่องเที่ยว",
-      "degree": 34
+      "degree": 36
     },
     {
       "id": "30_Entities/Sectors/ท่องเที่ยวชุมชน",
@@ -53308,7 +53544,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เทคโนโลยี",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/เทคโนโลยี-ai",
@@ -53529,7 +53765,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ธนาคาร",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/ธนาคารและการเงิน",
@@ -53597,7 +53833,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/นโยบายการเงิน",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Sectors/นโยบายเกษตร",
@@ -53852,7 +54088,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/บริการ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/บริการดิจิทัล",
@@ -53904,6 +54140,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/บริการภาครัฐดิจิทัล",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Sectors/บริการและสถานบันเทิง",
+      "title": "บริการและสถานบันเทิง",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/บริการและสถานบันเทิง",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/บริการวิชาชีพ",
@@ -54107,7 +54360,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ประกันภัย",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Sectors/ประกันภัยไซเบอร์",
@@ -54617,7 +54870,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงาน",
-      "degree": 48
+      "degree": 50
     },
     {
       "id": "30_Entities/Sectors/พลังงานชีวภาพ",
@@ -54974,7 +55227,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ภาครัฐ",
-      "degree": 18
+      "degree": 19
     },
     {
       "id": "30_Entities/Sectors/ภาครัฐดิจิทัล",
@@ -55739,7 +55992,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ยานยนต์",
-      "degree": 20
+      "degree": 21
     },
     {
       "id": "30_Entities/Sectors/ยานยนต์ไฟฟ้า",
@@ -55824,6 +56077,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ยาและวัคซีน",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ยาและสาธารณสุข",
+      "title": "ยาและสาธารณสุข",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ยาและสาธารณสุข",
       "degree": 1
     },
     {
@@ -56538,7 +56808,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โลจิสติกส์",
-      "degree": 35
+      "degree": 36
     },
     {
       "id": "30_Entities/Sectors/โลจิสติกส์ชายแดน",
@@ -57371,7 +57641,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สาธารณสุข",
-      "degree": 27
+      "degree": 28
     },
     {
       "id": "30_Entities/Sectors/สาธารณสุขดิจิทัล",
@@ -58136,7 +58406,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อสังหาริมทรัพย์",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Sectors/อสังหาริมทรัพย์สำนักงาน",
@@ -58289,7 +58559,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อิเล็กทรอนิกส์",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Sectors/อิเล็กทรอนิกส์อัจฉริยะ",
@@ -58323,7 +58593,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/อีคอมเมิร์ซ",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/อีคอมเมิร์ซและค้าปลีก",
@@ -60227,7 +60497,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ai",
-      "degree": 101
+      "degree": 102
     },
     {
       "id": "30_Entities/Tags/ai-2026",
@@ -80491,7 +80761,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/sme",
-      "degree": 34
+      "degree": 36
     },
     {
       "id": "30_Entities/Tags/sme_support",
@@ -84965,6 +85235,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/wipo",
+      "title": "WIPO",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/wipo",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/wisdom-valley",
       "title": "Wisdom Valley",
       "kind": "entity",
@@ -86033,7 +86320,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กนง.",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/กนอ",
@@ -86594,7 +86881,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรม-ปภ.",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/กรมการกงสุล",
@@ -88073,7 +88360,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงการคลัง",
-      "degree": 49
+      "degree": 50
     },
     {
       "id": "30_Entities/Tags/กระทรวงการคลัง-(สำนักงานเศรษฐกิจการคลัง)",
@@ -88464,7 +88751,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงแรงงาน",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "30_Entities/Tags/กระทรวงวัฒนธรรม",
@@ -92918,7 +93205,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ขาดดุลการคลัง",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ขาดดุลการค้า",
@@ -95216,6 +95503,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ความตกลงเฮก",
+      "title": "ความตกลงเฮก",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ความตกลงเฮก",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ความต่อเนื่องทางธุรกิจ",
       "title": "ความต่อเนื่องทางธุรกิจ",
       "kind": "entity",
@@ -95298,7 +95602,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ความปลอดภัยทางถนน",
-      "degree": 6
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/ความปลอดภัยทางรังสี",
@@ -96148,7 +96452,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ค่าคอมมิชชัน",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ค่าเงินบาท",
@@ -97120,6 +97424,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/คุ้มครองแรงงาน",
+      "title": "คุ้มครองแรงงาน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/คุ้มครองแรงงาน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/คุมประพฤติ",
       "title": "คุมประพฤติ",
       "kind": "entity",
@@ -97984,7 +98305,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/งบประมาณ",
-      "degree": 17
+      "degree": 18
     },
     {
       "id": "30_Entities/Tags/งบประมาณ-2027",
@@ -98427,6 +98748,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/เงินบริจาค",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/เงินบาท",
+      "title": "เงินบาท",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เงินบาท",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/เงินบำนาญ",
@@ -99769,6 +100107,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ชั่วคราว",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ชั่วโมงขับรถ",
+      "title": "ชั่วโมงขับรถ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ชั่วโมงขับรถ",
       "degree": 1
     },
     {
@@ -102611,6 +102966,23 @@
       "degree": 8
     },
     {
+      "id": "30_Entities/Tags/ตลาดออนไลน์",
+      "title": "ตลาดออนไลน์",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ตลาดออนไลน์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ตลาดอินเดีย",
       "title": "ตลาดอินเดีย",
       "kind": "entity",
@@ -103390,7 +103762,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ทรัพย์สินทางปัญญา",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/ทรัพยากรสัตว์น้ำ",
@@ -103577,7 +103949,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ท่องเที่ยว",
-      "degree": 40
+      "degree": 41
     },
     {
       "id": "30_Entities/Tags/ท่องเที่ยวชุมชน",
@@ -105821,7 +106193,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ธปท.",
-      "degree": 48
+      "degree": 50
     },
     {
       "id": "30_Entities/Tags/ธรรมศาสตร์",
@@ -106314,7 +106686,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/นโยบายการเงิน",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/นโยบายการท่องเที่ยว",
@@ -111669,7 +112041,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ปีใหม่-2570",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Tags/ปุ๋ย",
@@ -111806,6 +112178,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/เป๋าตัง",
       "degree": 6
+    },
+    {
+      "id": "30_Entities/Tags/เป้าหมายเงินเฟ้อ",
+      "title": "เป้าหมายเงินเฟ้อ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เป้าหมายเงินเฟ้อ",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/เปิดด่าน",
@@ -112689,7 +113078,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แผนการคลังระยะปานกลาง",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/แผนที่เสี่ยง-3-สี",
@@ -113539,6 +113928,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/พ.ร.บ.ส่งเสริมความสงบสุข",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/พ.ร.บ.สิทธิบัตร",
+      "title": "พ.ร.บ.สิทธิบัตร",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/พ.ร.บ.สิทธิบัตร",
       "degree": 1
     },
     {
@@ -114441,6 +114847,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/พลังงานหมุนเวียน",
       "degree": 3
+    },
+    {
+      "id": "30_Entities/Tags/พลุประทัด",
+      "title": "พลุประทัด",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/พลุประทัด",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/พหุภาคี",
@@ -118180,7 +118603,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/มาตรา-28",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/มาตรา-301",
@@ -123334,6 +123757,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/ลดรายจ่ายประจำ",
+      "title": "ลดรายจ่ายประจำ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ลดรายจ่ายประจำ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ลดหย่อนภาษี",
       "title": "ลดหย่อนภาษี",
       "kind": "entity",
@@ -124011,6 +124451,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ไลน์แมน",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ไลฟ์สตรีม",
+      "title": "ไลฟ์สตรีม",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ไลฟ์สตรีม",
       "degree": 1
     },
     {
@@ -124692,6 +125149,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/วันหยุด",
       "degree": 3
+    },
+    {
+      "id": "30_Entities/Tags/วันหยุดปีใหม่",
+      "title": "วันหยุดปีใหม่",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/วันหยุดปีใหม่",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/วันหยุดพิเศษ-16-ธันวาคม",
@@ -126306,7 +126780,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เศรษฐกิจไทย",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/เศรษฐกิจนอกระบบ",
@@ -126816,7 +127290,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ส่งออก",
-      "degree": 41
+      "degree": 42
     },
     {
       "id": "30_Entities/Tags/ส่งออกข้าว",
@@ -128057,7 +128531,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สภาพัฒน์",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Tags/สภามหาวิทยาลัย",
@@ -128992,7 +129466,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สศค.",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Tags/สศช",
@@ -129094,7 +129568,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สสว.",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/สสวท",
@@ -131016,6 +131490,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/สิทธินักเรียน",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/สิทธิบัตรการออกแบบ",
+      "title": "สิทธิบัตรการออกแบบ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/สิทธิบัตรการออกแบบ",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/สิทธิประโยชน์",
@@ -133480,7 +133971,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อนุทิน",
-      "degree": 47
+      "degree": 48
     },
     {
       "id": "30_Entities/Tags/อนุทิน-ชาญวีรกูล",
@@ -134212,6 +134703,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/ออสเตรเลีย",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/อัคคีภัย",
+      "title": "อัคคีภัย",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/อัคคีภัย",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/อัครวัฒน์-พงศ์ธนาชลิตกุล",
@@ -135129,7 +135637,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อีคอมเมิร์ซ",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/อีมาร์เก็ตเพลส",
@@ -136013,7 +136521,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เอลนีโญ",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/เอสเอ็มอี",
@@ -136982,7 +137490,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/กฎหมายและการเมือง",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Topics/กฎหมายและการออมเพื่อการเกษียณ",
@@ -154458,7 +154966,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการคลัง",
-      "degree": 24
+      "degree": 28
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการค้า",
@@ -155512,7 +156020,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/สังคมและวัฒนธรรม",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Topics/สังคมและสวัสดิการ",
@@ -156192,7 +156700,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/สิ่งแวดล้อมและภัยพิบัติ",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Topics/สิ่งแวดล้อมและมลพิษ",
@@ -158708,7 +159216,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรม-ปภ.",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Units/กรม-ปภ.-(ddpm)",
@@ -159439,7 +159947,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมทรัพย์สินทางปัญญา",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Units/กรมทรัพย์สินทางปัญญา-(dip)",
@@ -160255,6 +160763,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมสรรพากร-(rd)",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Units/กรมสวัสดิการและคุ้มครองแรงงาน",
+      "title": "กรมสวัสดิการและคุ้มครองแรงงาน",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/กรมสวัสดิการและคุ้มครองแรงงาน",
       "degree": 1
     },
     {
@@ -163995,7 +164520,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/ธนาคารแห่งประเทศไทย",
-      "degree": 39
+      "degree": 40
     },
     {
       "id": "30_Entities/Units/ธนาคารแห่งประเทศไทย-(bot)-—-คณะกรรมการนโยบายการเงิน-(กนง.)",
@@ -165713,6 +166238,23 @@
       "excerpt": "",
       "path": "30_Entities/Units/สภาผู้แทนราษฎร",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Units/สภาพัฒน์-(nesdc)",
+      "title": "สภาพัฒน์ (NESDC)",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/สภาพัฒน์-(nesdc)",
+      "degree": 1
     },
     {
       "id": "30_Entities/Units/สภาพัฒน์-nesdc",
@@ -167514,7 +168056,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สำนักงานเศรษฐกิจการคลัง",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Units/สำนักงานเศรษฐกิจการคลัง-(สศค.)",
@@ -167616,7 +168158,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สำนักงานส่งเสริมวิสาหกิจขนาดกลางและขนาดย่อม-(สสว.)",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Units/สำนักงานส่งเสริมเศรษฐกิจดิจิทัล",
@@ -249216,6 +249758,466 @@
       "source": "20_Posts/BMA-aggregator-2026-12-28-king-taksin-258th-anniversary",
       "target": "30_Entities/Tags/พิธีสำคัญ",
       "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-29-inflation-target-2027",
+      "target": "30_Entities/Units/สภาพัฒน์-(nesdc)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-29-inflation-target-2027",
+      "target": "30_Entities/Topics/เศรษฐกิจและการคลัง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-29-inflation-target-2027",
+      "target": "30_Entities/Tags/เป้าหมายเงินเฟ้อ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-29-inflation-target-2027",
+      "target": "30_Entities/Tags/นโยบายการเงิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-29-inflation-target-2027",
+      "target": "30_Entities/Tags/กนง.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-29-inflation-target-2027",
+      "target": "30_Entities/Tags/ธปท.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-29-inflation-target-2027",
+      "target": "30_Entities/Tags/กระทรวงการคลัง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-29-inflation-target-2027",
+      "target": "30_Entities/Tags/สภาพัฒน์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-29-inflation-target-2027",
+      "target": "30_Entities/Sectors/การเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-29-inflation-target-2027",
+      "target": "30_Entities/Sectors/ธนาคาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-29-inflation-target-2027",
+      "target": "30_Entities/Sectors/การลงทุน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-29-inflation-target-2027",
+      "target": "30_Entities/Sectors/พลังงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NESDC-aggregator-2026-12-29-inflation-target-2027",
+      "target": "30_Entities/Sectors/นโยบายการเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2026-12-29-patent-act-amendment-hague",
+      "target": "30_Entities/Units/กรมทรัพย์สินทางปัญญา",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2026-12-29-patent-act-amendment-hague",
+      "target": "30_Entities/Topics/กฎหมายและการเมือง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2026-12-29-patent-act-amendment-hague",
+      "target": "30_Entities/Tags/พ.ร.บ.สิทธิบัตร",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2026-12-29-patent-act-amendment-hague",
+      "target": "30_Entities/Tags/ทรัพย์สินทางปัญญา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2026-12-29-patent-act-amendment-hague",
+      "target": "30_Entities/Tags/ความตกลงเฮก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2026-12-29-patent-act-amendment-hague",
+      "target": "30_Entities/Tags/wipo",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2026-12-29-patent-act-amendment-hague",
+      "target": "30_Entities/Tags/สิทธิบัตรการออกแบบ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2026-12-29-patent-act-amendment-hague",
+      "target": "30_Entities/Tags/sme",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2026-12-29-patent-act-amendment-hague",
+      "target": "30_Entities/Sectors/ดีไซน์และอุตสาหกรรมสร้างสรรค์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2026-12-29-patent-act-amendment-hague",
+      "target": "30_Entities/Sectors/เทคโนโลยี",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2026-12-29-patent-act-amendment-hague",
+      "target": "30_Entities/Sectors/ยาและสาธารณสุข",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2026-12-29-patent-act-amendment-hague",
+      "target": "30_Entities/Sectors/sme-และสตาร์ทอัป",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2026-12-29-patent-act-amendment-hague",
+      "target": "30_Entities/Sectors/sme",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/OSMEP-aggregator-2026-12-29-thai-marketplace-5pct",
+      "target": "30_Entities/Units/สำนักงานส่งเสริมวิสาหกิจขนาดกลางและขนาดย่อม-(สสว.)",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/OSMEP-aggregator-2026-12-29-thai-marketplace-5pct",
+      "target": "30_Entities/Topics/เศรษฐกิจและการคลัง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/OSMEP-aggregator-2026-12-29-thai-marketplace-5pct",
+      "target": "30_Entities/Tags/สสว.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/OSMEP-aggregator-2026-12-29-thai-marketplace-5pct",
+      "target": "30_Entities/Tags/ตลาดออนไลน์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/OSMEP-aggregator-2026-12-29-thai-marketplace-5pct",
+      "target": "30_Entities/Tags/อีคอมเมิร์ซ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/OSMEP-aggregator-2026-12-29-thai-marketplace-5pct",
+      "target": "30_Entities/Tags/sme",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/OSMEP-aggregator-2026-12-29-thai-marketplace-5pct",
+      "target": "30_Entities/Tags/ค่าคอมมิชชัน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/OSMEP-aggregator-2026-12-29-thai-marketplace-5pct",
+      "target": "30_Entities/Tags/ไลฟ์สตรีม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/OSMEP-aggregator-2026-12-29-thai-marketplace-5pct",
+      "target": "30_Entities/Sectors/อีคอมเมิร์ซ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/OSMEP-aggregator-2026-12-29-thai-marketplace-5pct",
+      "target": "30_Entities/Sectors/sme",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/OSMEP-aggregator-2026-12-29-thai-marketplace-5pct",
+      "target": "30_Entities/Sectors/ค้าปลีก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/OSMEP-aggregator-2026-12-29-thai-marketplace-5pct",
+      "target": "30_Entities/Sectors/โลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/OSMEP-aggregator-2026-12-29-thai-marketplace-5pct",
+      "target": "30_Entities/Sectors/ดิจิทัล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-29-six-areas-spending-cuts-2028-31",
+      "target": "30_Entities/Units/สำนักงานเศรษฐกิจการคลัง",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-29-six-areas-spending-cuts-2028-31",
+      "target": "30_Entities/Topics/เศรษฐกิจและการคลัง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-29-six-areas-spending-cuts-2028-31",
+      "target": "30_Entities/Tags/แผนการคลังระยะปานกลาง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-29-six-areas-spending-cuts-2028-31",
+      "target": "30_Entities/Tags/ลดรายจ่ายประจำ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-29-six-areas-spending-cuts-2028-31",
+      "target": "30_Entities/Tags/สศค.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-29-six-areas-spending-cuts-2028-31",
+      "target": "30_Entities/Tags/งบประมาณ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-29-six-areas-spending-cuts-2028-31",
+      "target": "30_Entities/Tags/ขาดดุลการคลัง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-29-six-areas-spending-cuts-2028-31",
+      "target": "30_Entities/Tags/มาตรา-28",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-29-six-areas-spending-cuts-2028-31",
+      "target": "30_Entities/Sectors/การเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-29-six-areas-spending-cuts-2028-31",
+      "target": "30_Entities/Sectors/การศึกษา",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-29-six-areas-spending-cuts-2028-31",
+      "target": "30_Entities/Sectors/สาธารณสุข",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-29-six-areas-spending-cuts-2028-31",
+      "target": "30_Entities/Sectors/พลังงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-29-six-areas-spending-cuts-2028-31",
+      "target": "30_Entities/Sectors/ภาครัฐ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOL-DLPW-aggregator-2026-12-29-four-day-new-year-break",
+      "target": "30_Entities/Units/กรมสวัสดิการและคุ้มครองแรงงาน",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOL-DLPW-aggregator-2026-12-29-four-day-new-year-break",
+      "target": "30_Entities/Topics/สังคมและวัฒนธรรม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOL-DLPW-aggregator-2026-12-29-four-day-new-year-break",
+      "target": "30_Entities/Tags/กระทรวงแรงงาน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOL-DLPW-aggregator-2026-12-29-four-day-new-year-break",
+      "target": "30_Entities/Tags/วันหยุดปีใหม่",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOL-DLPW-aggregator-2026-12-29-four-day-new-year-break",
+      "target": "30_Entities/Tags/คุ้มครองแรงงาน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOL-DLPW-aggregator-2026-12-29-four-day-new-year-break",
+      "target": "30_Entities/Tags/ความปลอดภัยทางถนน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOL-DLPW-aggregator-2026-12-29-four-day-new-year-break",
+      "target": "30_Entities/Tags/ชั่วโมงขับรถ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOL-DLPW-aggregator-2026-12-29-four-day-new-year-break",
+      "target": "30_Entities/Sectors/ท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOL-DLPW-aggregator-2026-12-29-four-day-new-year-break",
+      "target": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOL-DLPW-aggregator-2026-12-29-four-day-new-year-break",
+      "target": "30_Entities/Sectors/ค้าปลีก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOL-DLPW-aggregator-2026-12-29-four-day-new-year-break",
+      "target": "30_Entities/Sectors/บริการ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOL-DLPW-aggregator-2026-12-29-four-day-new-year-break",
+      "target": "30_Entities/Sectors/กระทรวงแรงงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOL-DLPW-aggregator-2026-12-29-four-day-new-year-break",
+      "target": "30_Entities/Sectors/คุ้มครองแรงงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-29-new-year-fire-safety-alert",
+      "target": "30_Entities/Units/กรม-ปภ.",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-29-new-year-fire-safety-alert",
+      "target": "30_Entities/Topics/สิ่งแวดล้อมและภัยพิบัติ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-29-new-year-fire-safety-alert",
+      "target": "30_Entities/Tags/กรม-ปภ.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-29-new-year-fire-safety-alert",
+      "target": "30_Entities/Tags/ปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-29-new-year-fire-safety-alert",
+      "target": "30_Entities/Tags/อัคคีภัย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-29-new-year-fire-safety-alert",
+      "target": "30_Entities/Tags/ความปลอดภัยทางถนน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-29-new-year-fire-safety-alert",
+      "target": "30_Entities/Tags/พลุประทัด",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-29-new-year-fire-safety-alert",
+      "target": "30_Entities/Tags/อนุทิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-29-new-year-fire-safety-alert",
+      "target": "30_Entities/Sectors/บริการและสถานบันเทิง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-29-new-year-fire-safety-alert",
+      "target": "30_Entities/Sectors/ก่อสร้างและอาคาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-29-new-year-fire-safety-alert",
+      "target": "30_Entities/Sectors/ประกันภัย",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-29-new-year-fire-safety-alert",
+      "target": "30_Entities/Sectors/ความปลอดภัยสาธารณะ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-29-economy-nov-2026-improves",
+      "target": "30_Entities/Units/ธนาคารแห่งประเทศไทย",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-29-economy-nov-2026-improves",
+      "target": "30_Entities/Topics/เศรษฐกิจและการคลัง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-29-economy-nov-2026-improves",
+      "target": "30_Entities/Tags/ธปท.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-29-economy-nov-2026-improves",
+      "target": "30_Entities/Tags/เศรษฐกิจไทย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-29-economy-nov-2026-improves",
+      "target": "30_Entities/Tags/ส่งออก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-29-economy-nov-2026-improves",
+      "target": "30_Entities/Tags/ai",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-29-economy-nov-2026-improves",
+      "target": "30_Entities/Tags/ท่องเที่ยว",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-29-economy-nov-2026-improves",
+      "target": "30_Entities/Tags/เงินบาท",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-29-economy-nov-2026-improves",
+      "target": "30_Entities/Tags/เอลนีโญ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-29-economy-nov-2026-improves",
+      "target": "30_Entities/Sectors/อิเล็กทรอนิกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-29-economy-nov-2026-improves",
+      "target": "30_Entities/Sectors/ยานยนต์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-29-economy-nov-2026-improves",
+      "target": "30_Entities/Sectors/ท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-29-economy-nov-2026-improves",
+      "target": "30_Entities/Sectors/เกษตร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-29-economy-nov-2026-improves",
+      "target": "30_Entities/Sectors/อสังหาริมทรัพย์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-29-economy-nov-2026-improves",
+      "target": "30_Entities/Sectors/การเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
 }
