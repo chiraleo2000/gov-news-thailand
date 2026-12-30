@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-29T13:00:07.169Z",
+  "generated_at": "2026-12-30T11:00:05.332Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 9217,
-    "edges": 16272,
+    "nodes": 9238,
+    "edges": 16336,
     "unresolved": 0,
     "by_kind": {
-      "case": 2095,
-      "entity": 7122
+      "case": 2100,
+      "entity": 7138
     },
     "by_entity_group": {
-      "ภาคส่วน": 661,
-      "แท็ก": 4585,
-      "หมวด": 1212,
+      "ภาคส่วน": 667,
+      "แท็ก": 4594,
+      "หมวด": 1213,
       "หน่วย": 664
     },
     "by_label": {
-      "เผยแพร่โดย": 2068,
-      "อยู่ในหมวด": 2082,
-      "แท็ก": 10200,
-      "เกี่ยวข้องกับภาคส่วน": 1922
+      "เผยแพร่โดย": 2073,
+      "อยู่ในหมวด": 2087,
+      "แท็ก": 10229,
+      "เกี่ยวข้องกับภาคส่วน": 1947
     }
   },
   "unresolved_samples": [],
@@ -6053,6 +6053,30 @@
       "degree": 15
     },
     {
+      "id": "20_Posts/BOT-aggregator-2026-12-30-record-current-account-deficit-nov",
+      "title": "ธปท. เผยดุลบัญชีเดินสะพัดเดือน พ.ย. ขาดดุลสูงสุดเป็นประวัติการณ์ 7.5 พันล้านดอลลาร์ สะท้อนวัฏจักรลงทุนศูนย์ข้อมูล",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-30",
+      "case_id": "BOT-aggregator-2026-12-30-record-current-account-deficit-nov",
+      "crime_type": "เศรษฐกิจและการคลัง",
+      "bureau": "ธนาคารแห่งประเทศไทย",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ดุลบัญชีเดินสะพัด",
+        "ธปท.",
+        "ศูนย์ข้อมูล",
+        "ค่าเงินบาท",
+        "อัตราดอกเบี้ย",
+        "ส่งออก"
+      ],
+      "excerpt": "ธนาคารแห่งประเทศไทย (ธปท.) แถลงข้อมูลเศรษฐกิจเดือนพฤศจิกายน 2569 เมื่อวันที่ 29 ธันวาคม โดยระบุว่าดุลบัญชีเดินสะพัดขาดดุล 7.5 พันล้านดอลลาร์สหรัฐ ซึ่งเป็นการขาดดุลสูงสุดเป็นประวัติการณ์ ผู้ช่วยผู้ว่าการ ธปท. ชี้แจงว่าตัว",
+      "path": "20_Posts/BOT-aggregator-2026-12-30-record-current-account-deficit-nov",
+      "degree": 12
+    },
+    {
       "id": "20_Posts/bot-baht-stability-2026-06-18-a1b2c3d4",
       "title": "ธปท. ยืนยันเงินบาทมีเสถียรภาพ แม้แรงกดดันจากสงครามสหรัฐ-อิหร่าน",
       "kind": "case",
@@ -9332,6 +9356,30 @@
       ],
       "excerpt": "กรมป้องกันและบรรเทาสาธารณภัย (ปภ.) แถลงเมื่อวันที่ 29 ธันวาคม 2569 ว่าหน่วยงานทั่วประเทศอยู่ในสถานะเฝ้าระวังสูงสุดเพื่อบังคับใช้มาตรการป้องกันอัคคีภัยและความปลอดภัยทางถนนตลอดช่วงปีใหม่ 2570 ตามข้อสั่งการของนายอนุทิน ชาญว",
       "path": "20_Posts/DDPM-aggregator-2026-12-29-new-year-fire-safety-alert",
+      "degree": 12
+    },
+    {
+      "id": "20_Posts/DDPM-aggregator-2026-12-30-new-year-day1-road-crashes",
+      "title": "เจ็ดวันอันตรายปีใหม่ วันแรกเกิดอุบัติเหตุ 161 ครั้ง เสียชีวิต 22 ราย บาดเจ็บ 158 ราย สาเหตุหลักขับเร็ว",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-30",
+      "case_id": "DDPM-aggregator-2026-12-30-new-year-day1-road-crashes",
+      "crime_type": "ความปลอดภัยสาธารณะ",
+      "bureau": "กรม ปภ.",
+      "area": "",
+      "status": "",
+      "tags": [
+        "เจ็ดวันอันตราย",
+        "ความปลอดภัยทางถนน",
+        "กรม ปภ.",
+        "ขับเร็ว",
+        "รถจักรยานยนต์",
+        "มอเตอร์เวย์"
+      ],
+      "excerpt": "ศูนย์อำนวยการความปลอดภัยทางถนนรายงานสถิติอุบัติเหตุวันแรกของการรณรงค์ \"เจ็ดวันอันตราย\" ช่วงปีใหม่ 2570 เมื่อวันอังคารที่ 29 ธันวาคม 2569 พบอุบัติเหตุทางถนนรวม 161 ครั้ง มีผู้เสียชีวิต 22 ราย และบาดเจ็บ 158 ราย โดยสาเหตุห",
+      "path": "20_Posts/DDPM-aggregator-2026-12-30-new-year-day1-road-crashes",
       "degree": 12
     },
     {
@@ -16260,6 +16308,30 @@
       ],
       "excerpt": "กระทรวงการคลังกำหนดเป้าหมายลดรายจ่ายที่ไม่จำเป็นใน 6 ด้าน ภายใต้แผนการคลังระยะปานกลาง พ.ศ. 2571–2574 ตามที่นายวินิจ วิเศษสุวรรณภูมิ ผู้อำนวยการสำนักงานเศรษฐกิจการคลัง (สศค.) และโฆษกกระทรวงการคลัง ให้ข้อมูลเมื่อวันที่ 29 ",
       "path": "20_Posts/FPO-aggregator-2026-12-29-six-areas-spending-cuts-2028-31",
+      "degree": 13
+    },
+    {
+      "id": "20_Posts/FPO-aggregator-2026-12-30-investment-target-21pct",
+      "title": "รัฐบาลปรับเป้าสัดส่วนรายจ่ายลงทุนขั้นต่ำเป็น 21% ของงบประมาณ ภายใต้แผนการคลังระยะปานกลาง 2571–2574",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-30",
+      "case_id": "FPO-aggregator-2026-12-30-investment-target-21pct",
+      "crime_type": "เศรษฐกิจและการคลัง",
+      "bureau": "สำนักงานเศรษฐกิจการคลัง",
+      "area": "",
+      "status": "",
+      "tags": [
+        "รายจ่ายลงทุน",
+        "แผนการคลังระยะปานกลาง",
+        "งบประมาณ 2571",
+        "รัฐวิสาหกิจ",
+        "อปท.",
+        "PPP Fast Track"
+      ],
+      "excerpt": "รัฐบาลปรับเพิ่มเป้าหมายรายจ่ายลงทุนขั้นต่ำเป็นร้อยละ 21 ของงบประมาณรายจ่ายประจำปี สูงขึ้นหนึ่งจุดจากเป้าหมายเดิมร้อยละ 20 ภายใต้แผนการคลังระยะปานกลางปีงบประมาณ 2571–2574 โดยมีเป้าหมายกระตุ้นเศรษฐกิจและเร่งการสร้างโครงสร้",
+      "path": "20_Posts/FPO-aggregator-2026-12-30-investment-target-21pct",
       "degree": 13
     },
     {
@@ -27530,6 +27602,29 @@
       "degree": 13
     },
     {
+      "id": "20_Posts/MOL-DOE-aggregator-2026-12-30-migrant-workers-extension-2029",
+      "title": "ครม. ขยายเวลาให้แรงงานข้ามชาติจากลาว เมียนมา เวียดนาม กว่า 2.37 ล้านคน อยู่และทำงานต่อได้ถึง 13 ก.พ. 2572",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-30",
+      "case_id": "MOL-DOE-aggregator-2026-12-30-migrant-workers-extension-2029",
+      "crime_type": "แรงงานและการจ้างงาน",
+      "bureau": "กรมการจัดหางาน",
+      "area": "",
+      "status": "",
+      "tags": [
+        "แรงงานข้ามชาติ",
+        "กรมการจัดหางาน",
+        "ใบอนุญาตทำงาน",
+        "ครม.",
+        "ขาดแคลนแรงงาน"
+      ],
+      "excerpt": "คณะรัฐมนตรีมีมติเมื่อวันที่ 29 ธันวาคม 2569 ให้แรงงานข้ามชาติสัญชาติลาว เมียนมา และเวียดนาม กว่า 2.37 ล้านคน อยู่และทำงานในประเทศไทยต่อไปได้จนถึงวันที่ 13 กุมภาพันธ์ 2572 โดยต้องปฏิบัติตามเงื่อนไขการต่ออายุใบอนุญาตทำงาน ",
+      "path": "20_Posts/MOL-DOE-aggregator-2026-12-30-migrant-workers-extension-2029",
+      "degree": 14
+    },
+    {
       "id": "20_Posts/mol-hongkong-careworker-20260618",
       "title": "สนร. ฮ่องกง หารือร่วม Bell and Road และกรมแรงงานฮ่องกง เพื่อหาแนวทางความร่วมมือเกี่ยวกับ Special Scheme to Import Care Workers for Residential Care Home และ Pilot scheme for Admission of Foreign Domestic Carers",
       "kind": "case",
@@ -32702,6 +32797,30 @@
       "excerpt": "ความขัดแย้งภายในคณะกรรมการ กสทช. ขยายวงจากประเด็นอำนาจของประธานไปสู่การทำงานของสำนักงาน กสทช. โดยเมื่อวันที่ 24 พฤศจิกายน 2569 ผู้รักษาการในตำแหน่งระดับสูงของสำนักงานได้แจ้งคำสั่งของประธานที่ถูกโต้แย้งสถานะ ห้ามพนักงานเข",
       "path": "20_Posts/NBTC-aggregator-2026-11-26-nbtc-board-dispute-office-paralysed-nov26",
       "degree": 9
+    },
+    {
+      "id": "20_Posts/NBTC-aggregator-2026-12-30-digital-tv-spectrum-roadmap-cband-exit",
+      "title": "กสทช. สั่งทำกรอบและกำหนดเวลาจัดสรรคลื่นทีวีดิจิทัลภายในไตรมาส 4 ปี 2570 พร้อมเห็นชอบหลักการยุติ C-Band ปี 2572",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-30",
+      "case_id": "NBTC-aggregator-2026-12-30-digital-tv-spectrum-roadmap-cband-exit",
+      "crime_type": "โทรคมนาคมและการกระจายเสียง",
+      "bureau": "กสทช.",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กสทช.",
+        "คลื่นความถี่",
+        "ทีวีดิจิทัล",
+        "C-Band",
+        "3.5 GHz",
+        "ดาวเทียม"
+      ],
+      "excerpt": "คณะกรรมการกิจการกระจายเสียง กิจการโทรทัศน์ และกิจการโทรคมนาคมแห่งชาติ (กสทช.) มีมติมอบหมายสำนักงานจัดทำกรอบและกำหนดเวลาการจัดสรรคลื่นความถี่สำหรับโทรทัศน์ดิจิทัลภาคพื้นดินให้แล้วเสร็จภายในไตรมาส 4 ปี 2570 พร้อมกันนั้นได้",
+      "path": "20_Posts/NBTC-aggregator-2026-12-30-digital-tv-spectrum-roadmap-cband-exit",
+      "degree": 13
     },
     {
       "id": "20_Posts/nbtc-board-collapsed-sorn-2569-20260727",
@@ -50042,7 +50161,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ก่อสร้าง",
-      "degree": 13
+      "degree": 15
     },
     {
       "id": "30_Entities/Sectors/ก่อสร้าง-ซ่อมแซม",
@@ -50433,7 +50552,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การเงิน",
-      "degree": 17
+      "degree": 19
     },
     {
       "id": "30_Entities/Sectors/การเงินการคลัง",
@@ -50671,7 +50790,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การท่องเที่ยว",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Sectors/การท่องเที่ยวเชิงนิเวศ",
@@ -50858,6 +50977,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การปราบปรามยาเสพติด",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/การผลิต",
+      "title": "การผลิต",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/การผลิต",
       "degree": 1
     },
     {
@@ -51130,7 +51266,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตร",
-      "degree": 47
+      "degree": 48
     },
     {
       "id": "30_Entities/Sectors/เกษตร-ปศุสัตว์",
@@ -51487,7 +51623,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "30_Entities/Sectors/ขนส่งสาธารณะ",
@@ -51607,6 +51743,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/ข้อมูลสุขภาพ",
       "degree": 5
+    },
+    {
+      "id": "30_Entities/Sectors/ขาดแคลนแรงงาน",
+      "title": "ขาดแคลนแรงงาน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ขาดแคลนแรงงาน",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/ข้าว",
@@ -52320,7 +52473,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โครงสร้างพื้นฐาน",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/โครงสร้างพื้นฐานดิจิทัล",
@@ -52816,6 +52969,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/ดาวเทียม",
+      "title": "ดาวเทียม",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ดาวเทียม",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ดิจิทัล",
       "title": "ดิจิทัล",
       "kind": "entity",
@@ -53221,7 +53391,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ท้องถิ่น",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Sectors/ท่องเที่ยว",
@@ -53238,7 +53408,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ท่องเที่ยว",
-      "degree": 36
+      "degree": 37
     },
     {
       "id": "30_Entities/Sectors/ท่องเที่ยวชุมชน",
@@ -53510,7 +53680,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ทีวีดิจิทัล",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/ที่อยู่อาศัย",
@@ -53748,7 +53918,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โทรคมนาคม",
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "30_Entities/Sectors/ธนาคาร",
@@ -54088,7 +54258,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/บริการ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/บริการดิจิทัล",
@@ -54360,7 +54530,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ประกันภัย",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Sectors/ประกันภัยไซเบอร์",
@@ -54462,7 +54632,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ประมง",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Sectors/ปลัดกระทรวงเกษตร",
@@ -56434,7 +56604,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/รัฐวิสาหกิจ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/รัฐสภา",
@@ -56621,7 +56791,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/แรงงานข้ามชาติ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/แรงงานต่างด้าว",
@@ -57219,6 +57389,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/ศูนย์ข้อมูล-ดิจิทัล",
+      "title": "ศูนย์ข้อมูล/ดิจิทัล",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ศูนย์ข้อมูล-ดิจิทัล",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ศูนย์ดิจิทัลชุมชน",
       "title": "ศูนย์ดิจิทัลชุมชน",
       "kind": "entity",
@@ -57369,7 +57556,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ส่งออก",
-      "degree": 14
+      "degree": 15
     },
     {
       "id": "30_Entities/Sectors/ส่งออกไลฟ์สไตล์",
@@ -57641,7 +57828,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สาธารณสุข",
-      "degree": 28
+      "degree": 29
     },
     {
       "id": "30_Entities/Sectors/สาธารณสุขดิจิทัล",
@@ -58032,6 +58219,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สื่อ",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/สื่อและการกระจายเสียง",
+      "title": "สื่อและการกระจายเสียง",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/สื่อและการกระจายเสียง",
       "degree": 1
     },
     {
@@ -58987,6 +59191,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/อุปกรณ์รับสัญญาณ",
+      "title": "อุปกรณ์รับสัญญาณ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/อุปกรณ์รับสัญญาณ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/อุปโภคบริโภค",
       "title": "อุปโภคบริโภค",
       "kind": "entity",
@@ -59545,6 +59766,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/3,036-ครั้ง",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/3.5-ghz",
+      "title": "3.5 GHz",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/3.5-ghz",
       "degree": 1
     },
     {
@@ -63778,6 +64016,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/byd",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/c-band",
+      "title": "C-Band",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/c-band",
       "degree": 1
     },
     {
@@ -78214,6 +78469,23 @@
       "degree": 8
     },
     {
+      "id": "30_Entities/Tags/ppp-fast-track",
+      "title": "PPP Fast Track",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ppp-fast-track",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ppwr",
       "title": "PPWR",
       "kind": "entity",
@@ -86881,7 +87153,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรม-ปภ.",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/กรมการกงสุล",
@@ -87000,7 +87272,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมการจัดหางาน",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/กรมการท่องเที่ยว",
@@ -89227,7 +89499,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กสทช.",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Tags/กสศ",
@@ -93174,6 +93446,40 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ขับเร็ว",
+      "title": "ขับเร็ว",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ขับเร็ว",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ขาดแคลนแรงงาน",
+      "title": "ขาดแคลนแรงงาน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ขาดแคลนแรงงาน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ขาดดุล",
       "title": "ขาดดุล",
       "kind": "entity",
@@ -94956,7 +95262,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ครม.",
-      "degree": 83
+      "degree": 84
     },
     {
       "id": "30_Entities/Tags/ครม.-8-ธ.ค.",
@@ -95384,6 +95690,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/คลื่นความถี่",
+      "title": "คลื่นความถี่",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/คลื่นความถี่",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/คลื่นความถี่ดาวเทียม",
       "title": "คลื่นความถี่ดาวเทียม",
       "kind": "entity",
@@ -95602,7 +95925,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ความปลอดภัยทางถนน",
-      "degree": 8
+      "degree": 9
     },
     {
       "id": "30_Entities/Tags/ความปลอดภัยทางรังสี",
@@ -96469,7 +96792,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ค่าเงินบาท",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/ค่าจ้าง",
@@ -98373,7 +98696,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/งบประมาณ-2571",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/งบประมาณ2569",
@@ -99427,6 +99750,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/จุฬาฯ",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/เจ็ดวันอันตราย",
+      "title": "เจ็ดวันอันตราย",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เจ็ดวันอันตราย",
       "degree": 1
     },
     {
@@ -101790,7 +102130,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ดาวเทียม",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/ดาวเทียม-sentinel-1",
@@ -102131,6 +102471,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/ดุลการค้า",
       "degree": 5
+    },
+    {
+      "id": "30_Entities/Tags/ดุลบัญชีเดินสะพัด",
+      "title": "ดุลบัญชีเดินสะพัด",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ดุลบัญชีเดินสะพัด",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/ดูงาน",
@@ -104867,7 +105224,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ทีวีดิจิทัล",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ทีเส็บ",
@@ -106193,7 +106550,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ธปท.",
-      "degree": 50
+      "degree": 51
     },
     {
       "id": "30_Entities/Tags/ธรรมศาสตร์",
@@ -109933,7 +110290,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ใบอนุญาตทำงาน",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ไบโอดีเซล",
@@ -113078,7 +113435,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แผนการคลังระยะปานกลาง",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/แผนที่เสี่ยง-3-สี",
@@ -117991,7 +118348,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/มอเตอร์เวย์",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/มอเตอร์เวย์-m6",
@@ -120340,6 +120697,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/รถจักรยานยนต์",
+      "title": "รถจักรยานยนต์",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/รถจักรยานยนต์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/รถจักรยานยนต์ไฟฟ้า",
       "title": "รถจักรยานยนต์ไฟฟ้า",
       "kind": "entity",
@@ -121612,7 +121986,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รัฐวิสาหกิจ",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/รัฐสภา",
@@ -122275,7 +122649,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รายจ่ายลงทุน",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/รายได้",
@@ -122717,7 +123091,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แรงงานข้ามชาติ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/แรงงานต่างด้าว",
@@ -126423,7 +126797,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ศูนย์ข้อมูล",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/ศูนย์ข้อมูลน้ำแห่งชาติ",
@@ -127290,7 +127664,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ส่งออก",
-      "degree": 42
+      "degree": 43
     },
     {
       "id": "30_Entities/Tags/ส่งออกข้าว",
@@ -134158,7 +134532,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อปท.",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/อพยพ",
@@ -134787,7 +135161,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อัตราดอกเบี้ย",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/อัตราว่างงาน",
@@ -144851,7 +145225,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/ความปลอดภัยสาธารณะ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Topics/ความปลอดภัยออนไลน์และทักษะดิจิทัล",
@@ -148132,6 +148506,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/โทรคมนาคม-กำกับดูแล",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/โทรคมนาคมและการกระจายเสียง",
+      "title": "โทรคมนาคมและการกระจายเสียง",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/โทรคมนาคมและการกระจายเสียง",
       "degree": 1
     },
     {
@@ -153810,7 +154201,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/แรงงานและการจ้างงาน",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Topics/แรงงานและประกันสังคม",
@@ -154966,7 +155357,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/เศรษฐกิจและการคลัง",
-      "degree": 28
+      "degree": 30
     },
     {
       "id": "30_Entities/Topics/เศรษฐกิจและการค้า",
@@ -159216,7 +159607,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรม-ปภ.",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Units/กรม-ปภ.-(ddpm)",
@@ -159556,7 +159947,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมการจัดหางาน",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Units/กรมการปกครอง",
@@ -162582,7 +162973,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กสทช.",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Units/กองตรวจคนเข้าเมือง",
@@ -164520,7 +164911,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/ธนาคารแห่งประเทศไทย",
-      "degree": 40
+      "degree": 41
     },
     {
       "id": "30_Entities/Units/ธนาคารแห่งประเทศไทย-(bot)-—-คณะกรรมการนโยบายการเงิน-(กนง.)",
@@ -168056,7 +168447,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สำนักงานเศรษฐกิจการคลัง",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Units/สำนักงานเศรษฐกิจการคลัง-(สศค.)",
@@ -250217,6 +250608,326 @@
     {
       "source": "20_Posts/BOT-aggregator-2026-12-29-economy-nov-2026-improves",
       "target": "30_Entities/Sectors/การเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-30-investment-target-21pct",
+      "target": "30_Entities/Units/สำนักงานเศรษฐกิจการคลัง",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-30-investment-target-21pct",
+      "target": "30_Entities/Topics/เศรษฐกิจและการคลัง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-30-investment-target-21pct",
+      "target": "30_Entities/Tags/รายจ่ายลงทุน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-30-investment-target-21pct",
+      "target": "30_Entities/Tags/แผนการคลังระยะปานกลาง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-30-investment-target-21pct",
+      "target": "30_Entities/Tags/งบประมาณ-2571",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-30-investment-target-21pct",
+      "target": "30_Entities/Tags/รัฐวิสาหกิจ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-30-investment-target-21pct",
+      "target": "30_Entities/Tags/อปท.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-30-investment-target-21pct",
+      "target": "30_Entities/Tags/ppp-fast-track",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-30-investment-target-21pct",
+      "target": "30_Entities/Sectors/โครงสร้างพื้นฐาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-30-investment-target-21pct",
+      "target": "30_Entities/Sectors/ก่อสร้าง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-30-investment-target-21pct",
+      "target": "30_Entities/Sectors/การเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-30-investment-target-21pct",
+      "target": "30_Entities/Sectors/รัฐวิสาหกิจ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/FPO-aggregator-2026-12-30-investment-target-21pct",
+      "target": "30_Entities/Sectors/ท้องถิ่น",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-30-record-current-account-deficit-nov",
+      "target": "30_Entities/Units/ธนาคารแห่งประเทศไทย",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-30-record-current-account-deficit-nov",
+      "target": "30_Entities/Topics/เศรษฐกิจและการคลัง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-30-record-current-account-deficit-nov",
+      "target": "30_Entities/Tags/ดุลบัญชีเดินสะพัด",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-30-record-current-account-deficit-nov",
+      "target": "30_Entities/Tags/ธปท.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-30-record-current-account-deficit-nov",
+      "target": "30_Entities/Tags/ศูนย์ข้อมูล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-30-record-current-account-deficit-nov",
+      "target": "30_Entities/Tags/ค่าเงินบาท",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-30-record-current-account-deficit-nov",
+      "target": "30_Entities/Tags/อัตราดอกเบี้ย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-30-record-current-account-deficit-nov",
+      "target": "30_Entities/Tags/ส่งออก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-30-record-current-account-deficit-nov",
+      "target": "30_Entities/Sectors/การเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-30-record-current-account-deficit-nov",
+      "target": "30_Entities/Sectors/ศูนย์ข้อมูล-ดิจิทัล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-30-record-current-account-deficit-nov",
+      "target": "30_Entities/Sectors/ส่งออก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/BOT-aggregator-2026-12-30-record-current-account-deficit-nov",
+      "target": "30_Entities/Sectors/การท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-30-new-year-day1-road-crashes",
+      "target": "30_Entities/Units/กรม-ปภ.",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-30-new-year-day1-road-crashes",
+      "target": "30_Entities/Topics/ความปลอดภัยสาธารณะ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-30-new-year-day1-road-crashes",
+      "target": "30_Entities/Tags/เจ็ดวันอันตราย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-30-new-year-day1-road-crashes",
+      "target": "30_Entities/Tags/ความปลอดภัยทางถนน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-30-new-year-day1-road-crashes",
+      "target": "30_Entities/Tags/กรม-ปภ.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-30-new-year-day1-road-crashes",
+      "target": "30_Entities/Tags/ขับเร็ว",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-30-new-year-day1-road-crashes",
+      "target": "30_Entities/Tags/รถจักรยานยนต์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-30-new-year-day1-road-crashes",
+      "target": "30_Entities/Tags/มอเตอร์เวย์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-30-new-year-day1-road-crashes",
+      "target": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-30-new-year-day1-road-crashes",
+      "target": "30_Entities/Sectors/ประกันภัย",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-30-new-year-day1-road-crashes",
+      "target": "30_Entities/Sectors/สาธารณสุข",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-30-new-year-day1-road-crashes",
+      "target": "30_Entities/Sectors/ท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOL-DOE-aggregator-2026-12-30-migrant-workers-extension-2029",
+      "target": "30_Entities/Units/กรมการจัดหางาน",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOL-DOE-aggregator-2026-12-30-migrant-workers-extension-2029",
+      "target": "30_Entities/Topics/แรงงานและการจ้างงาน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOL-DOE-aggregator-2026-12-30-migrant-workers-extension-2029",
+      "target": "30_Entities/Tags/แรงงานข้ามชาติ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOL-DOE-aggregator-2026-12-30-migrant-workers-extension-2029",
+      "target": "30_Entities/Tags/กรมการจัดหางาน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOL-DOE-aggregator-2026-12-30-migrant-workers-extension-2029",
+      "target": "30_Entities/Tags/ใบอนุญาตทำงาน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOL-DOE-aggregator-2026-12-30-migrant-workers-extension-2029",
+      "target": "30_Entities/Tags/ครม.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOL-DOE-aggregator-2026-12-30-migrant-workers-extension-2029",
+      "target": "30_Entities/Tags/ขาดแคลนแรงงาน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOL-DOE-aggregator-2026-12-30-migrant-workers-extension-2029",
+      "target": "30_Entities/Sectors/การผลิต",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOL-DOE-aggregator-2026-12-30-migrant-workers-extension-2029",
+      "target": "30_Entities/Sectors/เกษตร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOL-DOE-aggregator-2026-12-30-migrant-workers-extension-2029",
+      "target": "30_Entities/Sectors/ก่อสร้าง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOL-DOE-aggregator-2026-12-30-migrant-workers-extension-2029",
+      "target": "30_Entities/Sectors/บริการ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOL-DOE-aggregator-2026-12-30-migrant-workers-extension-2029",
+      "target": "30_Entities/Sectors/ประมง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOL-DOE-aggregator-2026-12-30-migrant-workers-extension-2029",
+      "target": "30_Entities/Sectors/แรงงานข้ามชาติ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOL-DOE-aggregator-2026-12-30-migrant-workers-extension-2029",
+      "target": "30_Entities/Sectors/ขาดแคลนแรงงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NBTC-aggregator-2026-12-30-digital-tv-spectrum-roadmap-cband-exit",
+      "target": "30_Entities/Units/กสทช.",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/NBTC-aggregator-2026-12-30-digital-tv-spectrum-roadmap-cband-exit",
+      "target": "30_Entities/Topics/โทรคมนาคมและการกระจายเสียง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/NBTC-aggregator-2026-12-30-digital-tv-spectrum-roadmap-cband-exit",
+      "target": "30_Entities/Tags/กสทช.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NBTC-aggregator-2026-12-30-digital-tv-spectrum-roadmap-cband-exit",
+      "target": "30_Entities/Tags/คลื่นความถี่",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NBTC-aggregator-2026-12-30-digital-tv-spectrum-roadmap-cband-exit",
+      "target": "30_Entities/Tags/ทีวีดิจิทัล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NBTC-aggregator-2026-12-30-digital-tv-spectrum-roadmap-cband-exit",
+      "target": "30_Entities/Tags/c-band",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NBTC-aggregator-2026-12-30-digital-tv-spectrum-roadmap-cband-exit",
+      "target": "30_Entities/Tags/3.5-ghz",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NBTC-aggregator-2026-12-30-digital-tv-spectrum-roadmap-cband-exit",
+      "target": "30_Entities/Tags/ดาวเทียม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NBTC-aggregator-2026-12-30-digital-tv-spectrum-roadmap-cband-exit",
+      "target": "30_Entities/Sectors/โทรคมนาคม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NBTC-aggregator-2026-12-30-digital-tv-spectrum-roadmap-cband-exit",
+      "target": "30_Entities/Sectors/สื่อและการกระจายเสียง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NBTC-aggregator-2026-12-30-digital-tv-spectrum-roadmap-cband-exit",
+      "target": "30_Entities/Sectors/ดาวเทียม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NBTC-aggregator-2026-12-30-digital-tv-spectrum-roadmap-cband-exit",
+      "target": "30_Entities/Sectors/อุปกรณ์รับสัญญาณ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NBTC-aggregator-2026-12-30-digital-tv-spectrum-roadmap-cband-exit",
+      "target": "30_Entities/Sectors/ทีวีดิจิทัล",
       "label": "เกี่ยวข้องกับภาคส่วน"
     }
   ]
