@@ -1,0 +1,75 @@
+{
+  "date": "2027-01-01",
+  "date_th": "1 มกราคม พ.ศ. 2570",
+  "generated_at": "2027-01-02T11:10:00+07:00",
+  "pipeline": "gov-news-combined-1.1-graphrag",
+  "stats": {
+    "total": 5,
+    "direct": 3,
+    "indirect": 2,
+    "priority_A": 3,
+    "priority_B": 2,
+    "priority_C": 0
+  },
+  "files": [
+    "2027-01-01_news.json",
+    "2027-01-01_news.html",
+    "2027-01-01_news.pdf",
+    "_index.json",
+    "_by_agency.json",
+    "_bd_summary.json",
+    "fonts/"
+  ],
+  "articles": [
+    {
+      "id": "MOPH-official-2027-01-01-cannabis-export-nsw-system-launch",
+      "title": "ดีเดย์ 1 ม.ค. พ.ศ. 2570 สธ. เปิดระบบแจ้งส่งออกกัญชาออนไลน์เชื่อม NSW กรมศุลกากรแบบเรียลไทม์ เตือนลักลอบโทษคุกสูงสุด 10 ปี",
+      "agency": "กระทรวงสาธารณสุข > กระทรวงสาธารณสุข",
+      "priority": "A",
+      "origin": "direct",
+      "urgency": "high",
+      "source_url": "https://prd.go.th/main/article/185d35da-4c3d-45ec-b291-0f193bb64121",
+      "article_path": "News/Articles/กระทรวงสาธารณสุข/กระทรวงสาธารณสุข/2027-01-01/moph-launches-cannabis-export-nsw-real-time-customs-link-jan-1-2570"
+    },
+    {
+      "id": "SPM-official-2027-01-01-pm-new-year-address-2570-agenda",
+      "title": "นายกฯ ส่งคำปราศรัยปีใหม่ พ.ศ. 2570 ชูผลงานเจ้าภาพประชุม IMF–World Bank เดินหน้าสู่ OECD และลงทุนเพื่ออนาคต",
+      "agency": "สำนักนายกฯ & รัฐบาล > สำนักโฆษก",
+      "priority": "A",
+      "origin": "direct",
+      "urgency": "medium",
+      "source_url": "https://prd.go.th/main/article/9f13db1e-7aff-43a0-9951-84df2e38ce77",
+      "article_path": "News/Articles/สำนักนายกฯ & รัฐบาล/สำนักโฆษก/2027-01-01/pm-anutin-new-year-2570-address-oecd-stability-future-investment"
+    },
+    {
+      "id": "MDES-AFNC-aggregator-2027-01-01-fake-news-2569-44m-ai-warning-2570",
+      "title": "ดีอีเผยสถิติข่าวปลอมปี พ.ศ. 2569 ตรวจพบกว่า 44.8 ล้านข้อความ หมวดนโยบายรัฐบาลสูงสุด 68% จับตา AI เร่งผลิตข่าวเท็จปี พ.ศ. 2570",
+      "agency": "กระทรวงดิจิทัลฯ > กระทรวงดิจิทัลฯ",
+      "priority": "A",
+      "origin": "indirect",
+      "urgency": "high",
+      "source_url": "https://www.thaipbs.or.th/news/content/575063",
+      "article_path": "News/Articles/กระทรวงดิจิทัลฯ/กระทรวงดิจิทัลฯ/2027-01-01/mdes-afnc-44-8m-fake-news-messages-2569-warns-ai-disinfo-2570"
+    },
+    {
+      "id": "MOPH-official-2027-01-01-health-checkup-153m-registered",
+      "title": "สธ. เผยยอดลงทะเบียนตรวจสุขภาพรับปีใหม่ พ.ศ. 2570 ทะลุ 1.53 ล้านราย ครอบคลุม 76 จังหวัด กลุ่มอายุ 60 ปีขึ้นไปสูงสุด",
+      "agency": "กระทรวงสาธารณสุข > กระทรวงสาธารณสุข",
+      "priority": "B",
+      "origin": "direct",
+      "urgency": "medium",
+      "source_url": "https://prd.go.th/main/article/b34c1013-0606-49ef-81c6-718f05325fe1",
+      "article_path": "News/Articles/กระทรวงสาธารณสุข/กระทรวงสาธารณสุข/2027-01-01/moph-new-year-2570-health-checkup-registrations-exceed-1-53-million"
+    },
+    {
+      "id": "DDPM-aggregator-2027-01-01-seven-dangerous-days-day3-532-crashes-109-deaths",
+      "title": "7 วันอันตรายปีใหม่ พ.ศ. 2570 สะสม 3 วัน เกิดอุบัติเหตุ 532 ครั้ง เสียชีวิต 109 ราย บาดเจ็บ 502 คน เชียงรายเกิดเหตุสูงสุด",
+      "agency": "กระทรวงมหาดไทย > กรม ปภ.",
+      "priority": "B",
+      "origin": "indirect",
+      "urgency": "medium",
+      "source_url": "https://www.thaipbs.or.th/news/content/575061",
+      "article_path": "News/Articles/กระทรวงมหาดไทย/กรม ปภ/2027-01-01/seven-dangerous-days-day3-532-crashes-109-deaths-502-injured-chiangrai"
+    }
+  ]
+}

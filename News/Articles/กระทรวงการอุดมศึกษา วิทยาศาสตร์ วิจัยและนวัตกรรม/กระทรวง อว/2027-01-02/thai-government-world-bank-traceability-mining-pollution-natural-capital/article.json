@@ -1,0 +1,67 @@
+{
+  "article_id": "MHESI-aggregator-2027-01-02-world-bank-traceability-mining-toxins",
+  "agency": {
+    "parent": "กระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม",
+    "name": "กระทรวง อว.",
+    "registry_key": "mhesi",
+    "official_url": "https://www.mhesi.go.th"
+  },
+  "source": {
+    "url": "https://www.bangkokbiznews.com/politics/1267189",
+    "type": "aggregator",
+    "fetch_priority_used": "2_aggregator",
+    "origin": "indirect"
+  },
+  "fetch": {
+    "status": "pass",
+    "http_status": 200,
+    "fetched_at": "2027-01-02T11:00:00+07:00",
+    "fetch_mode": "rendered"
+  },
+  "meta": {
+    "published_at": "2027-01-02T08:54:00+07:00",
+    "target_date": "2027-01-02",
+    "within_24h": true,
+    "status": "published",
+    "batch": "A",
+    "priority": "A",
+    "category_label": "สิ่งแวดล้อมและการจัดการน้ำ",
+    "news_type": "ความร่วมมือระหว่างประเทศ",
+    "tags": [
+      "ธนาคารโลก",
+      "World Bank",
+      "Traceability",
+      "สารพิษเหมือง",
+      "บัญชีทุนทางธรรมชาติ",
+      "ภาคเหนือ"
+    ]
+  },
+  "content": {
+    "title": "รัฐบาลผนึกธนาคารโลกพัฒนาระบบ Traceability สืบต้นตอสารพิษเหมืองข้ามแดน พร้อมทำบัญชีทุนทางธรรมชาติ คาดเห็นผล 6–8 เดือน",
+    "slug": "thai-government-world-bank-traceability-mining-pollution-natural-capital",
+    "summary_1": "เมื่อวันที่ 2 มกราคม พ.ศ. 2570 รองโฆษกประจำสำนักนายกรัฐมนตรีเปิดเผยว่า รัฐบาลโดยกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม (อว.) ได้หารือร่วมกับผู้แทนธนาคารโลก (World Bank) เพื่อสนับสนุนองค์ความรู้และเทคโนโลยีในการแก้ปัญหามลพิษและสารปนเปื้อนจากเหมืองแร่ข้ามพรมแดนในภาคเหนือ สาระสำคัญคือการพัฒนาระบบตรวจสอบย้อนกลับ (Traceability) ติดตามเส้นทางแร่ตั้งแต่เหมืองต้นทางจนถึงผู้ซื้อปลายทาง การศึกษาบริหารจัดการน้ำ และการจัดทำบัญชีทุนทางธรรมชาติ (Natural Capital Accounting) โดยคาดว่าจะเริ่มเห็นผลลัพธ์ภายใน 6–8 เดือน",
+    "language": "th"
+  },
+  "bd_insights": {
+    "opportunity": "โครงการร่วมกับธนาคารโลกกรอบเวลาเห็นผล 6–8 เดือน เปิดโอกาสงานพัฒนาระบบ mineral traceability แพลตฟอร์มข้อมูลน้ำภาคเหนือ และงานที่ปรึกษาจัดทำ Natural Capital Accounting",
+    "actions_sme": [
+      "ผู้ประกอบการที่ปรึกษาสิ่งแวดล้อมและตรวจวิเคราะห์น้ำเตรียมนำเสนอกรอบบริการให้สอดคล้องแนวทางบัญชีทุนทางธรรมชาติ",
+      "ผู้ผลิตและค้าแร่ในไทยเริ่มจัดเก็บเอกสารที่มาของวัตถุดิบเพื่อรองรับระบบตรวจสอบย้อนกลับ"
+    ],
+    "actions_si": [
+      "เสนอสถาปัตยกรรม Mineral Traceability Platform (digital ledger/QR + GIS) เชื่อมโยงด่านศุลกากร โรงแต่งแร่ และผู้ซื้อปลายทาง",
+      "พัฒนาแบบจำลองและแดชบอร์ด Natural Capital Accounting เชื่อมข้อมูลดาวเทียมและสถานีตรวจวัดภาคสนาม"
+    ],
+    "urgency": "high",
+    "related_sectors": [
+      "สิ่งแวดล้อมและน้ำ",
+      "เหมืองแร่และวัตถุดิบ",
+      "ESG และคาร์บอน",
+      "ข้อมูลและเทคโนโลยี GIS"
+    ],
+    "tender_potential": true
+  },
+  "social_media": {
+    "agency_facebook": ""
+  }
+}

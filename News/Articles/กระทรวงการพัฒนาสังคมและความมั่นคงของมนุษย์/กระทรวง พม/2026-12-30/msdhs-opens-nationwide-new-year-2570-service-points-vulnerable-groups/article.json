@@ -1,0 +1,55 @@
+{
+  "article_id": "MSDHS-official-2026-12-30-new-year-service-points-vulnerable-groups",
+  "agency": {
+    "parent": "กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์",
+    "name": "กระทรวง พม.",
+    "registry_key": "msdhs",
+    "official_url": "https://www.m-society.go.th"
+  },
+  "source": {
+    "url": "https://www.thaigov.go.th/th/news/172766",
+    "type": "official",
+    "fetch_priority_used": "1_official",
+    "origin": "direct"
+  },
+  "fetch": {
+    "status": "pass",
+    "http_status": 200,
+    "fetched_at": "2027-01-02T11:00:00+07:00",
+    "fetch_mode": "rendered"
+  },
+  "meta": {
+    "published_at": "2026-12-30T22:32:00+07:00",
+    "target_date": "2026-12-30",
+    "within_24h": true,
+    "status": "published",
+    "batch": "B",
+    "priority": "B",
+    "category_label": "สวัสดิการและสังคม",
+    "news_type": "ข่าวประชาสัมพันธ์",
+    "tags": [
+      "กระทรวง พม.",
+      "กลุ่มเปราะบาง",
+      "ปีใหม่ 2570",
+      "จุดบริการประชาชน",
+      "สวัสดิการสังคม"
+    ]
+  },
+  "content": {
+    "title": "กระทรวง พม. เปิดจุดบริการประชาชนและพักรถริมถนนสายหลัก–สายรองทั่วประเทศ ดูแลกลุ่มเปราะบางช่วงปีใหม่ พ.ศ. 2570",
+    "slug": "msdhs-opens-nationwide-new-year-2570-service-points-vulnerable-groups",
+    "summary_1": "เมื่อวันที่ 30 ธันวาคม พ.ศ. 2569 รัฐบาลไทยเผยแพร่ข่าวจากกระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ (พม.) ซึ่งเปิดพื้นที่หน่วยงานทีม พม. จังหวัดทั่วประเทศที่ตั้งอยู่ริมถนนสายหลักและสายรองเป็นจุดบริการประชาชนช่วงเทศกาลปีใหม่ พ.ศ. 2570 ระหว่างวันที่ 29 ธันวาคม พ.ศ. 2569 ถึง 4 มกราคม พ.ศ. 2570 โดยเน้นดูแลเด็ก เยาวชน ผู้สูงอายุ คนพิการ และประชาชนทั่วไป ให้บริการจุดพักรถ ห้องน้ำที่รองรับผู้สูงอายุและคนพิการ มุมพักผ่อน น้ำดื่ม อาหารว่าง รวมถึงรับแจ้งปัญหาทางสังคมและให้คำปรึกษาด้านสิทธิสวัสดิการสังคม",
+    "language": "th"
+  },
+  "bd_insights": {
+    "opportunity": "N/A",
+    "actions_sme": [],
+    "actions_si": [],
+    "urgency": "low",
+    "related_sectors": [],
+    "tender_potential": false
+  },
+  "social_media": {
+    "agency_facebook": ""
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "article_id": "GOVCHANNEL-aggregator-2026-12-31-royal-new-year-address-2570",
+  "agency": {
+    "parent": "สำนักนายกฯ & รัฐบาล",
+    "name": "GovChannel",
+    "registry_key": "govchannel",
+    "official_url": "https://www.thaigov.go.th/th/news"
+  },
+  "source": {
+    "url": "https://www.thaipbs.or.th/news/content/575049",
+    "type": "aggregator",
+    "fetch_priority_used": "2_aggregator",
+    "origin": "indirect"
+  },
+  "fetch": {
+    "status": "pass",
+    "http_status": 200,
+    "fetched_at": "2027-01-02T11:00:00+07:00",
+    "fetch_mode": "rendered"
+  },
+  "meta": {
+    "published_at": "2026-12-31T20:30:45+07:00",
+    "target_date": "2026-12-31",
+    "within_24h": true,
+    "status": "published",
+    "batch": "A",
+    "priority": "B",
+    "category_label": "ข่าวพระราชสำนักและพิธีการ",
+    "news_type": "พระราชดำรัส",
+    "tags": [
+      "พระราชดำรัส",
+      "ปีใหม่ 2570",
+      "ยูเนสโก",
+      "ชุดไทย",
+      "วัฒนธรรมไทย"
+    ]
+  },
+  "content": {
+    "title": "พระบาทสมเด็จพระเจ้าอยู่หัว พระราชทานพระราชดำรัสในวาระขึ้นปีใหม่ พ.ศ. 2570 ทรงชื่นชมยูเนสโกขึ้นทะเบียนชุดไทยเป็นมรดกวัฒนธรรมโลก",
+    "slug": "hm-king-royal-new-year-address-2570-unesco-thai-dress",
+    "summary_1": "เมื่อวันที่ 31 ธันวาคม พ.ศ. 2569 เวลา 20.00 น. พระบาทสมเด็จพระเจ้าอยู่หัวเสด็จออก ณ พระที่นั่งอัมพรสถาน พระราชวังดุสิต พระราชทานพระราชดำรัสเนื่องในวาระขึ้นปีใหม่ พ.ศ. 2570 เพื่อเป็นขวัญและกำลังใจแก่ปวงชนชาวไทย โดยทรงขอบใจประชาชนทุกภาคส่วนที่ร่วมแรงร่วมใจช่วยเหลืองานพระราชพิธีสำคัญตลอดปีที่ผ่านมา พร้อมทรงกล่าวถึงเรื่องน่ายินดีที่องค์การยูเนสโกมีมติขึ้นทะเบียนชุดไทย ความรู้ งานช่างฝีมือ และแนวปฏิบัติการแต่งกายชุดไทยประจำชาติเป็นมรดกทางวัฒนธรรมที่จับต้องไม่ได้ของมนุษยชาติ",
+    "language": "th"
+  },
+  "bd_insights": {
+    "opportunity": "N/A",
+    "actions_sme": [],
+    "actions_si": [],
+    "urgency": "low",
+    "related_sectors": [],
+    "tender_potential": false
+  },
+  "social_media": {
+    "agency_facebook": ""
+  }
+}

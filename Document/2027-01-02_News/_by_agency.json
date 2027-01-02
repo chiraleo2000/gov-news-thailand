@@ -1,0 +1,64 @@
+{
+  "date": "2027-01-02",
+  "date_th": "2 มกราคม พ.ศ. 2570",
+  "agencies": {
+    "กระทรวงการต่างประเทศ > กระทรวงการต่างประเทศ": [
+      {
+        "id": "MFA-aggregator-2027-01-02-online-emergency-hub-israel-iran-conflict",
+        "title": "กต. เปิดศูนย์สถานการณ์ฉุกเฉินออนไลน์ตลอด 24 ชม. หลังความขัดแย้งอิสราเอล–อิหร่านปะทุ เตือนคนไทยกว่า 76,250 คนเฝ้าระวังสูงสุด",
+        "priority": "A",
+        "urgency": "high",
+        "published_at": "2027-01-02T10:23:00+07:00",
+        "source_url": "https://www.nationthailand.com/news/world/40075336"
+      }
+    ],
+    "กระทรวงพาณิชย์ > กระทรวงพาณิชย์": [
+      {
+        "id": "MOC-TPSO-aggregator-2027-01-02-us-ai-chip-export-control-trusted-partner",
+        "title": "สหรัฐฯ จ่อคุมเข้มส่งออกชิป AI สนค. ชี้ไทยเสี่ยงต้นทุนเพิ่มแต่มีโอกาสรับย้ายฐาน แนะเร่งยกระดับสู่ Trusted Partner",
+        "priority": "A",
+        "urgency": "high",
+        "published_at": "2027-01-02T09:05:33+07:00",
+        "source_url": "https://www.thaipbs.or.th/news/content/575095"
+      },
+      {
+        "id": "MOC-DIP-aggregator-2027-01-02-thai-efta-fta-effective-ip-upgrade",
+        "title": "FTA ไทย–เอฟตาเริ่มมีผล 1 ม.ค. พ.ศ. 2570 กรมทรัพย์สินทางปัญญายกระดับคุ้มครอง IP ดึงลงทุนยุโรป 4 ประเทศ",
+        "priority": "A",
+        "urgency": "high",
+        "published_at": "2027-01-02T08:12:53+07:00",
+        "source_url": "https://www.thaipbs.or.th/news/content/575091"
+      }
+    ],
+    "กระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม > กระทรวง อว.": [
+      {
+        "id": "MHESI-aggregator-2027-01-02-world-bank-traceability-mining-toxins",
+        "title": "รัฐบาลผนึกธนาคารโลกพัฒนาระบบ Traceability สืบต้นตอสารพิษเหมืองข้ามแดน พร้อมทำบัญชีทุนทางธรรมชาติ คาดเห็นผล 6–8 เดือน",
+        "priority": "A",
+        "urgency": "high",
+        "published_at": "2027-01-02T08:54:00+07:00",
+        "source_url": "https://www.bangkokbiznews.com/politics/1267189"
+      }
+    ],
+    "กระทรวงการท่องเที่ยวและกีฬา > ททท.": [
+      {
+        "id": "TAT-aggregator-2027-01-02-new-year-tourism-20440m-410k-foreign",
+        "title": "ททท. คาดปีใหม่ พ.ศ. 2570 เงินสะพัด 20,440 ล้านบาท ต่างชาติเที่ยวไทย 4.1 แสนคน พร้อมเผยยอดสะสมปี พ.ศ. 2569 กว่า 31 ล้านคน",
+        "priority": "B",
+        "urgency": "medium",
+        "published_at": "2027-01-02T08:25:21+07:00",
+        "source_url": "https://www.thaipbs.or.th/news/content/575092"
+      }
+    ],
+    "กระทรวงดิจิทัลฯ > กรมอุตุนิยมวิทยา": [
+      {
+        "id": "TMD-aggregator-2027-01-02-cold-air-mass-2-5-jan-2570",
+        "title": "กรมอุตุฯ พยากรณ์ 2–5 ม.ค. พ.ศ. 2570 มวลอากาศเย็นระลอกใหม่แผ่ปกคลุม อีสานอุณหภูมิลดลง 1–3 องศาฯ ช่วยคลี่คลายฝุ่น PM2.5",
+        "priority": "C",
+        "urgency": "low",
+        "published_at": "2027-01-02T07:03:06+07:00",
+        "source_url": "https://www.thaipbs.or.th/news/content/575087"
+      }
+    ]
+  }
+}

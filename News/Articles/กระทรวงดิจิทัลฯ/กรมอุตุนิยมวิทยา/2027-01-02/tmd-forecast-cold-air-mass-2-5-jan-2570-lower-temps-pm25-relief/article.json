@@ -1,0 +1,56 @@
+{
+  "article_id": "TMD-aggregator-2027-01-02-cold-air-mass-2-5-jan-2570",
+  "agency": {
+    "parent": "กระทรวงดิจิทัลฯ",
+    "name": "กรมอุตุนิยมวิทยา",
+    "registry_key": "tmd",
+    "official_url": "https://www.tmd.go.th"
+  },
+  "source": {
+    "url": "https://www.thaipbs.or.th/news/content/575087",
+    "type": "aggregator",
+    "fetch_priority_used": "2_aggregator",
+    "origin": "indirect"
+  },
+  "fetch": {
+    "status": "pass",
+    "http_status": 200,
+    "fetched_at": "2027-01-02T11:00:00+07:00",
+    "fetch_mode": "rendered"
+  },
+  "meta": {
+    "published_at": "2027-01-02T07:03:06+07:00",
+    "target_date": "2027-01-02",
+    "within_24h": true,
+    "status": "published",
+    "batch": "C",
+    "priority": "C",
+    "category_label": "สภาพอากาศและสิ่งแวดล้อม",
+    "news_type": "พยากรณ์อากาศ",
+    "tags": [
+      "กรมอุตุนิยมวิทยา",
+      "มวลอากาศเย็น",
+      "PM2.5",
+      "ภาคอีสาน",
+      "ภาคใต้",
+      "มกราคม 2570"
+    ]
+  },
+  "content": {
+    "title": "กรมอุตุฯ พยากรณ์ 2–5 ม.ค. พ.ศ. 2570 มวลอากาศเย็นระลอกใหม่แผ่ปกคลุม อีสานอุณหภูมิลดลง 1–3 องศาฯ ช่วยคลี่คลายฝุ่น PM2.5",
+    "slug": "tmd-forecast-cold-air-mass-2-5-jan-2570-lower-temps-pm25-relief",
+    "summary_1": "เมื่อวันที่ 2 มกราคม พ.ศ. 2570 กรมอุตุนิยมวิทยาออกประกาศพยากรณ์อากาศ 24 ชั่วโมงข้างหน้า ระบุว่ามวลอากาศเย็นกำลังปานกลางถึงค่อนข้างแรงระลอกใหม่จากประเทศจีนได้แผ่ลงมาปกคลุมประเทศไทยตอนบนและทะเลจีนใต้ ส่งผลให้ภาคตะวันออกเฉียงเหนือมีอากาศเย็นลง 1–3 องศาเซลเซียสและลมแรงก่อน จากนั้นภาคเหนือ ภาคตะวันออก และภาคกลางจะลดลง 1–2 องศาเซลเซียส ขณะที่อ่าวไทยตอนล่างมีคลื่นสูงราว 2 เมตร ส่วนสถานการณ์ฝุ่นละออง PM2.5 ในช่วงวันที่ 2–5 มกราคม พ.ศ. 2570 มีแนวโน้มลดลงจากการระบายอากาศที่ดีขึ้น",
+    "language": "th"
+  },
+  "bd_insights": {
+    "opportunity": "N/A",
+    "actions_sme": [],
+    "actions_si": [],
+    "urgency": "low",
+    "related_sectors": [],
+    "tender_potential": false
+  },
+  "social_media": {
+    "agency_facebook": ""
+  }
+}

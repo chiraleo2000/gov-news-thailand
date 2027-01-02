@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-30",
+  "date_th": "30 ธันวาคม พ.ศ. 2569",
+  "agencies": {
+    "กระทรวงการคลัง > กระทรวงการคลัง": [
+      {
+        "id": "MOF-BOT-aggregator-2026-12-30-cybersecurity-taskforce-new-year-holiday",
+        "title": "คลัง-ธปท. ตั้งทีมเฉพาะกิจรับมือภัยไซเบอร์ตลอด 24 ชม. ช่วงหยุดยาวปีใหม่ 2570 ยันข้อมูล ธ.ก.ส. ไม่ได้รั่วจากระบบธนาคารโดยตรง",
+        "priority": "A",
+        "urgency": "high",
+        "published_at": "2026-12-30T16:52:23+07:00",
+        "source_url": "https://www.thaipbs.or.th/news/content/574996"
+      }
+    ],
+    "หน่วยงานอิสระ > กสทช.": [
+      {
+        "id": "NBTC-MDES-aggregator-2026-12-30-cabinet-landing-rights-foreign-satellites",
+        "title": "ครม. เห็นชอบร่างนโยบาย Landing Rights ฉบับปรับปรุง เปิดทางดาวเทียมต่างชาติจากสมาชิก WTO ให้บริการในไทย ภายใต้การกำกับ กสทช.",
+        "priority": "A",
+        "urgency": "medium",
+        "published_at": "2026-12-30T15:26:00+07:00",
+        "source_url": "https://www.thansettakij.com/technology/676895"
+      },
+      {
+        "id": "NBTC-aggregator-2026-12-30-digital-tv-spectrum-roadmap-cband-exit",
+        "title": "กสทช. สั่งทำกรอบและกำหนดเวลาจัดสรรคลื่นทีวีดิจิทัลภายในไตรมาส 4 ปี 2570 พร้อมเห็นชอบหลักการยุติ C-Band ปี 2572",
+        "priority": "A",
+        "urgency": "medium",
+        "published_at": "2026-12-30T15:15:00+07:00",
+        "source_url": "https://bangkokpost.com/thailand/general/3379968/nbtc-sets-digital-tv-spectrum-roadmap-backs-2029-cband-exit"
+      }
+    ],
+    "กระทรวงแรงงาน > กรมการจัดหางาน": [
+      {
+        "id": "MOL-DOE-aggregator-2026-12-30-migrant-workers-extension-2029",
+        "title": "ครม. ขยายเวลาให้แรงงานข้ามชาติจากลาว เมียนมา เวียดนาม กว่า 2.37 ล้านคน อยู่และทำงานต่อได้ถึง 13 ก.พ. 2572",
+        "priority": "A",
+        "urgency": "high",
+        "published_at": "2026-12-30T11:35:00+07:00",
+        "source_url": "https://nationthailand.com/business/economy/40075234"
+      }
+    ],
+    "กระทรวงการคลัง > สำนักงานเศรษฐกิจการคลัง": [
+      {
+        "id": "FPO-aggregator-2026-12-30-investment-target-21pct",
+        "title": "รัฐบาลปรับเป้าสัดส่วนรายจ่ายลงทุนขั้นต่ำเป็น 21% ของงบประมาณ ภายใต้แผนการคลังระยะปานกลาง 2571–2574",
+        "priority": "A",
+        "urgency": "high",
+        "published_at": "2026-12-30T09:16:00+07:00",
+        "source_url": "https://bangkokpost.com/business/investment/3379849/investment-spending-target-raised-to-21"
+      }
+    ],
+    "กระทรวงการคลัง > ธนาคารแห่งประเทศไทย": [
+      {
+        "id": "BOT-aggregator-2026-12-30-record-current-account-deficit-nov",
+        "title": "ธปท. เผยดุลบัญชีเดินสะพัดเดือน พ.ย. ขาดดุลสูงสุดเป็นประวัติการณ์ 7.5 พันล้านดอลลาร์ สะท้อนวัฏจักรลงทุนศูนย์ข้อมูล",
+        "priority": "A",
+        "urgency": "medium",
+        "published_at": "2026-12-29T17:14:00+07:00",
+        "source_url": "https://bangkokpost.com/business/general/3379655/thailand-posts-record-75-billion-november-deficit-central-bank-says"
+      }
+    ],
+    "กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ > กระทรวง พม.": [
+      {
+        "id": "MSDHS-official-2026-12-30-new-year-service-points-vulnerable-groups",
+        "title": "กระทรวง พม. เปิดจุดบริการประชาชนและพักรถริมถนนสายหลัก–สายรองทั่วประเทศ ดูแลกลุ่มเปราะบางช่วงปีใหม่ พ.ศ. 2570",
+        "priority": "B",
+        "urgency": "low",
+        "published_at": "2026-12-30T22:32:00+07:00",
+        "source_url": "https://www.thaigov.go.th/th/news/172766"
+      }
+    ],
+    "กระทรวงคมนาคม > การรถไฟฯ": [
+      {
+        "id": "MOT-SRT-official-2026-12-30-extra-5-trains-new-year-2570",
+        "title": "รฟท. จัดขบวนรถเสริมพิเศษ 5 ขบวน รับเทศกาลปีใหม่ พ.ศ. 2570 คาดผู้โดยสารเดินทางวันที่ 30 ธ.ค. 2569 กว่า 104,400 คน",
+        "priority": "B",
+        "urgency": "low",
+        "published_at": "2026-12-30T20:05:44+07:00",
+        "source_url": "https://prd.go.th/main/article/8e0f0704-8f6b-472e-bcd7-62db7640eadc"
+      }
+    ],
+    "กระทรวงมหาดไทย > กรม ปภ.": [
+      {
+        "id": "DDPM-aggregator-2026-12-30-new-year-day1-road-crashes",
+        "title": "เจ็ดวันอันตรายปีใหม่ วันแรกเกิดอุบัติเหตุ 161 ครั้ง เสียชีวิต 22 ราย บาดเจ็บ 158 ราย สาเหตุหลักขับเร็ว",
+        "priority": "B",
+        "urgency": "high",
+        "published_at": "2026-12-30T13:01:00+07:00",
+        "source_url": "https://nationthailand.com/news/general/40075240"
+      }
+    ]
+  }
+}

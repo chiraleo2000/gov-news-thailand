@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-31",
+  "date_th": "31 ธันวาคม พ.ศ. 2569",
+  "agencies": {
+    "สำนักนายกฯ & รัฐบาล > สำนักโฆษก": [
+      {
+        "id": "SPM-DDPM-official-2026-12-31-pm-orders-countdown-safety-ev-return-prep",
+        "title": "นายกฯ กำชับดูแลความปลอดภัยคืนเคานต์ดาวน์ปีใหม่ พ.ศ. 2570 สั่งบริหารจราจร–จุดชาร์จ EV และเตรียมพร้อมรับการเดินทางกลับ 2 ม.ค.",
+        "priority": "A",
+        "urgency": "medium",
+        "published_at": "2026-12-31T17:47:04+07:00",
+        "source_url": "https://prd.go.th/main/article/5e61f5e3-9807-4ed8-a443-5871be62a8fd"
+      },
+      {
+        "id": "MFA-SPM-aggregator-2026-12-31-pm-clarifies-mahan-air-us-iran-neutrality",
+        "title": "นายกฯ ย้ำสหรัฐฯ–อิหร่านเป็นมิตรประเทศทั้งคู่ แจงไทยใช้สิทธิควบคุมน่านฟ้าป้องกันความขัดแย้งลุกลาม เร่งอิหร่านรับผู้โดยสารตกค้างกลับ",
+        "priority": "A",
+        "urgency": "high",
+        "published_at": "2026-12-31T10:48:11+07:00",
+        "source_url": "https://www.thaipbs.or.th/news/content/575018"
+      }
+    ],
+    "กระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม > กระทรวง อว.": [
+      {
+        "id": "MHESI-aggregator-2026-12-31-north-cross-border-toxin-committee-export-control",
+        "title": "อว. ประชุมคณะอนุฯ แก้สารพิษข้ามพรมแดนภาคเหนือ พิจารณาคุมส่งออกสารเคมี-เครื่องจักรเหมือง และเร่งประกาศห้ามนำผ่านแร่ 10 ชนิด",
+        "priority": "A",
+        "urgency": "high",
+        "published_at": "2026-12-31T09:55:07+07:00",
+        "source_url": "https://www.thaipbs.or.th/news/content/575013"
+      }
+    ],
+    "สำนักนายกฯ & รัฐบาล > GovChannel": [
+      {
+        "id": "GOVCHANNEL-aggregator-2026-12-31-royal-new-year-address-2570",
+        "title": "พระบาทสมเด็จพระเจ้าอยู่หัว พระราชทานพระราชดำรัสในวาระขึ้นปีใหม่ พ.ศ. 2570 ทรงชื่นชมยูเนสโกขึ้นทะเบียนชุดไทยเป็นมรดกวัฒนธรรมโลก",
+        "priority": "B",
+        "urgency": "low",
+        "published_at": "2026-12-31T20:30:45+07:00",
+        "source_url": "https://www.thaipbs.or.th/news/content/575049"
+      }
+    ],
+    "กระทรวงคมนาคม > กระทรวงคมนาคม": [
+      {
+        "id": "MOT-aggregator-2026-12-31-bts-mrt-bmta-extend-hours-2am-countdown",
+        "title": "คืนส่งท้ายปีเก่า พ.ศ. 2569 รถไฟฟ้าทุกสายและรถเมล์ ขสมก. ขยายเวลาเปิดให้บริการถึงตี 2 รองรับประชาชนร่วมงานเคานต์ดาวน์",
+        "priority": "B",
+        "urgency": "low",
+        "published_at": "2026-12-31T16:55:27+07:00",
+        "source_url": "https://www.thaipbs.or.th/news/content/575040"
+      }
+    ],
+    "กระทรวงมหาดไทย > กรม ปภ.": [
+      {
+        "id": "DDPM-aggregator-2026-12-31-seven-dangerous-days-day2-341-crashes-60-deaths",
+        "title": "ศปถ. สรุป 7 วันอันตรายปีใหม่ พ.ศ. 2570 สะสม 2 วัน เกิดอุบัติเหตุ 341 ครั้ง เสียชีวิต 60 ราย บาดเจ็บ 333 คน",
+        "priority": "B",
+        "urgency": "high",
+        "published_at": "2026-12-31T16:40:56+07:00",
+        "source_url": "https://www.thairath.co.th/news/local/2981330"
+      }
+    ],
+    "กระทรวงมหาดไทย > กระทรวงมหาดไทย": [
+      {
+        "id": "MOI-official-2026-12-31-damrongtham-24h-oss-new-year-2570",
+        "title": "ปลัด มท. สั่งศูนย์ดำรงธรรมจังหวัด–อำเภอ เปิดบริการ One Stop Service และสายด่วน 1567 ตลอด 24 ชม. ช่วงหยุดยาวปีใหม่ พ.ศ. 2570",
+        "priority": "B",
+        "urgency": "low",
+        "published_at": "2026-12-31T13:03:00+07:00",
+        "source_url": "https://www.thaigov.go.th/th/news/172778"
+      }
+    ]
+  }
+}

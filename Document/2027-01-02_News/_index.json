@@ -1,0 +1,85 @@
+{
+  "date": "2027-01-02",
+  "date_th": "2 มกราคม พ.ศ. 2570",
+  "generated_at": "2027-01-02T11:10:00+07:00",
+  "pipeline": "gov-news-combined-1.1-graphrag",
+  "stats": {
+    "total": 6,
+    "direct": 0,
+    "indirect": 6,
+    "priority_A": 4,
+    "priority_B": 1,
+    "priority_C": 1
+  },
+  "files": [
+    "2027-01-02_news.json",
+    "2027-01-02_news.html",
+    "2027-01-02_news.pdf",
+    "_index.json",
+    "_by_agency.json",
+    "_bd_summary.json",
+    "fonts/"
+  ],
+  "articles": [
+    {
+      "id": "MFA-aggregator-2027-01-02-online-emergency-hub-israel-iran-conflict",
+      "title": "กต. เปิดศูนย์สถานการณ์ฉุกเฉินออนไลน์ตลอด 24 ชม. หลังความขัดแย้งอิสราเอล–อิหร่านปะทุ เตือนคนไทยกว่า 76,250 คนเฝ้าระวังสูงสุด",
+      "agency": "กระทรวงการต่างประเทศ > กระทรวงการต่างประเทศ",
+      "priority": "A",
+      "origin": "indirect",
+      "urgency": "high",
+      "source_url": "https://www.nationthailand.com/news/world/40075336",
+      "article_path": "News/Articles/กระทรวงการต่างประเทศ/กระทรวงการต่างประเทศ/2027-01-02/mfa-activates-24h-emergency-hub-76250-thais-israel-iran-conflict"
+    },
+    {
+      "id": "MOC-TPSO-aggregator-2027-01-02-us-ai-chip-export-control-trusted-partner",
+      "title": "สหรัฐฯ จ่อคุมเข้มส่งออกชิป AI สนค. ชี้ไทยเสี่ยงต้นทุนเพิ่มแต่มีโอกาสรับย้ายฐาน แนะเร่งยกระดับสู่ Trusted Partner",
+      "agency": "กระทรวงพาณิชย์ > กระทรวงพาณิชย์",
+      "priority": "A",
+      "origin": "indirect",
+      "urgency": "high",
+      "source_url": "https://www.thaipbs.or.th/news/content/575095",
+      "article_path": "News/Articles/กระทรวงพาณิชย์/กระทรวงพาณิชย์/2027-01-02/tpso-warns-us-ai-chip-export-controls-urges-thailand-trusted-partner"
+    },
+    {
+      "id": "MHESI-aggregator-2027-01-02-world-bank-traceability-mining-toxins",
+      "title": "รัฐบาลผนึกธนาคารโลกพัฒนาระบบ Traceability สืบต้นตอสารพิษเหมืองข้ามแดน พร้อมทำบัญชีทุนทางธรรมชาติ คาดเห็นผล 6–8 เดือน",
+      "agency": "กระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม > กระทรวง อว.",
+      "priority": "A",
+      "origin": "indirect",
+      "urgency": "high",
+      "source_url": "https://www.bangkokbiznews.com/politics/1267189",
+      "article_path": "News/Articles/กระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม/กระทรวง อว/2027-01-02/thai-government-world-bank-traceability-mining-pollution-natural-capital"
+    },
+    {
+      "id": "MOC-DIP-aggregator-2027-01-02-thai-efta-fta-effective-ip-upgrade",
+      "title": "FTA ไทย–เอฟตาเริ่มมีผล 1 ม.ค. พ.ศ. 2570 กรมทรัพย์สินทางปัญญายกระดับคุ้มครอง IP ดึงลงทุนยุโรป 4 ประเทศ",
+      "agency": "กระทรวงพาณิชย์ > กระทรวงพาณิชย์",
+      "priority": "A",
+      "origin": "indirect",
+      "urgency": "high",
+      "source_url": "https://www.thaipbs.or.th/news/content/575091",
+      "article_path": "News/Articles/กระทรวงพาณิชย์/กระทรวงพาณิชย์/2027-01-02/thailand-efta-fta-effective-jan-1-2570-dip-upgrades-ip-protection"
+    },
+    {
+      "id": "TAT-aggregator-2027-01-02-new-year-tourism-20440m-410k-foreign",
+      "title": "ททท. คาดปีใหม่ พ.ศ. 2570 เงินสะพัด 20,440 ล้านบาท ต่างชาติเที่ยวไทย 4.1 แสนคน พร้อมเผยยอดสะสมปี พ.ศ. 2569 กว่า 31 ล้านคน",
+      "agency": "กระทรวงการท่องเที่ยวและกีฬา > ททท.",
+      "priority": "B",
+      "origin": "indirect",
+      "urgency": "medium",
+      "source_url": "https://www.thaipbs.or.th/news/content/575092",
+      "article_path": "News/Articles/กระทรวงการท่องเที่ยวและกีฬา/ททท/2027-01-02/tat-forecasts-20440m-baht-new-year-2570-tourism-revenue-410k-foreign"
+    },
+    {
+      "id": "TMD-aggregator-2027-01-02-cold-air-mass-2-5-jan-2570",
+      "title": "กรมอุตุฯ พยากรณ์ 2–5 ม.ค. พ.ศ. 2570 มวลอากาศเย็นระลอกใหม่แผ่ปกคลุม อีสานอุณหภูมิลดลง 1–3 องศาฯ ช่วยคลี่คลายฝุ่น PM2.5",
+      "agency": "กระทรวงดิจิทัลฯ > กรมอุตุนิยมวิทยา",
+      "priority": "C",
+      "origin": "indirect",
+      "urgency": "low",
+      "source_url": "https://www.thaipbs.or.th/news/content/575087",
+      "article_path": "News/Articles/กระทรวงดิจิทัลฯ/กรมอุตุนิยมวิทยา/2027-01-02/tmd-forecast-cold-air-mass-2-5-jan-2570-lower-temps-pm25-relief"
+    }
+  ]
+}

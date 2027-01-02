@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-30T11:00:05.332Z",
+  "generated_at": "2027-01-02T04:13:40.544Z",
   "schema_version": 2,
   "source": "github-pages/data/*_news.json",
   "stats": {
-    "nodes": 9238,
-    "edges": 16336,
+    "nodes": 9324,
+    "edges": 16579,
     "unresolved": 0,
     "by_kind": {
-      "case": 2100,
-      "entity": 7138
+      "case": 2122,
+      "entity": 7202
     },
     "by_entity_group": {
-      "ภาคส่วน": 667,
-      "แท็ก": 4594,
-      "หมวด": 1213,
-      "หน่วย": 664
+      "ภาคส่วน": 695,
+      "แท็ก": 4619,
+      "หมวด": 1223,
+      "หน่วย": 665
     },
     "by_label": {
-      "เผยแพร่โดย": 2073,
-      "อยู่ในหมวด": 2087,
-      "แท็ก": 10229,
-      "เกี่ยวข้องกับภาคส่วน": 1947
+      "เผยแพร่โดย": 2095,
+      "อยู่ในหมวด": 2109,
+      "แท็ก": 10355,
+      "เกี่ยวข้องกับภาคส่วน": 2020
     }
   },
   "unresolved_samples": [],
@@ -9383,6 +9383,54 @@
       "degree": 12
     },
     {
+      "id": "20_Posts/DDPM-aggregator-2026-12-31-seven-dangerous-days-day2-341-crashes-60-deaths",
+      "title": "ศปถ. สรุป 7 วันอันตรายปีใหม่ พ.ศ. 2570 สะสม 2 วัน เกิดอุบัติเหตุ 341 ครั้ง เสียชีวิต 60 ราย บาดเจ็บ 333 คน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-31",
+      "case_id": "DDPM-aggregator-2026-12-31-seven-dangerous-days-day2-341-crashes-60-deaths",
+      "crime_type": "ความปลอดภัยสาธารณะ",
+      "bureau": "กรม ปภ.",
+      "area": "",
+      "status": "",
+      "tags": [
+        "เจ็ดวันอันตราย",
+        "กรม ปภ.",
+        "ศปถ.",
+        "อุบัติเหตุทางถนน",
+        "ปีใหม่ 2570",
+        "น่าน"
+      ],
+      "excerpt": "เมื่อวันที่ 31 ธันวาคม พ.ศ. 2569 เวลา 08.30 น. ณ กรมป้องกันและบรรเทาสาธารณภัย ศูนย์อำนวยการป้องกันและลดอุบัติเหตุทางถนนช่วงเทศกาลปีใหม่ พ.ศ. 2570 (ศปถ.) แถลงผลการดำเนินงานและสถิติอุบัติเหตุทางถนนประจำวันที่ 30 ธันวาคม พ.",
+      "path": "20_Posts/DDPM-aggregator-2026-12-31-seven-dangerous-days-day2-341-crashes-60-deaths",
+      "degree": 12
+    },
+    {
+      "id": "20_Posts/DDPM-aggregator-2027-01-01-seven-dangerous-days-day3-532-crashes-109-deaths",
+      "title": "7 วันอันตรายปีใหม่ พ.ศ. 2570 สะสม 3 วัน เกิดอุบัติเหตุ 532 ครั้ง เสียชีวิต 109 ราย บาดเจ็บ 502 คน เชียงรายเกิดเหตุสูงสุด",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2027-01-01",
+      "case_id": "DDPM-aggregator-2027-01-01-seven-dangerous-days-day3-532-crashes-109-deaths",
+      "crime_type": "ความปลอดภัยสาธารณะ",
+      "bureau": "กรม ปภ.",
+      "area": "",
+      "status": "",
+      "tags": [
+        "เจ็ดวันอันตราย",
+        "กรม ปภ.",
+        "ศปถ.",
+        "ปีใหม่ 2570",
+        "เชียงราย",
+        "ความปลอดภัยทางถนน"
+      ],
+      "excerpt": "เมื่อวันที่ 1 มกราคม พ.ศ. 2570 นางจีรนันท์ เพ่งพินิจ ผู้ตรวจราชการกระทรวงศึกษาธิการ ในฐานะประธานแถลงผลการดำเนินงานของศูนย์อำนวยการป้องกันและลดอุบัติเหตุทางถนนช่วงเทศกาลปีใหม่ พ.ศ. 2570 (ศปถ.) เปิดเผยสถิติอุบัติเหตุทางถนน",
+      "path": "20_Posts/DDPM-aggregator-2027-01-01-seven-dangerous-days-day3-532-crashes-109-deaths",
+      "degree": 12
+    },
+    {
       "id": "20_Posts/DDPM-bangkokbiznews-2026-09-28-flood-status-27-provinces",
       "title": "ล่าสุด 28 ก.ย. กรุงเทพฯ-27 จังหวัด เช็กน้ำท่วม เร่งช่วยเหลือประชาชน",
       "kind": "case",
@@ -17033,6 +17081,29 @@
       "degree": 8
     },
     {
+      "id": "20_Posts/GOVCHANNEL-aggregator-2026-12-31-royal-new-year-address-2570",
+      "title": "พระบาทสมเด็จพระเจ้าอยู่หัว พระราชทานพระราชดำรัสในวาระขึ้นปีใหม่ พ.ศ. 2570 ทรงชื่นชมยูเนสโกขึ้นทะเบียนชุดไทยเป็นมรดกวัฒนธรรมโลก",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-31",
+      "case_id": "GOVCHANNEL-aggregator-2026-12-31-royal-new-year-address-2570",
+      "crime_type": "ข่าวพระราชสำนักและพิธีการ",
+      "bureau": "GovChannel",
+      "area": "",
+      "status": "",
+      "tags": [
+        "พระราชดำรัส",
+        "ปีใหม่ 2570",
+        "ยูเนสโก",
+        "ชุดไทย",
+        "วัฒนธรรมไทย"
+      ],
+      "excerpt": "เมื่อวันที่ 31 ธันวาคม พ.ศ. 2569 เวลา 20.00 น. พระบาทสมเด็จพระเจ้าอยู่หัว เสด็จออก ณ พระที่นั่งอัมพรสถาน พระราชวังดุสิต พระราชทานพระราชดำรัสเนื่องในวาระขึ้นปีใหม่ พุทธศักราช 2570 เพื่อเป็นขวัญและกำลังใจแก่ปวงชนชาวไทย โดย",
+      "path": "20_Posts/GOVCHANNEL-aggregator-2026-12-31-royal-new-year-address-2570",
+      "degree": 7
+    },
+    {
       "id": "20_Posts/GOVCHANNEL-official-2026-11-30-nha-housing-promo-16-projects",
       "title": "พม. โดย กคช. จัดโปรโมชันที่อยู่อาศัย 16 โครงการ ลดสูงสุด 30% ดอกเบี้ยปีแรกเริ่ม 1.5% เงินจองเริ่ม 1,000 บาท",
       "kind": "case",
@@ -18971,6 +19042,30 @@
       "excerpt": "กระทรวงดิจิทัลเพื่อเศรษฐกิจและสังคม ต้อนรับคณะผู้บริหารโรงพยาบาลรามาธิบดีในการหารือความร่วมมือด้านดิจิทัลสุขภาพ (Digital Health) และการนำนวัตกรรม AI มาประยุกต์ใช้ในระบบการแพทย์ของไทย โดยมีเป้าหมายเพื่อยกระดับมาตรฐานการบร",
       "path": "20_Posts/mdes-20260724-11329",
       "degree": 7
+    },
+    {
+      "id": "20_Posts/MDES-AFNC-aggregator-2027-01-01-fake-news-2569-44m-ai-warning-2570",
+      "title": "ดีอีเผยสถิติข่าวปลอมปี พ.ศ. 2569 ตรวจพบกว่า 44.8 ล้านข้อความ หมวดนโยบายรัฐบาลสูงสุด 68% จับตา AI เร่งผลิตข่าวเท็จปี พ.ศ. 2570",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2027-01-01",
+      "case_id": "MDES-AFNC-aggregator-2027-01-01-fake-news-2569-44m-ai-warning-2570",
+      "crime_type": "ดิจิทัลและปัญญาประดิษฐ์",
+      "bureau": "กระทรวงดิจิทัลฯ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กระทรวงดีอี",
+        "AFNC",
+        "ข่าวปลอม",
+        "AI",
+        "Deepfake",
+        "นโยบายรัฐบาล"
+      ],
+      "excerpt": "เมื่อวันที่ 1 มกราคม พ.ศ. 2570 กระทรวงดิจิทัลเพื่อเศรษฐกิจและสังคม (ดีอี) โดยศูนย์ต่อต้านข่าวปลอมประเทศไทย (Anti-Fake News Center: AFNC) เปิดเผยรายงานสรุปผลการติดตาม ตรวจสอบ และรับแจ้งข่าวปลอมประจำปี พ.ศ. 2569 ซึ่งเก็บข้",
+      "path": "20_Posts/MDES-AFNC-aggregator-2027-01-01-fake-news-2569-44m-ai-warning-2570",
+      "degree": 12
     },
     {
       "id": "20_Posts/mdes-afnc-aoc-visit-20260618",
@@ -21353,6 +21448,30 @@
       "degree": 11
     },
     {
+      "id": "20_Posts/MFA-aggregator-2027-01-02-online-emergency-hub-israel-iran-conflict",
+      "title": "กต. เปิดศูนย์สถานการณ์ฉุกเฉินออนไลน์ตลอด 24 ชม. หลังความขัดแย้งอิสราเอล–อิหร่านปะทุ เตือนคนไทยกว่า 76,250 คนเฝ้าระวังสูงสุด",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2027-01-02",
+      "case_id": "MFA-aggregator-2027-01-02-online-emergency-hub-israel-iran-conflict",
+      "crime_type": "การต่างประเทศและความมั่นคง",
+      "bureau": "กระทรวงการต่างประเทศ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กระทรวงการต่างประเทศ",
+        "อิสราเอล",
+        "อิหร่าน",
+        "ตะวันออกกลาง",
+        "แรงงานไทย",
+        "อพยพ"
+      ],
+      "excerpt": "เมื่อวันที่ 2 มกราคม พ.ศ. 2570 มีรายงานว่ากระทรวงการต่างประเทศของไทยได้เปิดดำเนินการศูนย์สถานการณ์ฉุกเฉินออนไลน์ตลอด 24 ชั่วโมง เพื่อติดตามสถานการณ์ความตึงเครียดทางทหารในภูมิภาคตะวันออกกลางอย่างใกล้ชิด ภายหลังเกิดการโจมต",
+      "path": "20_Posts/MFA-aggregator-2027-01-02-online-emergency-hub-israel-iran-conflict",
+      "degree": 12
+    },
+    {
       "id": "20_Posts/mfa-anutin-asean-vision-20260804",
       "title": "Anutin urges stronger ASEAN unity amid global challenges",
       "kind": "case",
@@ -21736,6 +21855,30 @@
       "excerpt": "ดร.ปณิธาน วัฒนายากร ผู้เชี่ยวชาญด้านความมั่นคงและการต่างประเทศ เรียกร้องให้ไทยสร้างกลไกประสานงานกลางด้านการต่างประเทศอย่างเป็นระบบ หลังรองนายกรัฐมนตรีและรัฐมนตรีต่างประเทศ สีหศักดิ์ พวงเกตุแก้ว วิจารณ์ผู้รายงานพิเศษ UN ด",
       "path": "20_Posts/mfa-proactive-diplomacy-un-cambodia-20260804",
       "degree": 10
+    },
+    {
+      "id": "20_Posts/MFA-SPM-aggregator-2026-12-31-pm-clarifies-mahan-air-us-iran-neutrality",
+      "title": "นายกฯ ย้ำสหรัฐฯ–อิหร่านเป็นมิตรประเทศทั้งคู่ แจงไทยใช้สิทธิควบคุมน่านฟ้าป้องกันความขัดแย้งลุกลาม เร่งอิหร่านรับผู้โดยสารตกค้างกลับ",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-31",
+      "case_id": "MFA-SPM-aggregator-2026-12-31-pm-clarifies-mahan-air-us-iran-neutrality",
+      "crime_type": "การต่างประเทศและความมั่นคง",
+      "bureau": "สำนักโฆษก",
+      "area": "",
+      "status": "",
+      "tags": [
+        "อนุทิน",
+        "Mahan Air",
+        "อิหร่าน",
+        "สหรัฐอเมริกา",
+        "น่านฟ้าไทย",
+        "การทูต"
+      ],
+      "excerpt": "เมื่อวันที่ 31 ธันวาคม พ.ศ. 2569 นายอนุทิน ชาญวีรกูล นายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงมหาดไทย ได้ให้สัมภาษณ์ชี้แจงจุดยืนของรัฐบาลไทยกรณีข้อพิพาทและแรงกดดันทางการทูตสืบเนื่องจากการระงับหรือควบคุมเที่ยวบินของสายการบินอิ",
+      "path": "20_Posts/MFA-SPM-aggregator-2026-12-31-pm-clarifies-mahan-air-us-iran-neutrality",
+      "degree": 12
     },
     {
       "id": "20_Posts/mfa-spokesperson-rebuts-cambodia-20260914",
@@ -22124,6 +22267,54 @@
       "excerpt": "ภาคเหนือของไทยสร้างห้องปลอดฝุ่นเสร็จแล้ว 57 ห้อง ใน 16 สถานที่ ครอบคลุมจังหวัดเชียงใหม่ เชียงราย ลำพูน และลำปาง ก่อนเข้าสู่ฤดูหมอกควันประจำปี นายยศชนัน วงศ์สวัสดิ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการอุดมศึกษา วิทย",
       "path": "20_Posts/MHESI-aggregator-2026-12-20-dust-free-rooms-north-57",
       "degree": 13
+    },
+    {
+      "id": "20_Posts/MHESI-aggregator-2026-12-31-north-cross-border-toxin-committee-export-control",
+      "title": "อว. ประชุมคณะอนุฯ แก้สารพิษข้ามพรมแดนภาคเหนือ พิจารณาคุมส่งออกสารเคมี-เครื่องจักรเหมือง และเร่งประกาศห้ามนำผ่านแร่ 10 ชนิด",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-31",
+      "case_id": "MHESI-aggregator-2026-12-31-north-cross-border-toxin-committee-export-control",
+      "crime_type": "สิ่งแวดล้อมและการจัดการน้ำ",
+      "bureau": "กระทรวง อว.",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กระทรวง อว.",
+        "สารพิษข้ามพรมแดน",
+        "แม่น้ำกก",
+        "แม่น้ำสาย",
+        "เหมืองแร่",
+        "เชียงราย"
+      ],
+      "excerpt": "รายงานเมื่อวันที่ 31 ธันวาคม พ.ศ. 2569 ระบุว่า ศาสตราจารย์ยศชนัน วงศ์สวัสดิ์ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม (อว.) ได้เป็นประธานการประชุมคณะอนุกรรมการนโยบายและบูรณาการการแ",
+      "path": "20_Posts/MHESI-aggregator-2026-12-31-north-cross-border-toxin-committee-export-control",
+      "degree": 12
+    },
+    {
+      "id": "20_Posts/MHESI-aggregator-2027-01-02-world-bank-traceability-mining-toxins",
+      "title": "รัฐบาลผนึกธนาคารโลกพัฒนาระบบ Traceability สืบต้นตอสารพิษเหมืองข้ามแดน พร้อมทำบัญชีทุนทางธรรมชาติ คาดเห็นผล 6–8 เดือน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2027-01-02",
+      "case_id": "MHESI-aggregator-2027-01-02-world-bank-traceability-mining-toxins",
+      "crime_type": "สิ่งแวดล้อมและการจัดการน้ำ",
+      "bureau": "กระทรวง อว.",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ธนาคารโลก",
+        "World Bank",
+        "Traceability",
+        "สารพิษเหมือง",
+        "บัญชีทุนทางธรรมชาติ",
+        "ภาคเหนือ"
+      ],
+      "excerpt": "เมื่อวันที่ 2 มกราคม พ.ศ. 2570 ร้อยเอกหญิงภัทร์ดารัสมิ์ ทองสลวยกร รองโฆษกประจำสำนักนายกรัฐมนตรี เปิดเผยความคืบหน้าการยกระดับกลไกแก้ไขปัญหาสารปนเปื้อนจากกิจการเหมืองแร่ข้ามพรมแดน โดยระบุว่าศาสตราจารย์ยศชนัน วงศ์สวัสดิ์ รอ",
+      "path": "20_Posts/MHESI-aggregator-2027-01-02-world-bank-traceability-mining-toxins",
+      "degree": 12
     },
     {
       "id": "20_Posts/MHESI-gistda.or.th-2026-08-18-gistda-space-tech-flood-drought-central-region",
@@ -24462,6 +24653,30 @@
       "degree": 13
     },
     {
+      "id": "20_Posts/MOC-DIP-aggregator-2027-01-02-thai-efta-fta-effective-ip-upgrade",
+      "title": "FTA ไทย–เอฟตาเริ่มมีผล 1 ม.ค. พ.ศ. 2570 กรมทรัพย์สินทางปัญญายกระดับคุ้มครอง IP ดึงลงทุนยุโรป 4 ประเทศ",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2027-01-02",
+      "case_id": "MOC-DIP-aggregator-2027-01-02-thai-efta-fta-effective-ip-upgrade",
+      "crime_type": "การค้าระหว่างประเทศ",
+      "bureau": "กระทรวงพาณิชย์",
+      "area": "",
+      "status": "",
+      "tags": [
+        "FTA",
+        "ไทย-เอฟตา",
+        "EFTA",
+        "ทรัพย์สินทางปัญญา",
+        "สวิตเซอร์แลนด์",
+        "กระทรวงพาณิชย์"
+      ],
+      "excerpt": "เมื่อวันที่ 2 มกราคม พ.ศ. 2570 นางสาวจิตติมา ศรีถาพร อธิบดีกรมทรัพย์สินทางปัญญา กระทรวงพาณิชย์ เปิดเผยว่า กรมทรัพย์สินทางปัญญาพร้อมรองรับการบังคับใช้ความตกลงการค้าเสรี (FTA) ระหว่างไทยกับสมาคมการค้าเสรีแห่งยุโรป หรือเอฟต",
+      "path": "20_Posts/MOC-DIP-aggregator-2027-01-02-thai-efta-fta-effective-ip-upgrade",
+      "degree": 12
+    },
+    {
       "id": "20_Posts/MOC-DIP-official-2026-10-02-global-innovation-index-2026-rank44",
       "title": "กรมทรัพย์สินทางปัญญาชี้ไทยขยับขึ้นอันดับ 44 ของโลกในดัชนีนวัตกรรมโลก 2569",
       "kind": "case",
@@ -24922,6 +25137,30 @@
       "excerpt": "กรมการค้าภายใน กระทรวงพาณิชย์ นำโดยนายวิทยากร มณี อธิบดีกรมการค้าภายใน จัดประชุมร่วมกับห้างค้าปลีกสมัยใหม่ ร้านสะดวกซื้อ และตลาดสดรายใหญ่ทั่วประเทศ เมื่อวันที่ 27 กันยายน 2569 ตามข้อสั่งการของนางสาวศุภจี สุธรรมพันธุ์ รอง",
       "path": "20_Posts/MOC-prd-2026-09-28-retailers-flood-price-control",
       "degree": 7
+    },
+    {
+      "id": "20_Posts/MOC-TPSO-aggregator-2027-01-02-us-ai-chip-export-control-trusted-partner",
+      "title": "สหรัฐฯ จ่อคุมเข้มส่งออกชิป AI สนค. ชี้ไทยเสี่ยงต้นทุนเพิ่มแต่มีโอกาสรับย้ายฐาน แนะเร่งยกระดับสู่ Trusted Partner",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2027-01-02",
+      "case_id": "MOC-TPSO-aggregator-2027-01-02-us-ai-chip-export-control-trusted-partner",
+      "crime_type": "การค้าและเทคโนโลยีขั้นสูง",
+      "bureau": "กระทรวงพาณิชย์",
+      "area": "",
+      "status": "",
+      "tags": [
+        "สนค.",
+        "ชิป AI",
+        "สหรัฐอเมริกา",
+        "ส่งออก",
+        "ศูนย์ข้อมูล",
+        "เซมิคอนดักเตอร์"
+      ],
+      "excerpt": "เมื่อวันที่ 2 มกราคม พ.ศ. 2570 นายนันทพงษ์ จิระเลิศพงษ์ ผู้อำนวยการสำนักงานนโยบายและยุทธศาสตร์การค้า (สนค.) กระทรวงพาณิชย์ เปิดเผยรายงานติดตามมาตรการควบคุมเทคโนโลยีของสหรัฐอเมริกา หลังจากเมื่อวันที่ 21 ธันวาคม พ.ศ. 2569 ",
+      "path": "20_Posts/MOC-TPSO-aggregator-2027-01-02-us-ai-chip-export-control-trusted-partner",
+      "degree": 12
     },
     {
       "id": "20_Posts/moc-trade-gold-summit-20260705-001",
@@ -26165,6 +26404,30 @@
       "degree": 13
     },
     {
+      "id": "20_Posts/MOF-BOT-aggregator-2026-12-30-cybersecurity-taskforce-new-year-holiday",
+      "title": "คลัง-ธปท. ตั้งทีมเฉพาะกิจรับมือภัยไซเบอร์ตลอด 24 ชม. ช่วงหยุดยาวปีใหม่ 2570 ยันข้อมูล ธ.ก.ส. ไม่ได้รั่วจากระบบธนาคารโดยตรง",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-30",
+      "case_id": "MOF-BOT-aggregator-2026-12-30-cybersecurity-taskforce-new-year-holiday",
+      "crime_type": "ความมั่นคงปลอดภัยไซเบอร์และการเงิน",
+      "bureau": "กระทรวงการคลัง",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กระทรวงการคลัง",
+        "ธปท.",
+        "ภัยไซเบอร์",
+        "ธ.ก.ส.",
+        "สมาคมธนาคารไทย",
+        "ปีใหม่ 2570"
+      ],
+      "excerpt": "เมื่อวันที่ 30 ธันวาคม พ.ศ. 2569 นายเอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการคลัง สั่งการให้หน่วยงานภาครัฐและรัฐวิสาหกิจทั้งหมดในกำกับดูแลยกระดับการเฝ้าระวังภัยคุกคามทางไซเบอร์ตลอด 24 ชั่วโมงในช่",
+      "path": "20_Posts/MOF-BOT-aggregator-2026-12-30-cybersecurity-taskforce-new-year-holiday",
+      "degree": 12
+    },
+    {
       "id": "20_Posts/MOF-customs.go.th-2026-08-19-bangkok-customs-office-inspection-policy",
       "title": "รักษาการที่ปรึกษาด้านพัฒนาการจัดเก็บภาษี กรมศุลกากร ตรวจเยี่ยมมอบนโยบายสำนักงานศุลกากรกรุงเทพ",
       "kind": "case",
@@ -27067,6 +27330,29 @@
       ],
       "excerpt": "คณะรัฐมนตรีมีมติเห็นชอบตามข้อเสนอของสภาความมั่นคงแห่งชาติ (สมช.) ขยายระยะเวลาดำเนินการแก้ไขปัญหาสถานะบุคคลของกลุ่มผู้ที่อยู่อาศัยในประเทศไทยเป็นระยะเวลานาน รวมถึงเด็กที่เกิดในประเทศไทยแต่ยังไม่มีสัญชาติหรือสถานะบุคคลที่ช",
       "path": "20_Posts/moi-nationality-status-extension-20260630",
+      "degree": 10
+    },
+    {
+      "id": "20_Posts/MOI-official-2026-12-31-damrongtham-24h-oss-new-year-2570",
+      "title": "ปลัด มท. สั่งศูนย์ดำรงธรรมจังหวัด–อำเภอ เปิดบริการ One Stop Service และสายด่วน 1567 ตลอด 24 ชม. ช่วงหยุดยาวปีใหม่ พ.ศ. 2570",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-31",
+      "case_id": "MOI-official-2026-12-31-damrongtham-24h-oss-new-year-2570",
+      "crime_type": "การบริหารราชการและบริการประชาชน",
+      "bureau": "กระทรวงมหาดไทย",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กระทรวงมหาดไทย",
+        "ศูนย์ดำรงธรรม",
+        "สายด่วน 1567",
+        "One Stop Service",
+        "ปีใหม่ 2570"
+      ],
+      "excerpt": "เมื่อวันที่ 31 ธันวาคม พ.ศ. 2569 เว็บไซต์รัฐบาลไทยรายงานว่า นายอรรษิษฐ์ สัมพันธรัตน์ ปลัดกระทรวงมหาดไทย เปิดเผยข้อสั่งการให้ศูนย์ดำรงธรรมจังหวัดและศูนย์ดำรงธรรมอำเภอทั่วประเทศเปิดให้บริการในรูปแบบศูนย์บริการร่วมและศูนย์บ",
+      "path": "20_Posts/MOI-official-2026-12-31-damrongtham-24h-oss-new-year-2570",
       "degree": 10
     },
     {
@@ -28628,6 +28914,53 @@
       "degree": 7
     },
     {
+      "id": "20_Posts/MOPH-official-2027-01-01-cannabis-export-nsw-system-launch",
+      "title": "ดีเดย์ 1 ม.ค. พ.ศ. 2570 สธ. เปิดระบบแจ้งส่งออกกัญชาออนไลน์เชื่อม NSW กรมศุลกากรแบบเรียลไทม์ เตือนลักลอบโทษคุกสูงสุด 10 ปี",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2027-01-01",
+      "case_id": "MOPH-official-2027-01-01-cannabis-export-nsw-system-launch",
+      "crime_type": "สาธารณสุขและการกำกับดูแล",
+      "bureau": "กระทรวงสาธารณสุข",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กัญชา",
+        "NSW",
+        "กรมศุลกากร",
+        "กระทรวงสาธารณสุข",
+        "ส่งออก",
+        "รัฐบาลดิจิทัล"
+      ],
+      "excerpt": "เมื่อวันที่ 1 มกราคม พ.ศ. 2570 กรมประชาสัมพันธ์เผยแพร่คำแถลงของนางสาวพลอยทะเล ลักษมีแสงจันทร์ รองโฆษกประจำสำนักนายกรัฐมนตรี ระบุว่ารัฐบาลเดินหน้ายกระดับบริการภาครัฐตามพระราชบัญญัติการปฏิบัติราชการทางอิเล็กทรอนิกส์ พ.ศ. 2",
+      "path": "20_Posts/MOPH-official-2027-01-01-cannabis-export-nsw-system-launch",
+      "degree": 12
+    },
+    {
+      "id": "20_Posts/MOPH-official-2027-01-01-health-checkup-153m-registered",
+      "title": "สธ. เผยยอดลงทะเบียนตรวจสุขภาพรับปีใหม่ พ.ศ. 2570 ทะลุ 1.53 ล้านราย ครอบคลุม 76 จังหวัด กลุ่มอายุ 60 ปีขึ้นไปสูงสุด",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2027-01-01",
+      "case_id": "MOPH-official-2027-01-01-health-checkup-153m-registered",
+      "crime_type": "สาธารณสุขและการกำกับดูแล",
+      "bureau": "กระทรวงสาธารณสุข",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กระทรวงสาธารณสุข",
+        "ตรวจสุขภาพ",
+        "ของขวัญปีใหม่ 2570",
+        "ป้องกันโรค",
+        "76 จังหวัด"
+      ],
+      "excerpt": "เมื่อวันที่ 1 มกราคม พ.ศ. 2570 นางสาวลลิดา เพริศวิวัฒนา รองโฆษกประจำสำนักนายกรัฐมนตรี เปิดเผยผลความคืบหน้าโครงการตรวจสุขภาพตามกลุ่มวัยภายใต้แนวคิด “เช็กก่อน ชิลกว่า สุขภาพดีทุกวัย” ซึ่งกระทรวงสาธารณสุขจัดขึ้นเป็นหนึ่งในข",
+      "path": "20_Posts/MOPH-official-2027-01-01-health-checkup-153m-registered",
+      "degree": 10
+    },
+    {
       "id": "20_Posts/moph-pr-343664-20260627",
       "title": "สธ.ไทยร่วมประชุมอาเซียนบวก 3 พร้อมจับมือ 4 คู่เจรจาดันนวัตกรรมสุขภาพสูงวัย-One Health-ดิจิทัล-การแพทย์ดั้งเดิม",
       "kind": "case",
@@ -29369,6 +29702,29 @@
       "degree": 12
     },
     {
+      "id": "20_Posts/MOT-aggregator-2026-12-31-bts-mrt-bmta-extend-hours-2am-countdown",
+      "title": "คืนส่งท้ายปีเก่า พ.ศ. 2569 รถไฟฟ้าทุกสายและรถเมล์ ขสมก. ขยายเวลาเปิดให้บริการถึงตี 2 รองรับประชาชนร่วมงานเคานต์ดาวน์",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-31",
+      "case_id": "MOT-aggregator-2026-12-31-bts-mrt-bmta-extend-hours-2am-countdown",
+      "crime_type": "คมนาคมและการเดินทาง",
+      "bureau": "กระทรวงคมนาคม",
+      "area": "",
+      "status": "",
+      "tags": [
+        "รถไฟฟ้า",
+        "ขสมก.",
+        "เคานต์ดาวน์ 2570",
+        "ขนส่งสาธารณะ",
+        "กระทรวงคมนาคม"
+      ],
+      "excerpt": "เมื่อวันที่ 31 ธันวาคม พ.ศ. 2569 ผู้ให้บริการระบบขนส่งสาธารณะในกรุงเทพมหานครและปริมณฑลขยายเวลาเปิดให้บริการทั้งระบบรถไฟฟ้าทุกสายและรถโดยสารประจำทางขององค์การขนส่งมวลชนกรุงเทพ (ขสมก.) ไปจนถึงเวลา 02.00 น. ของวันที่ 1 มกรา",
+      "path": "20_Posts/MOT-aggregator-2026-12-31-bts-mrt-bmta-extend-hours-2am-countdown",
+      "degree": 10
+    },
+    {
       "id": "20_Posts/MOT-dlt.go.th-2026-08-18-dlt-traffic-ticket-tax-renewal-policy-august-2026",
       "title": "สตช. จับมือกรมการขนส่งทางบก เชื่อมข้อมูลใบสั่งจราจรรูปแบบใหม่ ค้างชำระไม่ได้ป้ายภาษี เริ่มบังคับใช้ 1 สิงหาคม 2569",
       "kind": "case",
@@ -29591,6 +29947,30 @@
       "excerpt": "นายพิพัฒน์ รัชกิจประการ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงคมนาคม แถลงอย่างเป็นทางการภายหลังการประชุมร่วมกับกลุ่ม SEC Watch (กลุ่มศึกษาการพัฒนาเขตเศรษฐกิจพิเศษภาคใต้) ว่า รัฐบาลตัดสินใจยกเลิกการเสนอร่าง พ.ร.บ.ระเบียง",
       "path": "20_Posts/mot-sec-bill-withdrawn-southern-committee-20260630",
       "degree": 11
+    },
+    {
+      "id": "20_Posts/MOT-SRT-official-2026-12-30-extra-5-trains-new-year-2570",
+      "title": "รฟท. จัดขบวนรถเสริมพิเศษ 5 ขบวน รับเทศกาลปีใหม่ พ.ศ. 2570 คาดผู้โดยสารเดินทางวันที่ 30 ธ.ค. 2569 กว่า 104,400 คน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-30",
+      "case_id": "MOT-SRT-official-2026-12-30-extra-5-trains-new-year-2570",
+      "crime_type": "คมนาคมและการเดินทาง",
+      "bureau": "การรถไฟฯ",
+      "area": "",
+      "status": "",
+      "tags": [
+        "รฟท.",
+        "รถไฟ",
+        "ปีใหม่ 2570",
+        "ขบวนรถเสริม",
+        "กรมประชาสัมพันธ์",
+        "คมนาคม"
+      ],
+      "excerpt": "เมื่อวันที่ 30 ธันวาคม พ.ศ. 2569 กรมประชาสัมพันธ์รายงานข้อมูลจากการรถไฟแห่งประเทศไทย (รฟท.) ระบุว่าในช่วงวันทำงานสุดท้ายก่อนเข้าสู่วันหยุดยาวเทศกาลปีใหม่ พ.ศ. 2570 คาดการณ์ว่าจะมีประชาชนเลือกเดินทางด้วยระบบรางรวมกว่า 104",
+      "path": "20_Posts/MOT-SRT-official-2026-12-30-extra-5-trains-new-year-2570",
+      "degree": 12
     },
     {
       "id": "20_Posts/MOT-thaipublica.org-2026-09-16-cancel-new-hq-building-lease",
@@ -30273,6 +30653,29 @@
       "excerpt": "การเคหะแห่งชาติ เปิดจองโครงการบ้านเอื้ออาทรปทุมธานี (บางคูวัด) ระหว่างวันที่ 1-31 สิงหาคม 2569 ภายใต้แคมเปญ \"การเคหะฯ ช่วยคนไทย\" โดยเป็นอาคารชุดสูง 5 ชั้น ขนาด 1 ห้องนอน 1 ห้องน้ำ ราคาเริ่มต้น 472,000 บาท เพียงจองในราคา ",
       "path": "20_Posts/MSDHS-nha.co.th-2026-08-18-baan-euarthorn-pathumthani-zero-interest-launch",
       "degree": 2
+    },
+    {
+      "id": "20_Posts/MSDHS-official-2026-12-30-new-year-service-points-vulnerable-groups",
+      "title": "กระทรวง พม. เปิดจุดบริการประชาชนและพักรถริมถนนสายหลัก–สายรองทั่วประเทศ ดูแลกลุ่มเปราะบางช่วงปีใหม่ พ.ศ. 2570",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-30",
+      "case_id": "MSDHS-official-2026-12-30-new-year-service-points-vulnerable-groups",
+      "crime_type": "สวัสดิการและสังคม",
+      "bureau": "กระทรวง พม.",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กระทรวง พม.",
+        "กลุ่มเปราะบาง",
+        "ปีใหม่ 2570",
+        "จุดบริการประชาชน",
+        "สวัสดิการสังคม"
+      ],
+      "excerpt": "เมื่อวันที่ 30 ธันวาคม พ.ศ. 2569 เว็บไซต์รัฐบาลไทยเผยแพร่มาตรการอำนวยความสะดวกของกระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ (พม.) โดยระบุว่า เพื่อดูแลกลุ่มเปราะบาง ทั้งเด็ก เยาวชน ผู้สูงอายุ คนพิการ และประชาชนทั่วไปให้เด",
+      "path": "20_Posts/MSDHS-official-2026-12-30-new-year-service-points-vulnerable-groups",
+      "degree": 7
     },
     {
       "id": "20_Posts/MSDHS-thaipost-2026-09-30-ladkrabang-flood-relief",
@@ -32845,6 +33248,30 @@
       "excerpt": "การประชุมคณะกรรมการกิจการกระจายเสียง กิจการโทรทัศน์ และกิจการโทรคมนาคมแห่งชาติ (บอร์ด กสทช.) เมื่อวันที่ 27 กรกฎาคม 2569 ต้องยุติลงหลังเปิดประชุมเพียง 30 นาที เนื่องจากกรรมการ 3 คน ได้แก่ นางสาวพิรงรอง รามสูต นายศุภัช ศุ",
       "path": "20_Posts/nbtc-board-collapsed-sorn-2569-20260727",
       "degree": 9
+    },
+    {
+      "id": "20_Posts/NBTC-MDES-aggregator-2026-12-30-cabinet-landing-rights-foreign-satellites",
+      "title": "ครม. เห็นชอบร่างนโยบาย Landing Rights ฉบับปรับปรุง เปิดทางดาวเทียมต่างชาติจากสมาชิก WTO ให้บริการในไทย ภายใต้การกำกับ กสทช.",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-30",
+      "case_id": "NBTC-MDES-aggregator-2026-12-30-cabinet-landing-rights-foreign-satellites",
+      "crime_type": "โทรคมนาคมและการกระจายเสียง",
+      "bureau": "กสทช.",
+      "area": "",
+      "status": "",
+      "tags": [
+        "Landing Rights",
+        "ดาวเทียมต่างชาติ",
+        "กสทช.",
+        "ครม.",
+        "WTO",
+        "อุตสาหกรรมอวกาศ"
+      ],
+      "excerpt": "รายงานข่าวเมื่อวันที่ 30 ธันวาคม พ.ศ. 2569 ระบุว่าที่ประชุมคณะรัฐมนตรีเมื่อวันที่ 29 ธันวาคม พ.ศ. 2569 มีมติเห็นชอบร่างนโยบายการพิจารณาอนุญาตให้ใช้ดาวเทียมต่างชาติในการให้บริการในประเทศไทย (Landing Rights) ฉบับปรับปรุง ต",
+      "path": "20_Posts/NBTC-MDES-aggregator-2026-12-30-cabinet-landing-rights-foreign-satellites",
+      "degree": 12
     },
     {
       "id": "20_Posts/nbtc-official-2026-06-28-001",
@@ -38393,6 +38820,54 @@
       "degree": 5
     },
     {
+      "id": "20_Posts/SPM-DDPM-official-2026-12-31-pm-orders-countdown-safety-ev-return-prep",
+      "title": "นายกฯ กำชับดูแลความปลอดภัยคืนเคานต์ดาวน์ปีใหม่ พ.ศ. 2570 สั่งบริหารจราจร–จุดชาร์จ EV และเตรียมพร้อมรับการเดินทางกลับ 2 ม.ค.",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2026-12-31",
+      "case_id": "SPM-DDPM-official-2026-12-31-pm-orders-countdown-safety-ev-return-prep",
+      "crime_type": "ความปลอดภัยสาธารณะ",
+      "bureau": "สำนักโฆษก",
+      "area": "",
+      "status": "",
+      "tags": [
+        "อนุทิน",
+        "ศปถ.",
+        "รถยนต์ไฟฟ้า",
+        "EV",
+        "ปีใหม่ 2570",
+        "เดินทางขากลับ"
+      ],
+      "excerpt": "เมื่อวันที่ 31 ธันวาคม พ.ศ. 2569 กรมประชาสัมพันธ์รายงานว่า นายอนุทิน ชาญวีรกูล นายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงมหาดไทย ได้ร่วมติดตามการประชุมคณะอนุกรรมการเฉพาะกิจศูนย์อำนวยการป้องกันและลดอุบัติเหตุทางถนนตลอดทั้งปี เพ",
+      "path": "20_Posts/SPM-DDPM-official-2026-12-31-pm-orders-countdown-safety-ev-return-prep",
+      "degree": 12
+    },
+    {
+      "id": "20_Posts/SPM-official-2027-01-01-pm-new-year-address-2570-agenda",
+      "title": "นายกฯ ส่งคำปราศรัยปีใหม่ พ.ศ. 2570 ชูผลงานเจ้าภาพประชุม IMF–World Bank เดินหน้าสู่ OECD และลงทุนเพื่ออนาคต",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2027-01-01",
+      "case_id": "SPM-official-2027-01-01-pm-new-year-address-2570-agenda",
+      "crime_type": "นโยบายรัฐบาลและเศรษฐกิจ",
+      "bureau": "สำนักโฆษก",
+      "area": "",
+      "status": "",
+      "tags": [
+        "อนุทิน",
+        "ปีใหม่ 2570",
+        "OECD",
+        "IMF",
+        "การลงทุน",
+        "GDP"
+      ],
+      "excerpt": "เมื่อวันที่ 1 มกราคม พ.ศ. 2570 นายเอกภพ เพียรพิเศษ โฆษกประจำสำนักนายกรัฐมนตรี เปิดเผยคำปราศรัยเนื่องในโอกาสวันขึ้นปีใหม่ พุทธศักราช 2570 ของนายอนุทิน ชาญวีรกูล นายกรัฐมนตรี ซึ่งส่งความปรารถนาดีและกำลังใจแก่ประชาชนชาวไทยท",
+      "path": "20_Posts/SPM-official-2027-01-01-pm-new-year-address-2570-agenda",
+      "degree": 12
+    },
+    {
       "id": "20_Posts/spm-sln-16766-20260626",
       "title": "เลขาธิการนายกรัฐมนตรี เข้าร่วมพิธีเจริญพระพุทธมนต์และทำบุญตักบาตรถวายพระราชกุศลสมเด็จพระอริยวงศาคตญาณ สมเด็จพระสังฆราช สกลมหาสังฆปริณายก เนื่องในโอกาสฉลองพระชนมายุ 99 พรรษา",
       "kind": "case",
@@ -39037,6 +39512,29 @@
       "excerpt": "นางจิระวดี คุณทรัพย์ รองผู้ว่าการการท่องเที่ยวแห่งประเทศไทย (ททท.) ด้านตลาดยุโรป อเมริกา ตะวันออกกลาง และแอฟริกา เปิดเผยว่า ททท. ได้เร่งประสานความร่วมมือกับหน่วยงานภาครัฐ ภาคเอกชน และพันธมิตรในอุตสาหกรรมท่องเที่ยว เพื่อป",
       "path": "20_Posts/TAT-aggregator-2026-11-28-tat-norse-atlantic-collapse-159536-seats-uk-nordic-plan-nov28",
       "degree": 12
+    },
+    {
+      "id": "20_Posts/TAT-aggregator-2027-01-02-new-year-tourism-20440m-410k-foreign",
+      "title": "ททท. คาดปีใหม่ พ.ศ. 2570 เงินสะพัด 20,440 ล้านบาท ต่างชาติเที่ยวไทย 4.1 แสนคน พร้อมเผยยอดสะสมปี พ.ศ. 2569 กว่า 31 ล้านคน",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2027-01-02",
+      "case_id": "TAT-aggregator-2027-01-02-new-year-tourism-20440m-410k-foreign",
+      "crime_type": "การท่องเที่ยวและบริการ",
+      "bureau": "ททท.",
+      "area": "",
+      "status": "",
+      "tags": [
+        "ททท.",
+        "ท่องเที่ยว",
+        "ปีใหม่ 2570",
+        "นักท่องเที่ยวต่างชาติ",
+        "เงินสะพัด"
+      ],
+      "excerpt": "เมื่อวันที่ 2 มกราคม พ.ศ. 2570 การท่องเที่ยวแห่งประเทศไทย (ททท.) เปิดเผยตัวเลขคาดการณ์สถานการณ์การท่องเที่ยวช่วงเทศกาลปีใหม่ พ.ศ. 2570 ระหว่างวันที่ 31 ธันวาคม พ.ศ. 2569 ถึง 3 มกราคม พ.ศ. 2570 โดยประเมินว่าจะสร้างรายได้ห",
+      "path": "20_Posts/TAT-aggregator-2027-01-02-new-year-tourism-20440m-410k-foreign",
+      "degree": 11
     },
     {
       "id": "20_Posts/TAT-direct-2026-12-28-amazing-thailand-countdown-2027",
@@ -40904,6 +41402,30 @@
       "excerpt": "กรมอุตุนิยมวิทยาออกประกาศเตือนสภาพอากาศในช่วงวันที่ 26–29 ธันวาคม 2569 โดยระบุว่ามวลอากาศเย็นกำลังแรงจากประเทศจีนแผ่ลงมาปกคลุมประเทศไทยตอนบน ส่งผลให้ภาคเหนือ ภาคตะวันออกเฉียงเหนือ ภาคกลาง รวมถึงกรุงเทพมหานครและปริมณฑล มี",
       "path": "20_Posts/TMD-aggregator-2026-12-28-cold-wave-warning-3-8c",
       "degree": 11
+    },
+    {
+      "id": "20_Posts/TMD-aggregator-2027-01-02-cold-air-mass-2-5-jan-2570",
+      "title": "กรมอุตุฯ พยากรณ์ 2–5 ม.ค. พ.ศ. 2570 มวลอากาศเย็นระลอกใหม่แผ่ปกคลุม อีสานอุณหภูมิลดลง 1–3 องศาฯ ช่วยคลี่คลายฝุ่น PM2.5",
+      "kind": "case",
+      "folder": "20_Posts",
+      "entity_group": null,
+      "date": "2027-01-02",
+      "case_id": "TMD-aggregator-2027-01-02-cold-air-mass-2-5-jan-2570",
+      "crime_type": "สภาพอากาศและสิ่งแวดล้อม",
+      "bureau": "กรมอุตุนิยมวิทยา",
+      "area": "",
+      "status": "",
+      "tags": [
+        "กรมอุตุนิยมวิทยา",
+        "มวลอากาศเย็น",
+        "PM2.5",
+        "ภาคอีสาน",
+        "ภาคใต้",
+        "มกราคม 2570"
+      ],
+      "excerpt": "เมื่อวันที่ 2 มกราคม พ.ศ. 2570 กรมอุตุนิยมวิทยาเปิดเผยผลการพยากรณ์อากาศประจำวัน โดยระบุว่าบริเวณความกดอากาศสูงหรือมวลอากาศเย็นกำลังปานกลางถึงค่อนข้างแรงระลอกใหม่จากประเทศจีนได้แผ่ลงมาปกคลุมประเทศไทยตอนบนและทะเลจีนใต้แล้ว",
+      "path": "20_Posts/TMD-aggregator-2027-01-02-cold-air-mass-2-5-jan-2570",
+      "degree": 8
     },
     {
       "id": "20_Posts/tmd-bavi-typhoon-20260705-001",
@@ -48311,6 +48833,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/esg-และคาร์บอน",
+      "title": "ESG และคาร์บอน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/esg-และคาร์บอน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/financial-inclusion",
       "title": "Financial Inclusion",
       "kind": "entity",
@@ -49073,7 +49612,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/sme",
-      "degree": 39
+      "degree": 40
     },
     {
       "id": "30_Entities/Sectors/sme_support",
@@ -49669,6 +50208,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/กฎหมายและกำกับดูแล",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Sectors/กฎหมายและทรัพย์สินทางปัญญา",
+      "title": "กฎหมายและทรัพย์สินทางปัญญา",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/กฎหมายและทรัพย์สินทางปัญญา",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/กฎหมายและบัญชี",
@@ -50501,7 +51057,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การค้าระหว่างประเทศ",
-      "degree": 25
+      "degree": 26
     },
     {
       "id": "30_Entities/Sectors/การค้าและการลงทุน",
@@ -50552,7 +51108,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การเงิน",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "30_Entities/Sectors/การเงินการคลัง",
@@ -50586,7 +51142,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การเงินการธนาคาร",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/การเงินดิจิทัล",
@@ -50725,6 +51281,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Sectors/การจัดงานอีเวนต์",
+      "title": "การจัดงานอีเวนต์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/การจัดงานอีเวนต์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/การจัดซื้อจัดจ้าง",
       "title": "การจัดซื้อจัดจ้าง",
       "kind": "entity",
@@ -50773,7 +51346,24 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การต่างประเทศ",
-      "degree": 8
+      "degree": 9
+    },
+    {
+      "id": "30_Entities/Sectors/การต่างประเทศและความมั่นคง",
+      "title": "การต่างประเทศและความมั่นคง",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/การต่างประเทศและความมั่นคง",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/การท่องเที่ยว",
@@ -50790,7 +51380,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การท่องเที่ยว",
-      "degree": 10
+      "degree": 14
     },
     {
       "id": "30_Entities/Sectors/การท่องเที่ยวเชิงนิเวศ",
@@ -50909,6 +51499,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การบินและโลจิสติกส์",
+      "degree": 2
+    },
+    {
+      "id": "30_Entities/Sectors/การบินและอากาศยาน",
+      "title": "การบินและอากาศยาน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/การบินและอากาศยาน",
       "degree": 1
     },
     {
@@ -51181,7 +51788,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/การส่งออก",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Sectors/กำกับดูแลการเงิน",
@@ -51266,7 +51873,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เกษตร",
-      "degree": 48
+      "degree": 49
     },
     {
       "id": "30_Entities/Sectors/เกษตร-ปศุสัตว์",
@@ -51555,7 +52162,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ขนส่ง",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/ขนส่งทางทะเล",
@@ -51623,7 +52230,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
-      "degree": 13
+      "degree": 16
     },
     {
       "id": "30_Entities/Sectors/ขนส่งสาธารณะ",
@@ -51709,6 +52316,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/ข้อมูลภาครัฐ",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Sectors/ข้อมูลและเทคโนโลยี-gis",
+      "title": "ข้อมูลและเทคโนโลยี GIS",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ข้อมูลและเทคโนโลยี-gis",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/ข้อมูลและวิเคราะห์",
@@ -52065,7 +52689,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ความปลอดภัยสาธารณะ",
-      "degree": 3
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/ความปลอดภัยอาหาร",
@@ -52099,7 +52723,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ความมั่นคง",
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "30_Entities/Sectors/ความมั่นคงชายแดน",
@@ -52167,7 +52791,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ความมั่นคงปลอดภัยไซเบอร์",
-      "degree": 5
+      "degree": 7
     },
     {
       "id": "30_Entities/Sectors/ความมั่นคงพลังงาน",
@@ -52252,7 +52876,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ค้าปลีก",
-      "degree": 19
+      "degree": 21
     },
     {
       "id": "30_Entities/Sectors/ค้าปลีกบริการ",
@@ -52782,6 +53406,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Sectors/ซอฟต์แวร์",
+      "title": "ซอฟต์แวร์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ซอฟต์แวร์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ซอฟต์แวร์บัญชี",
       "title": "ซอฟต์แวร์บัญชี",
       "kind": "entity",
@@ -52847,6 +53488,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ซีเมนต์และพลังงานทดแทน",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/เซมิคอนดักเตอร์และอิเล็กทรอนิกส์",
+      "title": "เซมิคอนดักเตอร์และอิเล็กทรอนิกส์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/เซมิคอนดักเตอร์และอิเล็กทรอนิกส์",
       "degree": 1
     },
     {
@@ -52986,6 +53644,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/ดาวเทียมและอวกาศ",
+      "title": "ดาวเทียมและอวกาศ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ดาวเทียมและอวกาศ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ดิจิทัล",
       "title": "ดิจิทัล",
       "kind": "entity",
@@ -53000,7 +53675,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ดิจิทัล",
-      "degree": 40
+      "degree": 41
     },
     {
       "id": "30_Entities/Sectors/ดิจิทัลไทยแลนด์",
@@ -53034,7 +53709,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ดิจิทัลภาครัฐ",
-      "degree": 3
+      "degree": 5
     },
     {
       "id": "30_Entities/Sectors/ดิจิทัลและ-ai",
@@ -53051,7 +53726,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ดิจิทัลและ-ai",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/ดิจิทัลและคลาวด์",
@@ -53408,7 +54083,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ท่องเที่ยว",
-      "degree": 37
+      "degree": 38
     },
     {
       "id": "30_Entities/Sectors/ท่องเที่ยวชุมชน",
@@ -53768,6 +54443,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/เทคโนโลยีจราจรอัจฉริยะ",
+      "title": "เทคโนโลยีจราจรอัจฉริยะ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/เทคโนโลยีจราจรอัจฉริยะ",
+      "degree": 2
+    },
+    {
       "id": "30_Entities/Sectors/เทคโนโลยีตรวจวัด",
       "title": "เทคโนโลยีตรวจวัด",
       "kind": "entity",
@@ -53887,6 +54579,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/เทคโนโลยีสารสนเทศ",
+      "title": "เทคโนโลยีสารสนเทศ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/เทคโนโลยีสารสนเทศ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/เทคโนโลยีสิ่งแวดล้อม",
       "title": "เทคโนโลยีสิ่งแวดล้อม",
       "kind": "entity",
@@ -53904,6 +54613,23 @@
       "degree": 3
     },
     {
+      "id": "30_Entities/Sectors/เทคโนโลยีสุขภาพ-healthtech",
+      "title": "เทคโนโลยีสุขภาพ (HealthTech)",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/เทคโนโลยีสุขภาพ-healthtech",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/โทรคมนาคม",
       "title": "โทรคมนาคม",
       "kind": "entity",
@@ -53918,7 +54644,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โทรคมนาคม",
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "30_Entities/Sectors/ธนาคาร",
@@ -54312,6 +55038,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Sectors/บริการลูกค้าและคอลเซ็นเตอร์",
+      "title": "บริการลูกค้าและคอลเซ็นเตอร์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/บริการลูกค้าและคอลเซ็นเตอร์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/บริการและสถานบันเทิง",
       "title": "บริการและสถานบันเทิง",
       "kind": "entity",
@@ -54530,7 +55273,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ประกันภัย",
-      "degree": 9
+      "degree": 11
     },
     {
       "id": "30_Entities/Sectors/ประกันภัยไซเบอร์",
@@ -54735,6 +55478,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/ปัญญาประดิษฐ์",
       "degree": 4
+    },
+    {
+      "id": "30_Entities/Sectors/ปัญญาประดิษฐ์-ai",
+      "title": "ปัญญาประดิษฐ์ (AI)",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ปัญญาประดิษฐ์-ai",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/ปิโตรเลียมและพลังงาน",
@@ -55040,7 +55800,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงาน",
-      "degree": 50
+      "degree": 52
     },
     {
       "id": "30_Entities/Sectors/พลังงานชีวภาพ",
@@ -55159,7 +55919,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/พลังงานสะอาด",
-      "degree": 16
+      "degree": 17
     },
     {
       "id": "30_Entities/Sectors/พลังงานแสงอาทิตย์",
@@ -55961,6 +56721,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/เภสัชภัณฑ์และเคมีภัณฑ์",
+      "title": "เภสัชภัณฑ์และเคมีภัณฑ์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/เภสัชภัณฑ์และเคมีภัณฑ์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/มอเตอร์เวย์",
       "title": "มอเตอร์เวย์",
       "kind": "entity",
@@ -56179,6 +56956,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ยานยนต์ไฟฟ้า",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ยานยนต์ไฟฟ้า-ev",
+      "title": "ยานยนต์ไฟฟ้า (EV)",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ยานยนต์ไฟฟ้า-ev",
       "degree": 1
     },
     {
@@ -56519,7 +57313,24 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ระบบราง",
-      "degree": 3
+      "degree": 4
+    },
+    {
+      "id": "30_Entities/Sectors/ระบบรางและขนส่งสาธารณะ",
+      "title": "ระบบรางและขนส่งสาธารณะ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ระบบรางและขนส่งสาธารณะ",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/ระบบสุขภาพ",
@@ -56604,7 +57415,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/รัฐวิสาหกิจ",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/รัฐสภา",
@@ -56825,7 +57636,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/แรงงานต่างประเทศ",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Sectors/แรงงานไทย",
@@ -56947,6 +57758,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Sectors/โรงแรมและอาหาร",
+      "title": "โรงแรมและอาหาร",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/โรงแรมและอาหาร",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ลดหย่อนภาษี",
       "title": "ลดหย่อนภาษี",
       "kind": "entity",
@@ -56978,7 +57806,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/โลจิสติกส์",
-      "degree": 36
+      "degree": 38
     },
     {
       "id": "30_Entities/Sectors/โลจิสติกส์ชายแดน",
@@ -57321,6 +58149,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/วิทยาศาสตร์และเทคโนโลยี",
+      "title": "วิทยาศาสตร์และเทคโนโลยี",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/วิทยาศาสตร์และเทคโนโลยี",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/วินัยการเงินการคลัง",
       "title": "วินัยการเงินการคลัง",
       "kind": "entity",
@@ -57335,6 +58180,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/วินัยการเงินการคลัง",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/เวชภัณฑ์และห้องปฏิบัติการ",
+      "title": "เวชภัณฑ์และห้องปฏิบัติการ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/เวชภัณฑ์และห้องปฏิบัติการ",
       "degree": 1
     },
     {
@@ -57372,6 +58234,40 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/ศุลกากรและการส่งออก",
+      "title": "ศุลกากรและการส่งออก",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ศุลกากรและการส่งออก",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/ศุลกากรและโลจิสติกส์",
+      "title": "ศุลกากรและโลจิสติกส์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/ศุลกากรและโลจิสติกส์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/ศูนย์ข้อมูล",
       "title": "ศูนย์ข้อมูล",
       "kind": "entity",
@@ -57403,7 +58299,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/ศูนย์ข้อมูล-ดิจิทัล",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Sectors/ศูนย์ดิจิทัลชุมชน",
@@ -57506,6 +58402,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/เศรษฐกิจและการค้า",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Sectors/เศรษฐกิจและการลงทุน",
+      "title": "เศรษฐกิจและการลงทุน",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/เศรษฐกิจและการลงทุน",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/เศรษฐกิจสร้างสรรค์",
@@ -57828,7 +58741,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สาธารณสุข",
-      "degree": 29
+      "degree": 31
     },
     {
       "id": "30_Entities/Sectors/สาธารณสุขดิจิทัล",
@@ -57846,6 +58759,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/สาธารณสุขดิจิทัล",
       "degree": 7
+    },
+    {
+      "id": "30_Entities/Sectors/สาธารณสุขและสมุนไพร",
+      "title": "สาธารณสุขและสมุนไพร",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/สาธารณสุขและสมุนไพร",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/สำนักงานเศรษฐกิจการเกษตร",
@@ -57930,7 +58860,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/สิ่งแวดล้อมและน้ำ",
-      "degree": 2
+      "degree": 4
     },
     {
       "id": "30_Entities/Sectors/สิ่งแวดล้อมและพลังงานสะอาด",
@@ -58239,6 +59169,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/สื่อและการประชาสัมพันธ์",
+      "title": "สื่อและการประชาสัมพันธ์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/สื่อและการประชาสัมพันธ์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/สุขภาพ",
       "title": "สุขภาพ",
       "kind": "entity",
@@ -58494,6 +59441,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Sectors/เหมืองแร่และเคมีภัณฑ์",
+      "title": "เหมืองแร่และเคมีภัณฑ์",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/เหมืองแร่และเคมีภัณฑ์",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Sectors/เหมืองแร่และปุ๋ย",
       "title": "เหมืองแร่และปุ๋ย",
       "kind": "entity",
@@ -58508,6 +59472,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Sectors/เหมืองแร่และปุ๋ย",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Sectors/เหมืองแร่และวัตถุดิบ",
+      "title": "เหมืองแร่และวัตถุดิบ",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/เหมืองแร่และวัตถุดิบ",
       "degree": 1
     },
     {
@@ -59121,6 +60102,23 @@
       "excerpt": "",
       "path": "30_Entities/Sectors/อุตสาหกรรมสีเขียว",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Sectors/อุตสาหกรรมแห่งอนาคต",
+      "title": "อุตสาหกรรมแห่งอนาคต",
+      "kind": "entity",
+      "folder": "30_Entities/Sectors",
+      "entity_group": "ภาคส่วน",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Sectors/อุตสาหกรรมแห่งอนาคต",
+      "degree": 1
     },
     {
       "id": "30_Entities/Sectors/อุตสาหกรรมออกแบบ",
@@ -60279,6 +61277,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/76-จังหวัด",
+      "title": "76 จังหวัด",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/76-จังหวัด",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/890000-visitors",
       "title": "890000 visitors",
       "kind": "entity",
@@ -60616,7 +61631,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/afnc",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/afta",
@@ -60735,7 +61750,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ai",
-      "degree": 102
+      "degree": 103
     },
     {
       "id": "30_Entities/Tags/ai-2026",
@@ -66277,7 +67292,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/deepfake",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/defa",
@@ -68232,7 +69247,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/efta",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/efta-fta",
@@ -69031,7 +70046,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ev",
-      "degree": 26
+      "degree": 27
     },
     {
       "id": "30_Entities/Tags/ev-3.5",
@@ -70153,7 +71168,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/fta",
-      "degree": 21
+      "degree": 22
     },
     {
       "id": "30_Entities/Tags/fta-ไทย-eu",
@@ -70527,7 +71542,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/gdp",
-      "degree": 15
+      "degree": 16
     },
     {
       "id": "30_Entities/Tags/gdp-2570",
@@ -72329,7 +73344,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/imf",
-      "degree": 28
+      "degree": 29
     },
     {
       "id": "30_Entities/Tags/imf-wbg",
@@ -74080,7 +75095,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/landing-rights",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/landslide",
@@ -74828,6 +75843,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/mae-moh",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/mahan-air",
+      "title": "Mahan Air",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/mahan-air",
       "degree": 1
     },
     {
@@ -76939,6 +77971,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/nsw",
+      "title": "NSW",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/nsw",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/nt",
       "title": "NT",
       "kind": "entity",
@@ -77038,7 +78087,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/oecd",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "30_Entities/Tags/offences",
@@ -77344,7 +78393,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/one-stop-service",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/online-scam",
@@ -78177,7 +79226,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/pm2.5",
-      "degree": 22
+      "degree": 23
     },
     {
       "id": "30_Entities/Tags/pm2.5-fighter",
@@ -83838,7 +84887,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/traceability",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/track-1.5",
@@ -85606,7 +86655,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/world-bank",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "30_Entities/Tags/world-bank-imf",
@@ -85827,7 +86876,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/wto",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/xgs-pon",
@@ -87153,7 +88202,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรม-ปภ.",
-      "degree": 4
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/กรมการกงสุล",
@@ -87731,7 +88780,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมประชาสัมพันธ์",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/กรมประชาสัมพันธ์-สำนักนายกรัฐมนตรี",
@@ -88054,7 +89103,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมศุลกากร",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Tags/กรมส่งเสริมการเกษตร",
@@ -88292,7 +89341,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กรมอุตุนิยมวิทยา",
-      "degree": 44
+      "degree": 45
     },
     {
       "id": "30_Entities/Tags/กรมอุตุฯ",
@@ -88601,6 +89650,40 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/กระทรวง-พม.",
+      "title": "กระทรวง พม.",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/กระทรวง-พม.",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/กระทรวง-อว.",
+      "title": "กระทรวง อว.",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/กระทรวง-อว.",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/กระทรวงกลาโหม",
       "title": "กระทรวงกลาโหม",
       "kind": "entity",
@@ -88632,7 +89715,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงการคลัง",
-      "degree": 50
+      "degree": 51
     },
     {
       "id": "30_Entities/Tags/กระทรวงการคลัง-(สำนักงานเศรษฐกิจการคลัง)",
@@ -88666,7 +89749,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงการต่างประเทศ",
-      "degree": 18
+      "degree": 19
     },
     {
       "id": "30_Entities/Tags/กระทรวงการท่องเที่ยว",
@@ -88802,7 +89885,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงคมนาคม",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "30_Entities/Tags/กระทรวงดิจิทัล",
@@ -88887,7 +89970,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงดีอี",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/กระทรวงทรัพยากรธรรมชาติและสิ่งแวดล้อม",
@@ -88955,7 +90038,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงพาณิชย์",
-      "degree": 33
+      "degree": 34
     },
     {
       "id": "30_Entities/Tags/กระทรวงมหาดไทย",
@@ -88972,7 +90055,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงมหาดไทย",
-      "degree": 14
+      "degree": 15
     },
     {
       "id": "30_Entities/Tags/กระทรวงมหาดไทย-(กรมส่งเสริมการปกครองท้องถิ่น)",
@@ -89074,7 +90157,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กระทรวงสาธารณสุข",
-      "degree": 9
+      "degree": 11
     },
     {
       "id": "30_Entities/Tags/กระทรวงอว.",
@@ -89414,7 +90497,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กลุ่มเปราะบาง",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/กลุ่มภัทร",
@@ -89499,7 +90582,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กสทช.",
-      "degree": 12
+      "degree": 13
     },
     {
       "id": "30_Entities/Tags/กสศ",
@@ -90128,7 +91211,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/กัญชา",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/กับดักรายได้ปานกลาง",
@@ -91029,7 +92112,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/การทูต",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/การทูตเศรษฐกิจ",
@@ -91641,7 +92724,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/การลงทุน",
-      "degree": 29
+      "degree": 30
     },
     {
       "id": "30_Entities/Tags/การลงทุน-ai",
@@ -93021,6 +94104,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ขนส่งสาธารณะ",
+      "title": "ขนส่งสาธารณะ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ขนส่งสาธารณะ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ขบวนการเสรีไทย",
       "title": "ขบวนการเสรีไทย",
       "kind": "entity",
@@ -93053,6 +94153,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/ขบวนพยุหยาตราทางชลมารค",
       "degree": 5
+    },
+    {
+      "id": "30_Entities/Tags/ขบวนรถเสริม",
+      "title": "ขบวนรถเสริม",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ขบวนรถเสริม",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/ขยะกระทง",
@@ -93120,7 +94237,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ขสมก.",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/ของขวัญปีใหม่",
@@ -93154,7 +94271,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ของขวัญปีใหม่-2570",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ของผิดกฎหมาย",
@@ -93868,7 +94985,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ข่าวปลอม",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/ข้าวเปลือก",
@@ -95194,7 +96311,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/คมนาคม",
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "30_Entities/Tags/คมส.",
@@ -95262,7 +96379,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ครม.",
-      "degree": 84
+      "degree": 85
     },
     {
       "id": "30_Entities/Tags/ครม.-8-ธ.ค.",
@@ -95925,7 +97042,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ความปลอดภัยทางถนน",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/ความปลอดภัยทางรังสี",
@@ -98169,7 +99286,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เคานต์ดาวน์-2570",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/เคาะประตูบ้าน",
@@ -99226,6 +100343,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/เงินสะพัด",
+      "title": "เงินสะพัด",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เงินสะพัด",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/เงินสำรอง",
       "title": "เงินสำรอง",
       "kind": "entity",
@@ -99702,6 +100836,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/จุดบริการประชาชน",
+      "title": "จุดบริการประชาชน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/จุดบริการประชาชน",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/จุลพันธ์",
       "title": "จุลพันธ์",
       "kind": "entity",
@@ -99767,7 +100918,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เจ็ดวันอันตราย",
-      "degree": 1
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/เจรจาการค้า",
@@ -100753,7 +101904,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ชิป-ai",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ชิปโฟโตนิกส์",
@@ -100855,7 +102006,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ชุดไทย",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/ชุมชน",
@@ -100957,7 +102108,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เชียงราย",
-      "degree": 14
+      "degree": 16
     },
     {
       "id": "30_Entities/Tags/เชียงแสน",
@@ -101416,7 +102567,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เซมิคอนดักเตอร์",
-      "degree": 11
+      "degree": 12
     },
     {
       "id": "30_Entities/Tags/เซี่ยงไฮ้",
@@ -102150,6 +103301,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ดาวเทียมต่างชาติ",
+      "title": "ดาวเทียมต่างชาติ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ดาวเทียมต่างชาติ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ดาวเทียมวงโคจรต่ำ",
       "title": "ดาวเทียมวงโคจรต่ำ",
       "kind": "entity",
@@ -102643,6 +103811,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/เดินทางขากลับ",
+      "title": "เดินทางขากลับ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/เดินทางขากลับ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/โดรน",
       "title": "โดรน",
       "kind": "entity",
@@ -102946,6 +104131,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ตรวจสอบรัฐบาล",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/ตรวจสุขภาพ",
+      "title": "ตรวจสุขภาพ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ตรวจสุขภาพ",
       "degree": 1
     },
     {
@@ -103439,7 +104641,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ตะวันออกกลาง",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/ตักบาตร",
@@ -104017,7 +105219,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ททท.",
-      "degree": 16
+      "degree": 17
     },
     {
       "id": "30_Entities/Tags/ทบทวนมติ",
@@ -104119,7 +105321,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ทรัพย์สินทางปัญญา",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/ทรัพยากรสัตว์น้ำ",
@@ -104306,7 +105508,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ท่องเที่ยว",
-      "degree": 41
+      "degree": 42
     },
     {
       "id": "30_Entities/Tags/ท่องเที่ยวชุมชน",
@@ -106060,6 +107262,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/ไทย-เอฟตา",
+      "title": "ไทย-เอฟตา",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ไทย-เอฟตา",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ไทยคม",
       "title": "ไทยคม",
       "kind": "entity",
@@ -106227,7 +107446,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ธ.ก.ส.",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/ธงเขียว",
@@ -106448,7 +107667,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ธนาคารโลก",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/ธนาคารแห่งประเทศไทย",
@@ -106550,7 +107769,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ธปท.",
-      "degree": 51
+      "degree": 52
     },
     {
       "id": "30_Entities/Tags/ธรรมศาสตร์",
@@ -107247,7 +108466,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/นโยบายรัฐบาล",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/นโยบายศุลกากร",
@@ -107519,7 +108738,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/นักท่องเที่ยวต่างชาติ",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/นักท่องเที่ยวมาเลเซีย",
@@ -107757,7 +108976,24 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/น่าน",
-      "degree": 11
+      "degree": 12
+    },
+    {
+      "id": "30_Entities/Tags/น่านฟ้าไทย",
+      "title": "น่านฟ้าไทย",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/น่านฟ้าไทย",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/นาปรัง",
@@ -109321,6 +110557,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/บัญชีกลาง",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/บัญชีทุนทางธรรมชาติ",
+      "title": "บัญชีทุนทางธรรมชาติ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/บัญชีทุนทางธรรมชาติ",
       "degree": 1
     },
     {
@@ -111976,6 +113229,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ป้องกันโรค",
+      "title": "ป้องกันโรค",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ป้องกันโรค",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/ปอศ.",
       "title": "ปอศ.",
       "kind": "entity",
@@ -112398,7 +113668,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ปีใหม่-2570",
-      "degree": 11
+      "degree": 21
     },
     {
       "id": "30_Entities/Tags/ปุ๋ย",
@@ -114832,6 +116102,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/พระราชดำรัส",
+      "title": "พระราชดำรัส",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/พระราชดำรัส",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/พระราชทานน้ำหลวงอาบศพ",
       "title": "พระราชทานน้ำหลวงอาบศพ",
       "kind": "entity",
@@ -116767,7 +118054,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ภัยไซเบอร์",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/ภัยทางการเงิน",
@@ -116971,7 +118258,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ภาคใต้",
-      "degree": 37
+      "degree": 38
     },
     {
       "id": "30_Entities/Tags/ภาครัฐ",
@@ -117039,7 +118326,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ภาคเหนือ",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/ภาคอีสาน",
@@ -117056,7 +118343,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ภาคอีสาน",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/ภาคเอกชน",
@@ -117773,6 +119060,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/มกราคม-2570",
+      "title": "มกราคม 2570",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/มกราคม-2570",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/มกอช.",
       "title": "มกอช.",
       "kind": "entity",
@@ -118144,7 +119448,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/มวลอากาศเย็น",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/มหกรรมพืชสวนโลก",
@@ -119487,7 +120791,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แม่น้ำกก",
-      "degree": 20
+      "degree": 21
     },
     {
       "id": "30_Entities/Tags/แม่น้ำกระบุรี",
@@ -119623,7 +120927,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แม่น้ำสาย",
-      "degree": 9
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/แม่น้ำสาละวิน",
@@ -120456,7 +121760,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ยูเนสโก",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/เยาวชน",
@@ -120796,7 +122100,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รถไฟ",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/รถไฟความเร็วสูง-3-สนามบิน",
@@ -120881,7 +122185,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รถไฟฟ้า",
-      "degree": 7
+      "degree": 8
     },
     {
       "id": "30_Entities/Tags/รถไฟฟ้า-17-45-บาท",
@@ -121068,7 +122372,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รถยนต์ไฟฟ้า",
-      "degree": 6
+      "degree": 7
     },
     {
       "id": "30_Entities/Tags/รถรับจ้างผ่านแอป",
@@ -121187,7 +122491,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รฟท.",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Tags/รฟม",
@@ -121884,7 +123188,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/รัฐบาลดิจิทัล",
-      "degree": 10
+      "degree": 11
     },
     {
       "id": "30_Entities/Tags/รัฐบาลผสม",
@@ -123142,7 +124446,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/แรงงานไทย",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/แรงงานไทยในต่างประเทศ",
@@ -125131,7 +126435,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/วัฒนธรรมไทย",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/วัฒนศักย์-เสือเอี่ยม",
@@ -126290,6 +127594,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/ศปถ.",
+      "title": "ศปถ.",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ศปถ.",
+      "degree": 3
+    },
+    {
       "id": "30_Entities/Tags/ศปอท.",
       "title": "ศปอท.",
       "kind": "entity",
@@ -126797,7 +128118,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ศูนย์ข้อมูล",
-      "degree": 4
+      "degree": 5
     },
     {
       "id": "30_Entities/Tags/ศูนย์ข้อมูลน้ำแห่งชาติ",
@@ -126832,6 +128153,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/ศูนย์ซ่อมสร้างสุข",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/ศูนย์ดำรงธรรม",
+      "title": "ศูนย์ดำรงธรรม",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/ศูนย์ดำรงธรรม",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/ศูนย์ดิจิทัลชุมชน",
@@ -127664,7 +129002,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/ส่งออก",
-      "degree": 43
+      "degree": 45
     },
     {
       "id": "30_Entities/Tags/ส่งออกข้าว",
@@ -128344,7 +129682,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สนค.",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Tags/สนธิสัญญาภาษี",
@@ -129143,7 +130481,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สมาคมธนาคารไทย",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/สมาคมผู้ส่งออกข้าวไทย",
@@ -129806,7 +131144,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สวัสดิการสังคม",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Tags/สวิตเซอร์แลนด์",
@@ -129823,7 +131161,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สวิตเซอร์แลนด์",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/สศค.",
@@ -130129,7 +131467,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/สหรัฐอเมริกา",
-      "degree": 8
+      "degree": 10
     },
     {
       "id": "30_Entities/Tags/สหรัฐอาหรับเอมิเรตส์",
@@ -130914,6 +132252,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Tags/สายด่วน-1567",
+      "title": "สายด่วน 1567",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/สายด่วน-1567",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/สายด่วน-1569",
       "title": "สายด่วน 1569",
       "kind": "entity",
@@ -131235,6 +132590,40 @@
       "excerpt": "",
       "path": "30_Entities/Tags/สารพิษข้ามแดน",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/สารพิษข้ามพรมแดน",
+      "title": "สารพิษข้ามพรมแดน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/สารพิษข้ามพรมแดน",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Tags/สารพิษเหมือง",
+      "title": "สารพิษเหมือง",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/สารพิษเหมือง",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/สารเร่งเนื้อแดง",
@@ -133971,7 +135360,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/เหมืองแร่",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/เหมืองแร่เมียนมา",
@@ -134345,7 +135734,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อนุทิน",
-      "degree": 48
+      "degree": 51
     },
     {
       "id": "30_Entities/Tags/อนุทิน-ชาญวีรกูล",
@@ -134549,7 +135938,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อพยพ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/อภัยโทษ",
@@ -135977,7 +137366,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อิสราเอล",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Tags/อิหร่าน",
@@ -135994,7 +137383,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Tags/อิหร่าน",
-      "degree": 2
+      "degree": 4
     },
     {
       "id": "30_Entities/Tags/อีคอมเมิร์ซ",
@@ -136337,6 +137726,23 @@
       "degree": 2
     },
     {
+      "id": "30_Entities/Tags/อุตสาหกรรมอวกาศ",
+      "title": "อุตสาหกรรมอวกาศ",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/อุตสาหกรรมอวกาศ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Tags/อุตสาหกรรมออกแบบ",
       "title": "อุตสาหกรรมออกแบบ",
       "kind": "entity",
@@ -136539,6 +137945,23 @@
       "excerpt": "",
       "path": "30_Entities/Tags/อุบลราชธานี",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Tags/อุบัติเหตุทางถนน",
+      "title": "อุบัติเหตุทางถนน",
+      "kind": "entity",
+      "folder": "30_Entities/Tags",
+      "entity_group": "แท็ก",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Tags/อุบัติเหตุทางถนน",
+      "degree": 1
     },
     {
       "id": "30_Entities/Tags/อุโมงค์",
@@ -139445,7 +140868,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การค้าระหว่างประเทศ",
-      "degree": 19
+      "degree": 20
     },
     {
       "id": "30_Entities/Topics/การค้าระหว่างประเทศ-การส่งออก",
@@ -139718,6 +141141,23 @@
       "excerpt": "",
       "path": "30_Entities/Topics/การค้าและค่าครองชีพ",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Topics/การค้าและเทคโนโลยีขั้นสูง",
+      "title": "การค้าและเทคโนโลยีขั้นสูง",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/การค้าและเทคโนโลยีขั้นสูง",
+      "degree": 1
     },
     {
       "id": "30_Entities/Topics/การค้าและธุรกิจ",
@@ -140618,7 +142058,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การต่างประเทศและความมั่นคง",
-      "degree": 8
+      "degree": 10
     },
     {
       "id": "30_Entities/Topics/การต่างประเทศและความมั่นคงชายแดน",
@@ -141111,7 +142551,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การท่องเที่ยวและบริการ",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Topics/การท่องเที่ยวและวัฒนธรรม",
@@ -141519,6 +142959,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/การบริหารราชการและการแต่งตั้ง",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/การบริหารราชการและบริการประชาชน",
+      "title": "การบริหารราชการและบริการประชาชน",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/การบริหารราชการและบริการประชาชน",
       "degree": 1
     },
     {
@@ -144378,6 +145835,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Topics/ข่าวพระราชสำนักและพิธีการ",
+      "title": "ข่าวพระราชสำนักและพิธีการ",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/ข่าวพระราชสำนักและพิธีการ",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Topics/ข่าวภาครัฐ",
       "title": "ข่าวภาครัฐ",
       "kind": "entity",
@@ -144699,6 +146173,23 @@
       "excerpt": "",
       "path": "30_Entities/Topics/คมนาคมและการจราจรทางอากาศ",
       "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/คมนาคมและการเดินทาง",
+      "title": "คมนาคมและการเดินทาง",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/คมนาคมและการเดินทาง",
+      "degree": 2
     },
     {
       "id": "30_Entities/Topics/คมนาคมและการท่องเที่ยว",
@@ -145225,7 +146716,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/ความปลอดภัยสาธารณะ",
-      "degree": 2
+      "degree": 5
     },
     {
       "id": "30_Entities/Topics/ความปลอดภัยออนไลน์และทักษะดิจิทัล",
@@ -145684,6 +147175,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/ความมั่นคงปลอดภัยไซเบอร์และการคุ้มครองข้อมูลส่วนบุคคล",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/ความมั่นคงปลอดภัยไซเบอร์และการเงิน",
+      "title": "ความมั่นคงปลอดภัยไซเบอร์และการเงิน",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/ความมั่นคงปลอดภัยไซเบอร์และการเงิน",
       "degree": 1
     },
     {
@@ -147690,7 +149198,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/ดิจิทัลและปัญญาประดิษฐ์",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Topics/ดิจิทัลและสาธารณสุข",
@@ -148523,7 +150031,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/โทรคมนาคมและการกระจายเสียง",
-      "degree": 1
+      "degree": 2
     },
     {
       "id": "30_Entities/Topics/โทรคมนาคมและการกำกับดูแล",
@@ -150002,6 +151510,23 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Topics/นโยบายรัฐบาลและมติคณะรัฐมนตรี",
+      "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/นโยบายรัฐบาลและเศรษฐกิจ",
+      "title": "นโยบายรัฐบาลและเศรษฐกิจ",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/นโยบายรัฐบาลและเศรษฐกิจ",
       "degree": 1
     },
     {
@@ -155938,6 +157463,23 @@
       "degree": 9
     },
     {
+      "id": "30_Entities/Topics/สภาพอากาศและสิ่งแวดล้อม",
+      "title": "สภาพอากาศและสิ่งแวดล้อม",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/สภาพอากาศและสิ่งแวดล้อม",
+      "degree": 1
+    },
+    {
       "id": "30_Entities/Topics/สภาฯ-ถกงบประมาณปี-2570-วาระ-2-3-เอกนิติยันปรับลด-1.1-หมื่นล้านบาท",
       "title": "สภาฯ ถกงบประมาณปี 2570 วาระ 2-3 เอกนิติยันปรับลด 1.1 หมื่นล้านบาท",
       "kind": "entity",
@@ -155987,6 +157529,23 @@
       "excerpt": "",
       "path": "30_Entities/Topics/สวัสดิการและการคลัง",
       "degree": 2
+    },
+    {
+      "id": "30_Entities/Topics/สวัสดิการและสังคม",
+      "title": "สวัสดิการและสังคม",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/สวัสดิการและสังคม",
+      "degree": 1
     },
     {
       "id": "30_Entities/Topics/สวัสดิการสังคม",
@@ -156584,6 +158143,23 @@
       "degree": 1
     },
     {
+      "id": "30_Entities/Topics/สาธารณสุขและการกำกับดูแล",
+      "title": "สาธารณสุขและการกำกับดูแล",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/สาธารณสุขและการกำกับดูแล",
+      "degree": 2
+    },
+    {
       "id": "30_Entities/Topics/สาธารณสุขและการคุ้มครองผู้บริโภค",
       "title": "สาธารณสุขและการคุ้มครองผู้บริโภค",
       "kind": "entity",
@@ -157041,6 +158617,23 @@
       "excerpt": "",
       "path": "30_Entities/Topics/สิ่งแวดล้อมและการจัดการขยะอิเล็กทรอนิกส์",
       "degree": 1
+    },
+    {
+      "id": "30_Entities/Topics/สิ่งแวดล้อมและการจัดการน้ำ",
+      "title": "สิ่งแวดล้อมและการจัดการน้ำ",
+      "kind": "entity",
+      "folder": "30_Entities/Topics",
+      "entity_group": "หมวด",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Topics/สิ่งแวดล้อมและการจัดการน้ำ",
+      "degree": 2
     },
     {
       "id": "30_Entities/Topics/สิ่งแวดล้อมและคุณภาพอากาศ",
@@ -158383,7 +159976,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/govchannel",
-      "degree": 5
+      "degree": 6
     },
     {
       "id": "30_Entities/Units/govchannel-(ทำเนียบรัฐบาล)",
@@ -159607,7 +161200,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรม-ปภ.",
-      "degree": 5
+      "degree": 7
     },
     {
       "id": "30_Entities/Units/กรม-ปภ.-(ddpm)",
@@ -161273,7 +162866,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กรมอุตุนิยมวิทยา",
-      "degree": 38
+      "degree": 39
     },
     {
       "id": "30_Entities/Units/กรมอุตุนิยมวิทยา-(tmd)",
@@ -161409,7 +163002,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวง-พม.",
-      "degree": 3
+      "degree": 4
     },
     {
       "id": "30_Entities/Units/กระทรวง-อว.",
@@ -161426,7 +163019,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวง-อว.",
-      "degree": 5
+      "degree": 7
     },
     {
       "id": "30_Entities/Units/กระทรวง-อว.-(รองนายกฯ-ยศชนัน-วงศ์สวัสดิ์)",
@@ -161494,7 +163087,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงการคลัง",
-      "degree": 44
+      "degree": 45
     },
     {
       "id": "30_Entities/Units/กระทรวงการคลัง-(การพิจารณาร่าง-พ.ร.บ.-งบประมาณ-2570)",
@@ -161664,7 +163257,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงการต่างประเทศ",
-      "degree": 42
+      "degree": 43
     },
     {
       "id": "30_Entities/Units/กระทรวงการต่างประเทศ-ครม",
@@ -161936,7 +163529,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงคมนาคม",
-      "degree": 20
+      "degree": 21
     },
     {
       "id": "30_Entities/Units/กระทรวงคมนาคม-กรมทางหลวงชนบท",
@@ -162089,7 +163682,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงดิจิทัลฯ",
-      "degree": 21
+      "degree": 22
     },
     {
       "id": "30_Entities/Units/กระทรวงทรัพยากรธรรมชาติและสิ่งแวดล้อม",
@@ -162259,7 +163852,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงพาณิชย์",
-      "degree": 64
+      "degree": 66
     },
     {
       "id": "30_Entities/Units/กระทรวงพาณิชย์-(กรมการค้าต่างประเทศ)",
@@ -162463,7 +164056,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงมหาดไทย",
-      "degree": 13
+      "degree": 14
     },
     {
       "id": "30_Entities/Units/กระทรวงมหาดไทย-(กรมการปกครอง)",
@@ -162667,7 +164260,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กระทรวงสาธารณสุข",
-      "degree": 21
+      "degree": 23
     },
     {
       "id": "30_Entities/Units/กระทรวงสาธารณสุข-(สธ.)",
@@ -162973,7 +164566,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/กสทช.",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Units/กองตรวจคนเข้าเมือง",
@@ -163756,6 +165349,23 @@
       "excerpt": "",
       "path": "30_Entities/Units/การรถไฟแห่งประเทศไทย-(รฟท.)",
       "degree": 3
+    },
+    {
+      "id": "30_Entities/Units/การรถไฟฯ",
+      "title": "การรถไฟฯ",
+      "kind": "entity",
+      "folder": "30_Entities/Units",
+      "entity_group": "หน่วย",
+      "date": "",
+      "case_id": null,
+      "crime_type": "",
+      "bureau": "",
+      "area": "",
+      "status": "",
+      "tags": [],
+      "excerpt": "",
+      "path": "30_Entities/Units/การรถไฟฯ",
+      "degree": 1
     },
     {
       "id": "30_Entities/Units/เกษตรฯ",
@@ -164673,7 +166283,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/ททท.",
-      "degree": 2
+      "degree": 3
     },
     {
       "id": "30_Entities/Units/ทส.",
@@ -166883,7 +168493,7 @@
       "tags": [],
       "excerpt": "",
       "path": "30_Entities/Units/สำนักโฆษก",
-      "degree": 17
+      "degree": 20
     },
     {
       "id": "30_Entities/Units/สำนักโฆษก-(ค่าธรรมเนียมนักท่องเที่ยวต่างชาติ)",
@@ -250929,6 +252539,1221 @@
       "source": "20_Posts/NBTC-aggregator-2026-12-30-digital-tv-spectrum-roadmap-cband-exit",
       "target": "30_Entities/Sectors/ทีวีดิจิทัล",
       "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-BOT-aggregator-2026-12-30-cybersecurity-taskforce-new-year-holiday",
+      "target": "30_Entities/Units/กระทรวงการคลัง",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOF-BOT-aggregator-2026-12-30-cybersecurity-taskforce-new-year-holiday",
+      "target": "30_Entities/Topics/ความมั่นคงปลอดภัยไซเบอร์และการเงิน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOF-BOT-aggregator-2026-12-30-cybersecurity-taskforce-new-year-holiday",
+      "target": "30_Entities/Tags/กระทรวงการคลัง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-BOT-aggregator-2026-12-30-cybersecurity-taskforce-new-year-holiday",
+      "target": "30_Entities/Tags/ธปท.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-BOT-aggregator-2026-12-30-cybersecurity-taskforce-new-year-holiday",
+      "target": "30_Entities/Tags/ภัยไซเบอร์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-BOT-aggregator-2026-12-30-cybersecurity-taskforce-new-year-holiday",
+      "target": "30_Entities/Tags/ธ.ก.ส.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-BOT-aggregator-2026-12-30-cybersecurity-taskforce-new-year-holiday",
+      "target": "30_Entities/Tags/สมาคมธนาคารไทย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-BOT-aggregator-2026-12-30-cybersecurity-taskforce-new-year-holiday",
+      "target": "30_Entities/Tags/ปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOF-BOT-aggregator-2026-12-30-cybersecurity-taskforce-new-year-holiday",
+      "target": "30_Entities/Sectors/การเงินการธนาคาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-BOT-aggregator-2026-12-30-cybersecurity-taskforce-new-year-holiday",
+      "target": "30_Entities/Sectors/ความมั่นคงปลอดภัยไซเบอร์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-BOT-aggregator-2026-12-30-cybersecurity-taskforce-new-year-holiday",
+      "target": "30_Entities/Sectors/เทคโนโลยีสารสนเทศ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOF-BOT-aggregator-2026-12-30-cybersecurity-taskforce-new-year-holiday",
+      "target": "30_Entities/Sectors/รัฐวิสาหกิจ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NBTC-MDES-aggregator-2026-12-30-cabinet-landing-rights-foreign-satellites",
+      "target": "30_Entities/Units/กสทช.",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/NBTC-MDES-aggregator-2026-12-30-cabinet-landing-rights-foreign-satellites",
+      "target": "30_Entities/Topics/โทรคมนาคมและการกระจายเสียง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/NBTC-MDES-aggregator-2026-12-30-cabinet-landing-rights-foreign-satellites",
+      "target": "30_Entities/Tags/landing-rights",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NBTC-MDES-aggregator-2026-12-30-cabinet-landing-rights-foreign-satellites",
+      "target": "30_Entities/Tags/ดาวเทียมต่างชาติ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NBTC-MDES-aggregator-2026-12-30-cabinet-landing-rights-foreign-satellites",
+      "target": "30_Entities/Tags/กสทช.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NBTC-MDES-aggregator-2026-12-30-cabinet-landing-rights-foreign-satellites",
+      "target": "30_Entities/Tags/ครม.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NBTC-MDES-aggregator-2026-12-30-cabinet-landing-rights-foreign-satellites",
+      "target": "30_Entities/Tags/wto",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NBTC-MDES-aggregator-2026-12-30-cabinet-landing-rights-foreign-satellites",
+      "target": "30_Entities/Tags/อุตสาหกรรมอวกาศ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/NBTC-MDES-aggregator-2026-12-30-cabinet-landing-rights-foreign-satellites",
+      "target": "30_Entities/Sectors/โทรคมนาคม",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NBTC-MDES-aggregator-2026-12-30-cabinet-landing-rights-foreign-satellites",
+      "target": "30_Entities/Sectors/ดาวเทียมและอวกาศ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NBTC-MDES-aggregator-2026-12-30-cabinet-landing-rights-foreign-satellites",
+      "target": "30_Entities/Sectors/ดิจิทัล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/NBTC-MDES-aggregator-2026-12-30-cabinet-landing-rights-foreign-satellites",
+      "target": "30_Entities/Sectors/ความมั่นคง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MSDHS-official-2026-12-30-new-year-service-points-vulnerable-groups",
+      "target": "30_Entities/Units/กระทรวง-พม.",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MSDHS-official-2026-12-30-new-year-service-points-vulnerable-groups",
+      "target": "30_Entities/Topics/สวัสดิการและสังคม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MSDHS-official-2026-12-30-new-year-service-points-vulnerable-groups",
+      "target": "30_Entities/Tags/กระทรวง-พม.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MSDHS-official-2026-12-30-new-year-service-points-vulnerable-groups",
+      "target": "30_Entities/Tags/กลุ่มเปราะบาง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MSDHS-official-2026-12-30-new-year-service-points-vulnerable-groups",
+      "target": "30_Entities/Tags/ปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MSDHS-official-2026-12-30-new-year-service-points-vulnerable-groups",
+      "target": "30_Entities/Tags/จุดบริการประชาชน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MSDHS-official-2026-12-30-new-year-service-points-vulnerable-groups",
+      "target": "30_Entities/Tags/สวัสดิการสังคม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-SRT-official-2026-12-30-extra-5-trains-new-year-2570",
+      "target": "30_Entities/Units/การรถไฟฯ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOT-SRT-official-2026-12-30-extra-5-trains-new-year-2570",
+      "target": "30_Entities/Topics/คมนาคมและการเดินทาง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOT-SRT-official-2026-12-30-extra-5-trains-new-year-2570",
+      "target": "30_Entities/Tags/รฟท.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-SRT-official-2026-12-30-extra-5-trains-new-year-2570",
+      "target": "30_Entities/Tags/รถไฟ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-SRT-official-2026-12-30-extra-5-trains-new-year-2570",
+      "target": "30_Entities/Tags/ปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-SRT-official-2026-12-30-extra-5-trains-new-year-2570",
+      "target": "30_Entities/Tags/ขบวนรถเสริม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-SRT-official-2026-12-30-extra-5-trains-new-year-2570",
+      "target": "30_Entities/Tags/กรมประชาสัมพันธ์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-SRT-official-2026-12-30-extra-5-trains-new-year-2570",
+      "target": "30_Entities/Tags/คมนาคม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-SRT-official-2026-12-30-extra-5-trains-new-year-2570",
+      "target": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-SRT-official-2026-12-30-extra-5-trains-new-year-2570",
+      "target": "30_Entities/Sectors/ระบบราง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-SRT-official-2026-12-30-extra-5-trains-new-year-2570",
+      "target": "30_Entities/Sectors/การท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-SRT-official-2026-12-30-extra-5-trains-new-year-2570",
+      "target": "30_Entities/Sectors/ค้าปลีก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-DDPM-official-2026-12-31-pm-orders-countdown-safety-ev-return-prep",
+      "target": "30_Entities/Units/สำนักโฆษก",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/SPM-DDPM-official-2026-12-31-pm-orders-countdown-safety-ev-return-prep",
+      "target": "30_Entities/Topics/ความปลอดภัยสาธารณะ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/SPM-DDPM-official-2026-12-31-pm-orders-countdown-safety-ev-return-prep",
+      "target": "30_Entities/Tags/อนุทิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-DDPM-official-2026-12-31-pm-orders-countdown-safety-ev-return-prep",
+      "target": "30_Entities/Tags/ศปถ.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-DDPM-official-2026-12-31-pm-orders-countdown-safety-ev-return-prep",
+      "target": "30_Entities/Tags/รถยนต์ไฟฟ้า",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-DDPM-official-2026-12-31-pm-orders-countdown-safety-ev-return-prep",
+      "target": "30_Entities/Tags/ev",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-DDPM-official-2026-12-31-pm-orders-countdown-safety-ev-return-prep",
+      "target": "30_Entities/Tags/ปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-DDPM-official-2026-12-31-pm-orders-countdown-safety-ev-return-prep",
+      "target": "30_Entities/Tags/เดินทางขากลับ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-DDPM-official-2026-12-31-pm-orders-countdown-safety-ev-return-prep",
+      "target": "30_Entities/Sectors/ยานยนต์ไฟฟ้า-ev",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-DDPM-official-2026-12-31-pm-orders-countdown-safety-ev-return-prep",
+      "target": "30_Entities/Sectors/พลังงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-DDPM-official-2026-12-31-pm-orders-countdown-safety-ev-return-prep",
+      "target": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-DDPM-official-2026-12-31-pm-orders-countdown-safety-ev-return-prep",
+      "target": "30_Entities/Sectors/สาธารณสุข",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-SPM-aggregator-2026-12-31-pm-clarifies-mahan-air-us-iran-neutrality",
+      "target": "30_Entities/Units/สำนักโฆษก",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MFA-SPM-aggregator-2026-12-31-pm-clarifies-mahan-air-us-iran-neutrality",
+      "target": "30_Entities/Topics/การต่างประเทศและความมั่นคง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MFA-SPM-aggregator-2026-12-31-pm-clarifies-mahan-air-us-iran-neutrality",
+      "target": "30_Entities/Tags/อนุทิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-SPM-aggregator-2026-12-31-pm-clarifies-mahan-air-us-iran-neutrality",
+      "target": "30_Entities/Tags/mahan-air",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-SPM-aggregator-2026-12-31-pm-clarifies-mahan-air-us-iran-neutrality",
+      "target": "30_Entities/Tags/อิหร่าน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-SPM-aggregator-2026-12-31-pm-clarifies-mahan-air-us-iran-neutrality",
+      "target": "30_Entities/Tags/สหรัฐอเมริกา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-SPM-aggregator-2026-12-31-pm-clarifies-mahan-air-us-iran-neutrality",
+      "target": "30_Entities/Tags/น่านฟ้าไทย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-SPM-aggregator-2026-12-31-pm-clarifies-mahan-air-us-iran-neutrality",
+      "target": "30_Entities/Tags/การทูต",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-SPM-aggregator-2026-12-31-pm-clarifies-mahan-air-us-iran-neutrality",
+      "target": "30_Entities/Sectors/การบินและอากาศยาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-SPM-aggregator-2026-12-31-pm-clarifies-mahan-air-us-iran-neutrality",
+      "target": "30_Entities/Sectors/การท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-SPM-aggregator-2026-12-31-pm-clarifies-mahan-air-us-iran-neutrality",
+      "target": "30_Entities/Sectors/การต่างประเทศ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-SPM-aggregator-2026-12-31-pm-clarifies-mahan-air-us-iran-neutrality",
+      "target": "30_Entities/Sectors/โลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-31-north-cross-border-toxin-committee-export-control",
+      "target": "30_Entities/Units/กระทรวง-อว.",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-31-north-cross-border-toxin-committee-export-control",
+      "target": "30_Entities/Topics/สิ่งแวดล้อมและการจัดการน้ำ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-31-north-cross-border-toxin-committee-export-control",
+      "target": "30_Entities/Tags/กระทรวง-อว.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-31-north-cross-border-toxin-committee-export-control",
+      "target": "30_Entities/Tags/สารพิษข้ามพรมแดน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-31-north-cross-border-toxin-committee-export-control",
+      "target": "30_Entities/Tags/แม่น้ำกก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-31-north-cross-border-toxin-committee-export-control",
+      "target": "30_Entities/Tags/แม่น้ำสาย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-31-north-cross-border-toxin-committee-export-control",
+      "target": "30_Entities/Tags/เหมืองแร่",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-31-north-cross-border-toxin-committee-export-control",
+      "target": "30_Entities/Tags/เชียงราย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-31-north-cross-border-toxin-committee-export-control",
+      "target": "30_Entities/Sectors/สิ่งแวดล้อมและน้ำ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-31-north-cross-border-toxin-committee-export-control",
+      "target": "30_Entities/Sectors/ศุลกากรและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-31-north-cross-border-toxin-committee-export-control",
+      "target": "30_Entities/Sectors/เหมืองแร่และเคมีภัณฑ์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2026-12-31-north-cross-border-toxin-committee-export-control",
+      "target": "30_Entities/Sectors/วิทยาศาสตร์และเทคโนโลยี",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/GOVCHANNEL-aggregator-2026-12-31-royal-new-year-address-2570",
+      "target": "30_Entities/Units/govchannel",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/GOVCHANNEL-aggregator-2026-12-31-royal-new-year-address-2570",
+      "target": "30_Entities/Topics/ข่าวพระราชสำนักและพิธีการ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/GOVCHANNEL-aggregator-2026-12-31-royal-new-year-address-2570",
+      "target": "30_Entities/Tags/พระราชดำรัส",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/GOVCHANNEL-aggregator-2026-12-31-royal-new-year-address-2570",
+      "target": "30_Entities/Tags/ปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/GOVCHANNEL-aggregator-2026-12-31-royal-new-year-address-2570",
+      "target": "30_Entities/Tags/ยูเนสโก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/GOVCHANNEL-aggregator-2026-12-31-royal-new-year-address-2570",
+      "target": "30_Entities/Tags/ชุดไทย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/GOVCHANNEL-aggregator-2026-12-31-royal-new-year-address-2570",
+      "target": "30_Entities/Tags/วัฒนธรรมไทย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-31-bts-mrt-bmta-extend-hours-2am-countdown",
+      "target": "30_Entities/Units/กระทรวงคมนาคม",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-31-bts-mrt-bmta-extend-hours-2am-countdown",
+      "target": "30_Entities/Topics/คมนาคมและการเดินทาง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-31-bts-mrt-bmta-extend-hours-2am-countdown",
+      "target": "30_Entities/Tags/รถไฟฟ้า",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-31-bts-mrt-bmta-extend-hours-2am-countdown",
+      "target": "30_Entities/Tags/ขสมก.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-31-bts-mrt-bmta-extend-hours-2am-countdown",
+      "target": "30_Entities/Tags/เคานต์ดาวน์-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-31-bts-mrt-bmta-extend-hours-2am-countdown",
+      "target": "30_Entities/Tags/ขนส่งสาธารณะ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-31-bts-mrt-bmta-extend-hours-2am-countdown",
+      "target": "30_Entities/Tags/กระทรวงคมนาคม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-31-bts-mrt-bmta-extend-hours-2am-countdown",
+      "target": "30_Entities/Sectors/ระบบรางและขนส่งสาธารณะ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-31-bts-mrt-bmta-extend-hours-2am-countdown",
+      "target": "30_Entities/Sectors/การท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOT-aggregator-2026-12-31-bts-mrt-bmta-extend-hours-2am-countdown",
+      "target": "30_Entities/Sectors/การจัดงานอีเวนต์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-31-seven-dangerous-days-day2-341-crashes-60-deaths",
+      "target": "30_Entities/Units/กรม-ปภ.",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-31-seven-dangerous-days-day2-341-crashes-60-deaths",
+      "target": "30_Entities/Topics/ความปลอดภัยสาธารณะ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-31-seven-dangerous-days-day2-341-crashes-60-deaths",
+      "target": "30_Entities/Tags/เจ็ดวันอันตราย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-31-seven-dangerous-days-day2-341-crashes-60-deaths",
+      "target": "30_Entities/Tags/กรม-ปภ.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-31-seven-dangerous-days-day2-341-crashes-60-deaths",
+      "target": "30_Entities/Tags/ศปถ.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-31-seven-dangerous-days-day2-341-crashes-60-deaths",
+      "target": "30_Entities/Tags/อุบัติเหตุทางถนน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-31-seven-dangerous-days-day2-341-crashes-60-deaths",
+      "target": "30_Entities/Tags/ปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-31-seven-dangerous-days-day2-341-crashes-60-deaths",
+      "target": "30_Entities/Tags/น่าน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-31-seven-dangerous-days-day2-341-crashes-60-deaths",
+      "target": "30_Entities/Sectors/ความปลอดภัยสาธารณะ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-31-seven-dangerous-days-day2-341-crashes-60-deaths",
+      "target": "30_Entities/Sectors/ขนส่งและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-31-seven-dangerous-days-day2-341-crashes-60-deaths",
+      "target": "30_Entities/Sectors/ประกันภัย",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2026-12-31-seven-dangerous-days-day2-341-crashes-60-deaths",
+      "target": "30_Entities/Sectors/เทคโนโลยีจราจรอัจฉริยะ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOI-official-2026-12-31-damrongtham-24h-oss-new-year-2570",
+      "target": "30_Entities/Units/กระทรวงมหาดไทย",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOI-official-2026-12-31-damrongtham-24h-oss-new-year-2570",
+      "target": "30_Entities/Topics/การบริหารราชการและบริการประชาชน",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOI-official-2026-12-31-damrongtham-24h-oss-new-year-2570",
+      "target": "30_Entities/Tags/กระทรวงมหาดไทย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-official-2026-12-31-damrongtham-24h-oss-new-year-2570",
+      "target": "30_Entities/Tags/ศูนย์ดำรงธรรม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-official-2026-12-31-damrongtham-24h-oss-new-year-2570",
+      "target": "30_Entities/Tags/สายด่วน-1567",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-official-2026-12-31-damrongtham-24h-oss-new-year-2570",
+      "target": "30_Entities/Tags/one-stop-service",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-official-2026-12-31-damrongtham-24h-oss-new-year-2570",
+      "target": "30_Entities/Tags/ปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOI-official-2026-12-31-damrongtham-24h-oss-new-year-2570",
+      "target": "30_Entities/Sectors/ดิจิทัลภาครัฐ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOI-official-2026-12-31-damrongtham-24h-oss-new-year-2570",
+      "target": "30_Entities/Sectors/บริการลูกค้าและคอลเซ็นเตอร์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOI-official-2026-12-31-damrongtham-24h-oss-new-year-2570",
+      "target": "30_Entities/Sectors/ซอฟต์แวร์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-cannabis-export-nsw-system-launch",
+      "target": "30_Entities/Units/กระทรวงสาธารณสุข",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-cannabis-export-nsw-system-launch",
+      "target": "30_Entities/Topics/สาธารณสุขและการกำกับดูแล",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-cannabis-export-nsw-system-launch",
+      "target": "30_Entities/Tags/กัญชา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-cannabis-export-nsw-system-launch",
+      "target": "30_Entities/Tags/nsw",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-cannabis-export-nsw-system-launch",
+      "target": "30_Entities/Tags/กรมศุลกากร",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-cannabis-export-nsw-system-launch",
+      "target": "30_Entities/Tags/กระทรวงสาธารณสุข",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-cannabis-export-nsw-system-launch",
+      "target": "30_Entities/Tags/ส่งออก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-cannabis-export-nsw-system-launch",
+      "target": "30_Entities/Tags/รัฐบาลดิจิทัล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-cannabis-export-nsw-system-launch",
+      "target": "30_Entities/Sectors/สาธารณสุขและสมุนไพร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-cannabis-export-nsw-system-launch",
+      "target": "30_Entities/Sectors/ศุลกากรและการส่งออก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-cannabis-export-nsw-system-launch",
+      "target": "30_Entities/Sectors/ดิจิทัลภาครัฐ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-cannabis-export-nsw-system-launch",
+      "target": "30_Entities/Sectors/โลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-official-2027-01-01-pm-new-year-address-2570-agenda",
+      "target": "30_Entities/Units/สำนักโฆษก",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/SPM-official-2027-01-01-pm-new-year-address-2570-agenda",
+      "target": "30_Entities/Topics/นโยบายรัฐบาลและเศรษฐกิจ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/SPM-official-2027-01-01-pm-new-year-address-2570-agenda",
+      "target": "30_Entities/Tags/อนุทิน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-official-2027-01-01-pm-new-year-address-2570-agenda",
+      "target": "30_Entities/Tags/ปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-official-2027-01-01-pm-new-year-address-2570-agenda",
+      "target": "30_Entities/Tags/oecd",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-official-2027-01-01-pm-new-year-address-2570-agenda",
+      "target": "30_Entities/Tags/imf",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-official-2027-01-01-pm-new-year-address-2570-agenda",
+      "target": "30_Entities/Tags/การลงทุน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-official-2027-01-01-pm-new-year-address-2570-agenda",
+      "target": "30_Entities/Tags/gdp",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/SPM-official-2027-01-01-pm-new-year-address-2570-agenda",
+      "target": "30_Entities/Sectors/เศรษฐกิจและการลงทุน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-official-2027-01-01-pm-new-year-address-2570-agenda",
+      "target": "30_Entities/Sectors/อุตสาหกรรมแห่งอนาคต",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-official-2027-01-01-pm-new-year-address-2570-agenda",
+      "target": "30_Entities/Sectors/พลังงานสะอาด",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/SPM-official-2027-01-01-pm-new-year-address-2570-agenda",
+      "target": "30_Entities/Sectors/เกษตร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-AFNC-aggregator-2027-01-01-fake-news-2569-44m-ai-warning-2570",
+      "target": "30_Entities/Units/กระทรวงดิจิทัลฯ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MDES-AFNC-aggregator-2027-01-01-fake-news-2569-44m-ai-warning-2570",
+      "target": "30_Entities/Topics/ดิจิทัลและปัญญาประดิษฐ์",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MDES-AFNC-aggregator-2027-01-01-fake-news-2569-44m-ai-warning-2570",
+      "target": "30_Entities/Tags/กระทรวงดีอี",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-AFNC-aggregator-2027-01-01-fake-news-2569-44m-ai-warning-2570",
+      "target": "30_Entities/Tags/afnc",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-AFNC-aggregator-2027-01-01-fake-news-2569-44m-ai-warning-2570",
+      "target": "30_Entities/Tags/ข่าวปลอม",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-AFNC-aggregator-2027-01-01-fake-news-2569-44m-ai-warning-2570",
+      "target": "30_Entities/Tags/ai",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-AFNC-aggregator-2027-01-01-fake-news-2569-44m-ai-warning-2570",
+      "target": "30_Entities/Tags/deepfake",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-AFNC-aggregator-2027-01-01-fake-news-2569-44m-ai-warning-2570",
+      "target": "30_Entities/Tags/นโยบายรัฐบาล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MDES-AFNC-aggregator-2027-01-01-fake-news-2569-44m-ai-warning-2570",
+      "target": "30_Entities/Sectors/ดิจิทัลและ-ai",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-AFNC-aggregator-2027-01-01-fake-news-2569-44m-ai-warning-2570",
+      "target": "30_Entities/Sectors/ความมั่นคงปลอดภัยไซเบอร์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-AFNC-aggregator-2027-01-01-fake-news-2569-44m-ai-warning-2570",
+      "target": "30_Entities/Sectors/สื่อและการประชาสัมพันธ์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MDES-AFNC-aggregator-2027-01-01-fake-news-2569-44m-ai-warning-2570",
+      "target": "30_Entities/Sectors/การเงิน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-health-checkup-153m-registered",
+      "target": "30_Entities/Units/กระทรวงสาธารณสุข",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-health-checkup-153m-registered",
+      "target": "30_Entities/Topics/สาธารณสุขและการกำกับดูแล",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-health-checkup-153m-registered",
+      "target": "30_Entities/Tags/กระทรวงสาธารณสุข",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-health-checkup-153m-registered",
+      "target": "30_Entities/Tags/ตรวจสุขภาพ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-health-checkup-153m-registered",
+      "target": "30_Entities/Tags/ของขวัญปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-health-checkup-153m-registered",
+      "target": "30_Entities/Tags/ป้องกันโรค",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-health-checkup-153m-registered",
+      "target": "30_Entities/Tags/76-จังหวัด",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-health-checkup-153m-registered",
+      "target": "30_Entities/Sectors/สาธารณสุข",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-health-checkup-153m-registered",
+      "target": "30_Entities/Sectors/เทคโนโลยีสุขภาพ-healthtech",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOPH-official-2027-01-01-health-checkup-153m-registered",
+      "target": "30_Entities/Sectors/เวชภัณฑ์และห้องปฏิบัติการ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2027-01-01-seven-dangerous-days-day3-532-crashes-109-deaths",
+      "target": "30_Entities/Units/กรม-ปภ.",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2027-01-01-seven-dangerous-days-day3-532-crashes-109-deaths",
+      "target": "30_Entities/Topics/ความปลอดภัยสาธารณะ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2027-01-01-seven-dangerous-days-day3-532-crashes-109-deaths",
+      "target": "30_Entities/Tags/เจ็ดวันอันตราย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2027-01-01-seven-dangerous-days-day3-532-crashes-109-deaths",
+      "target": "30_Entities/Tags/กรม-ปภ.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2027-01-01-seven-dangerous-days-day3-532-crashes-109-deaths",
+      "target": "30_Entities/Tags/ศปถ.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2027-01-01-seven-dangerous-days-day3-532-crashes-109-deaths",
+      "target": "30_Entities/Tags/ปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2027-01-01-seven-dangerous-days-day3-532-crashes-109-deaths",
+      "target": "30_Entities/Tags/เชียงราย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2027-01-01-seven-dangerous-days-day3-532-crashes-109-deaths",
+      "target": "30_Entities/Tags/ความปลอดภัยทางถนน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2027-01-01-seven-dangerous-days-day3-532-crashes-109-deaths",
+      "target": "30_Entities/Sectors/ความปลอดภัยสาธารณะ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2027-01-01-seven-dangerous-days-day3-532-crashes-109-deaths",
+      "target": "30_Entities/Sectors/เทคโนโลยีจราจรอัจฉริยะ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2027-01-01-seven-dangerous-days-day3-532-crashes-109-deaths",
+      "target": "30_Entities/Sectors/ประกันภัย",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/DDPM-aggregator-2027-01-01-seven-dangerous-days-day3-532-crashes-109-deaths",
+      "target": "30_Entities/Sectors/ท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2027-01-02-online-emergency-hub-israel-iran-conflict",
+      "target": "30_Entities/Units/กระทรวงการต่างประเทศ",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2027-01-02-online-emergency-hub-israel-iran-conflict",
+      "target": "30_Entities/Topics/การต่างประเทศและความมั่นคง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2027-01-02-online-emergency-hub-israel-iran-conflict",
+      "target": "30_Entities/Tags/กระทรวงการต่างประเทศ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2027-01-02-online-emergency-hub-israel-iran-conflict",
+      "target": "30_Entities/Tags/อิสราเอล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2027-01-02-online-emergency-hub-israel-iran-conflict",
+      "target": "30_Entities/Tags/อิหร่าน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2027-01-02-online-emergency-hub-israel-iran-conflict",
+      "target": "30_Entities/Tags/ตะวันออกกลาง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2027-01-02-online-emergency-hub-israel-iran-conflict",
+      "target": "30_Entities/Tags/แรงงานไทย",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2027-01-02-online-emergency-hub-israel-iran-conflict",
+      "target": "30_Entities/Tags/อพยพ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2027-01-02-online-emergency-hub-israel-iran-conflict",
+      "target": "30_Entities/Sectors/การต่างประเทศและความมั่นคง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2027-01-02-online-emergency-hub-israel-iran-conflict",
+      "target": "30_Entities/Sectors/พลังงาน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2027-01-02-online-emergency-hub-israel-iran-conflict",
+      "target": "30_Entities/Sectors/การบินและโลจิสติกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MFA-aggregator-2027-01-02-online-emergency-hub-israel-iran-conflict",
+      "target": "30_Entities/Sectors/แรงงานต่างประเทศ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-TPSO-aggregator-2027-01-02-us-ai-chip-export-control-trusted-partner",
+      "target": "30_Entities/Units/กระทรวงพาณิชย์",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOC-TPSO-aggregator-2027-01-02-us-ai-chip-export-control-trusted-partner",
+      "target": "30_Entities/Topics/การค้าและเทคโนโลยีขั้นสูง",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOC-TPSO-aggregator-2027-01-02-us-ai-chip-export-control-trusted-partner",
+      "target": "30_Entities/Tags/สนค.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-TPSO-aggregator-2027-01-02-us-ai-chip-export-control-trusted-partner",
+      "target": "30_Entities/Tags/ชิป-ai",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-TPSO-aggregator-2027-01-02-us-ai-chip-export-control-trusted-partner",
+      "target": "30_Entities/Tags/สหรัฐอเมริกา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-TPSO-aggregator-2027-01-02-us-ai-chip-export-control-trusted-partner",
+      "target": "30_Entities/Tags/ส่งออก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-TPSO-aggregator-2027-01-02-us-ai-chip-export-control-trusted-partner",
+      "target": "30_Entities/Tags/ศูนย์ข้อมูล",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-TPSO-aggregator-2027-01-02-us-ai-chip-export-control-trusted-partner",
+      "target": "30_Entities/Tags/เซมิคอนดักเตอร์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-TPSO-aggregator-2027-01-02-us-ai-chip-export-control-trusted-partner",
+      "target": "30_Entities/Sectors/เซมิคอนดักเตอร์และอิเล็กทรอนิกส์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-TPSO-aggregator-2027-01-02-us-ai-chip-export-control-trusted-partner",
+      "target": "30_Entities/Sectors/ศูนย์ข้อมูล-ดิจิทัล",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-TPSO-aggregator-2027-01-02-us-ai-chip-export-control-trusted-partner",
+      "target": "30_Entities/Sectors/ปัญญาประดิษฐ์-ai",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-TPSO-aggregator-2027-01-02-us-ai-chip-export-control-trusted-partner",
+      "target": "30_Entities/Sectors/การส่งออก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2027-01-02-world-bank-traceability-mining-toxins",
+      "target": "30_Entities/Units/กระทรวง-อว.",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2027-01-02-world-bank-traceability-mining-toxins",
+      "target": "30_Entities/Topics/สิ่งแวดล้อมและการจัดการน้ำ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2027-01-02-world-bank-traceability-mining-toxins",
+      "target": "30_Entities/Tags/ธนาคารโลก",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2027-01-02-world-bank-traceability-mining-toxins",
+      "target": "30_Entities/Tags/world-bank",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2027-01-02-world-bank-traceability-mining-toxins",
+      "target": "30_Entities/Tags/traceability",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2027-01-02-world-bank-traceability-mining-toxins",
+      "target": "30_Entities/Tags/สารพิษเหมือง",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2027-01-02-world-bank-traceability-mining-toxins",
+      "target": "30_Entities/Tags/บัญชีทุนทางธรรมชาติ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2027-01-02-world-bank-traceability-mining-toxins",
+      "target": "30_Entities/Tags/ภาคเหนือ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2027-01-02-world-bank-traceability-mining-toxins",
+      "target": "30_Entities/Sectors/สิ่งแวดล้อมและน้ำ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2027-01-02-world-bank-traceability-mining-toxins",
+      "target": "30_Entities/Sectors/เหมืองแร่และวัตถุดิบ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2027-01-02-world-bank-traceability-mining-toxins",
+      "target": "30_Entities/Sectors/esg-และคาร์บอน",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MHESI-aggregator-2027-01-02-world-bank-traceability-mining-toxins",
+      "target": "30_Entities/Sectors/ข้อมูลและเทคโนโลยี-gis",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2027-01-02-thai-efta-fta-effective-ip-upgrade",
+      "target": "30_Entities/Units/กระทรวงพาณิชย์",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2027-01-02-thai-efta-fta-effective-ip-upgrade",
+      "target": "30_Entities/Topics/การค้าระหว่างประเทศ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2027-01-02-thai-efta-fta-effective-ip-upgrade",
+      "target": "30_Entities/Tags/fta",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2027-01-02-thai-efta-fta-effective-ip-upgrade",
+      "target": "30_Entities/Tags/ไทย-เอฟตา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2027-01-02-thai-efta-fta-effective-ip-upgrade",
+      "target": "30_Entities/Tags/efta",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2027-01-02-thai-efta-fta-effective-ip-upgrade",
+      "target": "30_Entities/Tags/ทรัพย์สินทางปัญญา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2027-01-02-thai-efta-fta-effective-ip-upgrade",
+      "target": "30_Entities/Tags/สวิตเซอร์แลนด์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2027-01-02-thai-efta-fta-effective-ip-upgrade",
+      "target": "30_Entities/Tags/กระทรวงพาณิชย์",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2027-01-02-thai-efta-fta-effective-ip-upgrade",
+      "target": "30_Entities/Sectors/การค้าระหว่างประเทศ",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2027-01-02-thai-efta-fta-effective-ip-upgrade",
+      "target": "30_Entities/Sectors/กฎหมายและทรัพย์สินทางปัญญา",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2027-01-02-thai-efta-fta-effective-ip-upgrade",
+      "target": "30_Entities/Sectors/เภสัชภัณฑ์และเคมีภัณฑ์",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/MOC-DIP-aggregator-2027-01-02-thai-efta-fta-effective-ip-upgrade",
+      "target": "30_Entities/Sectors/sme",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TAT-aggregator-2027-01-02-new-year-tourism-20440m-410k-foreign",
+      "target": "30_Entities/Units/ททท.",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/TAT-aggregator-2027-01-02-new-year-tourism-20440m-410k-foreign",
+      "target": "30_Entities/Topics/การท่องเที่ยวและบริการ",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/TAT-aggregator-2027-01-02-new-year-tourism-20440m-410k-foreign",
+      "target": "30_Entities/Tags/ททท.",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TAT-aggregator-2027-01-02-new-year-tourism-20440m-410k-foreign",
+      "target": "30_Entities/Tags/ท่องเที่ยว",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TAT-aggregator-2027-01-02-new-year-tourism-20440m-410k-foreign",
+      "target": "30_Entities/Tags/ปีใหม่-2570",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TAT-aggregator-2027-01-02-new-year-tourism-20440m-410k-foreign",
+      "target": "30_Entities/Tags/นักท่องเที่ยวต่างชาติ",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TAT-aggregator-2027-01-02-new-year-tourism-20440m-410k-foreign",
+      "target": "30_Entities/Tags/เงินสะพัด",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TAT-aggregator-2027-01-02-new-year-tourism-20440m-410k-foreign",
+      "target": "30_Entities/Sectors/การท่องเที่ยว",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TAT-aggregator-2027-01-02-new-year-tourism-20440m-410k-foreign",
+      "target": "30_Entities/Sectors/โรงแรมและอาหาร",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TAT-aggregator-2027-01-02-new-year-tourism-20440m-410k-foreign",
+      "target": "30_Entities/Sectors/ค้าปลีก",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TAT-aggregator-2027-01-02-new-year-tourism-20440m-410k-foreign",
+      "target": "30_Entities/Sectors/ขนส่ง",
+      "label": "เกี่ยวข้องกับภาคส่วน"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2027-01-02-cold-air-mass-2-5-jan-2570",
+      "target": "30_Entities/Units/กรมอุตุนิยมวิทยา",
+      "label": "เผยแพร่โดย"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2027-01-02-cold-air-mass-2-5-jan-2570",
+      "target": "30_Entities/Topics/สภาพอากาศและสิ่งแวดล้อม",
+      "label": "อยู่ในหมวด"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2027-01-02-cold-air-mass-2-5-jan-2570",
+      "target": "30_Entities/Tags/กรมอุตุนิยมวิทยา",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2027-01-02-cold-air-mass-2-5-jan-2570",
+      "target": "30_Entities/Tags/มวลอากาศเย็น",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2027-01-02-cold-air-mass-2-5-jan-2570",
+      "target": "30_Entities/Tags/pm2.5",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2027-01-02-cold-air-mass-2-5-jan-2570",
+      "target": "30_Entities/Tags/ภาคอีสาน",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2027-01-02-cold-air-mass-2-5-jan-2570",
+      "target": "30_Entities/Tags/ภาคใต้",
+      "label": "แท็ก"
+    },
+    {
+      "source": "20_Posts/TMD-aggregator-2027-01-02-cold-air-mass-2-5-jan-2570",
+      "target": "30_Entities/Tags/มกราคม-2570",
+      "label": "แท็ก"
     }
   ]
 }
